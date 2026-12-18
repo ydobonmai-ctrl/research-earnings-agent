@@ -54,12 +54,18 @@ mark.cite{background:#eef1ff;color:#3a4bb5;font-weight:600}
 .issues{border-top:1px dashed var(--line);padding:10px 16px;font-size:13px;background:#fcfcfd}
 .issues li{margin:3px 0 3px 16px;color:var(--ng)}
 .issues .none{color:var(--ok)}
-.grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}
-table{border-collapse:collapse;width:100%;font-size:13.5px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:stretch}
+table{border-collapse:collapse;width:100%;font-size:13px}
+#fact{overflow-x:auto}
+#fact td.turn{white-space:normal;font-size:12px;line-height:1.3}
+#fact th,#fact td{padding:6px 5px}
 th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:right;white-space:nowrap}
 th:first-child,td:first-child{text-align:left}
 th{background:var(--bg);color:var(--mute);font-weight:600}
 .note{font-size:12.5px;color:var(--warn);background:var(--warnbg);border-radius:6px;padding:5px 9px;margin-top:6px}
+.srcl{list-style:none;font-size:13.5px}
+.srcl li{padding:4px 0;border-bottom:1px solid var(--line)}
+.srcl b{color:#3a4bb5;margin-right:4px}
 .src{border:1px solid var(--line);border-radius:7px;margin-bottom:6px}
 .src summary{cursor:pointer;padding:6px 10px;font-size:13.5px}
 .src summary b{color:#3a4bb5}
@@ -250,16 +256,17 @@ function show(){
   issues($("aIss"), a.report); issues($("bIss"), b.report);
   const f = c.fact;
   $("factSub").textContent = `${c.company} ${c.period} · ${f.fs} · 코드가 DART 원천값으로 계산`;
-  let t = `<table><tr><th>항목</th><th>당분기</th><th>전분기</th><th>전년동기</th><th>QoQ(%)</th><th>YoY(%)</th><th>상태</th></tr>`;
-  for(const r of f.rows) t += `<tr><td>${r.label}</td><td>${r.cur}</td><td>${r.prev_q}</td><td>${r.prev_y}</td><td>${pct(r.qoq)}</td><td>${pct(r.yoy)}</td><td>${r.turn}</td></tr>`;
+  const hasTurn = f.rows.some(r=>r.turn!=="-/-");
+  let t = `<table><tr><th>항목</th><th>당분기</th><th>전분기</th><th>전년동기</th><th>QoQ(%)</th><th>YoY(%)</th>${hasTurn?"<th>전환</th>":""}</tr>`;
+  for(const r of f.rows) t += `<tr><td>${r.label}</td><td>${r.cur}</td><td>${r.prev_q}</td><td>${r.prev_y}</td><td>${pct(r.qoq)}</td><td>${pct(r.yoy)}</td>${hasTurn?`<td class="turn">${r.turn.replace("-/-","-").replace("/","/<br>")}</td>`:""}</tr>`;
   const m = f.op_margin;
-  if(m[0]!==null) t += `<tr><td>영업이익률(%)</td><td>${pct(m[0])}</td><td>${pct(m[1])}</td><td>${pct(m[2])}</td><td>${m[3]===null?"-":m[3].toFixed(1)+"%p"}</td><td>${m[4]===null?"-":m[4].toFixed(1)+"%p"}</td><td>-</td></tr>`;
+  if(m[0]!==null) t += `<tr><td>영업이익률</td><td>${pct(m[0])}</td><td>${pct(m[1])}</td><td>${pct(m[2])}</td><td>${m[3]===null?"-":m[3].toFixed(1)+"%p"}</td><td>${m[4]===null?"-":m[4].toFixed(1)+"%p"}</td>${hasTurn?"<td>-</td>":""}</tr>`;
   t += "</table>";
   t += f.notes.map(n=>`<div class="note">※ ${esc(n)}</div>`).join("");
   const ck = D.checks[c.company];
   t += `<p class="small" style="margin-top:6px">원천 데이터 정합성 점검 ${ck.n}건 · 불일치 ${ck.bad}건 (분기 합계 = 누적)</p>`;
   $("fact").innerHTML = t;
-  $("srcs").innerHTML = a.sources.map((s,i)=>`<details class="src"><summary><b>[S${i+1}]</b> ${esc(s.report)} · ${esc(s.section)}</summary><div>${esc(s.text)}…</div></details>`).join("");
+  $("srcs").innerHTML = "<ul class=\"srcl\">" + a.sources.map((s,i)=>`<li><b>[S${i+1}]</b> ${esc(s.report)} · ${esc(s.section)}</li>`).join("") + "</ul>";
   const k = D.kg[c.company] || {};
   $("kgSub").textContent = `${c.company} · 업종 ${k.industry||"-"}`;
   const chips = arr => arr && arr.length ? arr.map(x=>`<span>${esc(x)}</span>`).join("") : '<span class="small">-</span>';
