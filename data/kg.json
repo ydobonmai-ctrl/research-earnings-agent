@@ -1,0 +1,3495 @@
+{
+ "directed": true,
+ "multigraph": true,
+ "graph": {},
+ "nodes": [
+  {
+   "kind": "Company",
+   "name": "삼성전자",
+   "id": "Company:삼성전자"
+  },
+  {
+   "kind": "Industry",
+   "name": "반도체",
+   "id": "Industry:반도체"
+  },
+  {
+   "kind": "Company",
+   "name": "SK하이닉스",
+   "id": "Company:SK하이닉스"
+  },
+  {
+   "kind": "Company",
+   "name": "LG에너지솔루션",
+   "id": "Company:LG에너지솔루션"
+  },
+  {
+   "kind": "Industry",
+   "name": "2차전지",
+   "id": "Industry:2차전지"
+  },
+  {
+   "kind": "Company",
+   "name": "삼성SDI",
+   "id": "Company:삼성SDI"
+  },
+  {
+   "kind": "Company",
+   "name": "에코프로비엠",
+   "id": "Company:에코프로비엠"
+  },
+  {
+   "kind": "Company",
+   "name": "현대자동차",
+   "id": "Company:현대자동차"
+  },
+  {
+   "kind": "Industry",
+   "name": "자동차",
+   "id": "Industry:자동차"
+  },
+  {
+   "kind": "Company",
+   "name": "기아",
+   "id": "Company:기아"
+  },
+  {
+   "kind": "Company",
+   "name": "NAVER",
+   "id": "Company:NAVER"
+  },
+  {
+   "kind": "Industry",
+   "name": "인터넷 플랫폼",
+   "id": "Industry:인터넷 플랫폼"
+  },
+  {
+   "kind": "Company",
+   "name": "카카오",
+   "id": "Company:카카오"
+  },
+  {
+   "kind": "Company",
+   "name": "아모레퍼시픽",
+   "id": "Company:아모레퍼시픽"
+  },
+  {
+   "kind": "Industry",
+   "name": "화장품",
+   "id": "Industry:화장품"
+  },
+  {
+   "kind": "Company",
+   "name": "LG생활건강",
+   "id": "Company:LG생활건강"
+  },
+  {
+   "kind": "Segment",
+   "name": "삼성전자/DX 부문",
+   "id": "Segment:삼성전자/DX 부문"
+  },
+  {
+   "kind": "Product",
+   "name": "TV",
+   "id": "Product:TV"
+  },
+  {
+   "kind": "Product",
+   "name": "모니터",
+   "id": "Product:모니터"
+  },
+  {
+   "kind": "Product",
+   "name": "냉장고",
+   "id": "Product:냉장고"
+  },
+  {
+   "kind": "Product",
+   "name": "세탁기",
+   "id": "Product:세탁기"
+  },
+  {
+   "kind": "Product",
+   "name": "에어컨",
+   "id": "Product:에어컨"
+  },
+  {
+   "kind": "Product",
+   "name": "스마트폰",
+   "id": "Product:스마트폰"
+  },
+  {
+   "kind": "Product",
+   "name": "네트워크시스템",
+   "id": "Product:네트워크시스템"
+  },
+  {
+   "kind": "Product",
+   "name": "PC",
+   "id": "Product:PC"
+  },
+  {
+   "kind": "Segment",
+   "name": "삼성전자/DS 부문",
+   "id": "Segment:삼성전자/DS 부문"
+  },
+  {
+   "kind": "Product",
+   "name": "DRAM",
+   "id": "Product:DRAM"
+  },
+  {
+   "kind": "Product",
+   "name": "NAND Flash",
+   "id": "Product:NAND Flash"
+  },
+  {
+   "kind": "Product",
+   "name": "모바일AP",
+   "id": "Product:모바일AP"
+  },
+  {
+   "kind": "Segment",
+   "name": "삼성전자/SDC",
+   "id": "Segment:삼성전자/SDC"
+  },
+  {
+   "kind": "Product",
+   "name": "스마트폰용 OLED 패널",
+   "id": "Product:스마트폰용 OLED 패널"
+  },
+  {
+   "kind": "Segment",
+   "name": "삼성전자/Harman",
+   "id": "Segment:삼성전자/Harman"
+  },
+  {
+   "kind": "Product",
+   "name": "디지털 콕핏",
+   "id": "Product:디지털 콕핏"
+  },
+  {
+   "kind": "Product",
+   "name": "카오디오",
+   "id": "Product:카오디오"
+  },
+  {
+   "kind": "Product",
+   "name": "포터블/사운드바 스피커",
+   "id": "Product:포터블/사운드바 스피커"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "모바일AP 솔루션",
+   "id": "RawMaterial:모바일AP 솔루션"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "Camera Module",
+   "id": "RawMaterial:Camera Module"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "디스플레이 패널",
+   "id": "RawMaterial:디스플레이 패널"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "Chemical",
+   "id": "RawMaterial:Chemical"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "Wafer",
+   "id": "RawMaterial:Wafer"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "FPCA",
+   "id": "RawMaterial:FPCA"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "Cover Glass",
+   "id": "RawMaterial:Cover Glass"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "MCU(Micro Controller Unit)를 포함한 SOC(System-On-Chip)",
+   "id": "RawMaterial:MCU(Micro Controller Unit)를 포함한 SOC(System-On-Chip)"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "통신 모듈",
+   "id": "RawMaterial:통신 모듈"
+  },
+  {
+   "kind": "Company",
+   "name": "Alphabet",
+   "id": "Company:Alphabet"
+  },
+  {
+   "kind": "Company",
+   "name": "Apple",
+   "id": "Company:Apple"
+  },
+  {
+   "kind": "Company",
+   "name": "Deutsche Telekom",
+   "id": "Company:Deutsche Telekom"
+  },
+  {
+   "kind": "Company",
+   "name": "Hong Kong Techtronics",
+   "id": "Company:Hong Kong Techtronics"
+  },
+  {
+   "kind": "Company",
+   "name": "Supreme Electronics",
+   "id": "Company:Supreme Electronics"
+  },
+  {
+   "kind": "Company",
+   "name": "Qualcomm",
+   "id": "Company:Qualcomm"
+  },
+  {
+   "kind": "Company",
+   "name": "삼성전기㈜",
+   "id": "Company:삼성전기㈜"
+  },
+  {
+   "kind": "Company",
+   "name": "CSOT",
+   "id": "Company:CSOT"
+  },
+  {
+   "kind": "Company",
+   "name": "솔브레인㈜",
+   "id": "Company:솔브레인㈜"
+  },
+  {
+   "kind": "Company",
+   "name": "SILTRONIC",
+   "id": "Company:SILTRONIC"
+  },
+  {
+   "kind": "Company",
+   "name": "㈜비에이치",
+   "id": "Company:㈜비에이치"
+  },
+  {
+   "kind": "Company",
+   "name": "NVIDIA",
+   "id": "Company:NVIDIA"
+  },
+  {
+   "kind": "Company",
+   "name": "WNC",
+   "id": "Company:WNC"
+  },
+  {
+   "kind": "Company",
+   "name": "MediaTek",
+   "id": "Company:MediaTek"
+  },
+  {
+   "kind": "Company",
+   "name": "동우화인켐㈜",
+   "id": "Company:동우화인켐㈜"
+  },
+  {
+   "kind": "Company",
+   "name": "SK실트론㈜",
+   "id": "Company:SK실트론㈜"
+  },
+  {
+   "kind": "Company",
+   "name": "SI FLEX",
+   "id": "Company:SI FLEX"
+  },
+  {
+   "kind": "Company",
+   "name": "LENS",
+   "id": "Company:LENS"
+  },
+  {
+   "kind": "Company",
+   "name": "Intel",
+   "id": "Company:Intel"
+  },
+  {
+   "kind": "Segment",
+   "name": "SK하이닉스/반도체 부문",
+   "id": "Segment:SK하이닉스/반도체 부문"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "WAFER",
+   "id": "RawMaterial:WAFER"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "Substrate",
+   "id": "RawMaterial:Substrate"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "PCB",
+   "id": "RawMaterial:PCB"
+  },
+  {
+   "kind": "Segment",
+   "name": "LG에너지솔루션/에너지솔루션",
+   "id": "Segment:LG에너지솔루션/에너지솔루션"
+  },
+  {
+   "kind": "Product",
+   "name": "EV용 배터리",
+   "id": "Product:EV용 배터리"
+  },
+  {
+   "kind": "Product",
+   "name": "ESS용 배터리",
+   "id": "Product:ESS용 배터리"
+  },
+  {
+   "kind": "Product",
+   "name": "소형 Application용 배터리",
+   "id": "Product:소형 Application용 배터리"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "양극재",
+   "id": "RawMaterial:양극재"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "음극재",
+   "id": "RawMaterial:음극재"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "분리막",
+   "id": "RawMaterial:분리막"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "소형 Application용 양극재",
+   "id": "RawMaterial:소형 Application용 양극재"
+  },
+  {
+   "kind": "Market",
+   "name": "EV",
+   "id": "Market:EV"
+  },
+  {
+   "kind": "Market",
+   "name": "ESS",
+   "id": "Market:ESS"
+  },
+  {
+   "kind": "Market",
+   "name": "IT기기",
+   "id": "Market:IT기기"
+  },
+  {
+   "kind": "Market",
+   "name": "전동공구",
+   "id": "Market:전동공구"
+  },
+  {
+   "kind": "Market",
+   "name": "LEV",
+   "id": "Market:LEV"
+  },
+  {
+   "kind": "Company",
+   "name": "㈜LG화학",
+   "id": "Company:㈜LG화학"
+  },
+  {
+   "kind": "Company",
+   "name": "포스코퓨처엠",
+   "id": "Company:포스코퓨처엠"
+  },
+  {
+   "kind": "Company",
+   "name": "Nichia",
+   "id": "Company:Nichia"
+  },
+  {
+   "kind": "Company",
+   "name": "L&F",
+   "id": "Company:L&F"
+  },
+  {
+   "kind": "Segment",
+   "name": "삼성SDI/에너지솔루션 사업부문",
+   "id": "Segment:삼성SDI/에너지솔루션 사업부문"
+  },
+  {
+   "kind": "Product",
+   "name": "중ㆍ대형전지",
+   "id": "Product:중ㆍ대형전지"
+  },
+  {
+   "kind": "Product",
+   "name": "소형전지",
+   "id": "Product:소형전지"
+  },
+  {
+   "kind": "Product",
+   "name": "자동차용 중형전지",
+   "id": "Product:자동차용 중형전지"
+  },
+  {
+   "kind": "Product",
+   "name": "ESS용 대형전지",
+   "id": "Product:ESS용 대형전지"
+  },
+  {
+   "kind": "Segment",
+   "name": "삼성SDI/전자재료 사업부문",
+   "id": "Segment:삼성SDI/전자재료 사업부문"
+  },
+  {
+   "kind": "Product",
+   "name": "반도체 소재",
+   "id": "Product:반도체 소재"
+  },
+  {
+   "kind": "Product",
+   "name": "디스플레이 소재",
+   "id": "Product:디스플레이 소재"
+  },
+  {
+   "kind": "Product",
+   "name": "OLED 소재",
+   "id": "Product:OLED 소재"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "극판자재",
+   "id": "RawMaterial:극판자재"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "조립자재",
+   "id": "RawMaterial:조립자재"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "PACK 자재 등",
+   "id": "RawMaterial:PACK 자재 등"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "MONOMER 등",
+   "id": "RawMaterial:MONOMER 등"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "SILICA 등",
+   "id": "RawMaterial:SILICA 등"
+  },
+  {
+   "kind": "Market",
+   "name": "AI 산업",
+   "id": "Market:AI 산업"
+  },
+  {
+   "kind": "Company",
+   "name": "유미코아",
+   "id": "Company:유미코아"
+  },
+  {
+   "kind": "Company",
+   "name": "에코프로이엠",
+   "id": "Company:에코프로이엠"
+  },
+  {
+   "kind": "Company",
+   "name": "WCP",
+   "id": "Company:WCP"
+  },
+  {
+   "kind": "Company",
+   "name": "상신EDP",
+   "id": "Company:상신EDP"
+  },
+  {
+   "kind": "Company",
+   "name": "솔브레인",
+   "id": "Company:솔브레인"
+  },
+  {
+   "kind": "Company",
+   "name": "파워로직스",
+   "id": "Company:파워로직스"
+  },
+  {
+   "kind": "Company",
+   "name": "넥스콘",
+   "id": "Company:넥스콘"
+  },
+  {
+   "kind": "Company",
+   "name": "Bayerische Motoren Werke (\"BMW\")",
+   "id": "Company:Bayerische Motoren Werke (\"BMW\")"
+  },
+  {
+   "kind": "Company",
+   "name": "Volkswagen Group (\"VWG\")",
+   "id": "Company:Volkswagen Group (\"VWG\")"
+  },
+  {
+   "kind": "Company",
+   "name": "Stellantis",
+   "id": "Company:Stellantis"
+  },
+  {
+   "kind": "Company",
+   "name": "AES",
+   "id": "Company:AES"
+  },
+  {
+   "kind": "Segment",
+   "name": "에코프로비엠/전지재료 사업",
+   "id": "Segment:에코프로비엠/전지재료 사업"
+  },
+  {
+   "kind": "Product",
+   "name": "NCM811",
+   "id": "Product:NCM811"
+  },
+  {
+   "kind": "Product",
+   "name": "CSG",
+   "id": "Product:CSG"
+  },
+  {
+   "kind": "Product",
+   "name": "CDS",
+   "id": "Product:CDS"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "전구체",
+   "id": "RawMaterial:전구체"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "리튬",
+   "id": "RawMaterial:리튬"
+  },
+  {
+   "kind": "Market",
+   "name": "전동공구 시장",
+   "id": "Market:전동공구 시장"
+  },
+  {
+   "kind": "Market",
+   "name": "전기차 시장",
+   "id": "Market:전기차 시장"
+  },
+  {
+   "kind": "Market",
+   "name": "북미 시장",
+   "id": "Market:북미 시장"
+  },
+  {
+   "kind": "Company",
+   "name": "주식회사 에코프로머티리얼즈",
+   "id": "Company:주식회사 에코프로머티리얼즈"
+  },
+  {
+   "kind": "Company",
+   "name": "에코프로이노베이션",
+   "id": "Company:에코프로이노베이션"
+  },
+  {
+   "kind": "Company",
+   "name": "BYD",
+   "id": "Company:BYD"
+  },
+  {
+   "kind": "Company",
+   "name": "Albemarle",
+   "id": "Company:Albemarle"
+  },
+  {
+   "kind": "Company",
+   "name": "SK온",
+   "id": "Company:SK온"
+  },
+  {
+   "kind": "Segment",
+   "name": "현대자동차/차량부문",
+   "id": "Segment:현대자동차/차량부문"
+  },
+  {
+   "kind": "Product",
+   "name": "승용",
+   "id": "Product:승용"
+  },
+  {
+   "kind": "Product",
+   "name": "RV",
+   "id": "Product:RV"
+  },
+  {
+   "kind": "Product",
+   "name": "소형상용",
+   "id": "Product:소형상용"
+  },
+  {
+   "kind": "Product",
+   "name": "대형상용",
+   "id": "Product:대형상용"
+  },
+  {
+   "kind": "Product",
+   "name": "자동차부품",
+   "id": "Product:자동차부품"
+  },
+  {
+   "kind": "Segment",
+   "name": "현대자동차/기타부문",
+   "id": "Segment:현대자동차/기타부문"
+  },
+  {
+   "kind": "Product",
+   "name": "철도차량",
+   "id": "Product:철도차량"
+  },
+  {
+   "kind": "Product",
+   "name": "종합무기체계",
+   "id": "Product:종합무기체계"
+  },
+  {
+   "kind": "Product",
+   "name": "우주발사체",
+   "id": "Product:우주발사체"
+  },
+  {
+   "kind": "Product",
+   "name": "미래무인체계",
+   "id": "Product:미래무인체계"
+  },
+  {
+   "kind": "Product",
+   "name": "고속철",
+   "id": "Product:고속철"
+  },
+  {
+   "kind": "Product",
+   "name": "철도시스템 솔루션",
+   "id": "Product:철도시스템 솔루션"
+  },
+  {
+   "kind": "Product",
+   "name": "수소인프라솔루션",
+   "id": "Product:수소인프라솔루션"
+  },
+  {
+   "kind": "Product",
+   "name": "산업용 로보틱스",
+   "id": "Product:산업용 로보틱스"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "모듈/시트",
+   "id": "RawMaterial:모듈/시트"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "강판",
+   "id": "RawMaterial:강판"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "페인트",
+   "id": "RawMaterial:페인트"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "에어컨",
+   "id": "RawMaterial:에어컨"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "범퍼",
+   "id": "RawMaterial:범퍼"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "금속소재",
+   "id": "RawMaterial:금속소재"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "철광석",
+   "id": "RawMaterial:철광석"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "알루미늄",
+   "id": "RawMaterial:알루미늄"
+  },
+  {
+   "kind": "Market",
+   "name": "북미",
+   "id": "Market:북미"
+  },
+  {
+   "kind": "Market",
+   "name": "미국",
+   "id": "Market:미국"
+  },
+  {
+   "kind": "Market",
+   "name": "중남미",
+   "id": "Market:중남미"
+  },
+  {
+   "kind": "Market",
+   "name": "유럽",
+   "id": "Market:유럽"
+  },
+  {
+   "kind": "Market",
+   "name": "터키",
+   "id": "Market:터키"
+  },
+  {
+   "kind": "Market",
+   "name": "스페인",
+   "id": "Market:스페인"
+  },
+  {
+   "kind": "Market",
+   "name": "아중동",
+   "id": "Market:아중동"
+  },
+  {
+   "kind": "Company",
+   "name": "현대모비스",
+   "id": "Company:현대모비스"
+  },
+  {
+   "kind": "Company",
+   "name": "현대제철",
+   "id": "Company:현대제철"
+  },
+  {
+   "kind": "Company",
+   "name": "KCC",
+   "id": "Company:KCC"
+  },
+  {
+   "kind": "Company",
+   "name": "대원산업",
+   "id": "Company:대원산업"
+  },
+  {
+   "kind": "Company",
+   "name": "현대트랜시스",
+   "id": "Company:현대트랜시스"
+  },
+  {
+   "kind": "Company",
+   "name": "포스코",
+   "id": "Company:포스코"
+  },
+  {
+   "kind": "Company",
+   "name": "현대비앤지스틸",
+   "id": "Company:현대비앤지스틸"
+  },
+  {
+   "kind": "Segment",
+   "name": "기아/완성차",
+   "id": "Segment:기아/완성차"
+  },
+  {
+   "kind": "Product",
+   "name": "모닝",
+   "id": "Product:모닝"
+  },
+  {
+   "kind": "Product",
+   "name": "레이",
+   "id": "Product:레이"
+  },
+  {
+   "kind": "Product",
+   "name": "K5",
+   "id": "Product:K5"
+  },
+  {
+   "kind": "Product",
+   "name": "K8",
+   "id": "Product:K8"
+  },
+  {
+   "kind": "Product",
+   "name": "K9",
+   "id": "Product:K9"
+  },
+  {
+   "kind": "Product",
+   "name": "EV4",
+   "id": "Product:EV4"
+  },
+  {
+   "kind": "Product",
+   "name": "니로",
+   "id": "Product:니로"
+  },
+  {
+   "kind": "Product",
+   "name": "셀토스",
+   "id": "Product:셀토스"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "엔진",
+   "id": "RawMaterial:엔진"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "미션",
+   "id": "RawMaterial:미션"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "모듈",
+   "id": "RawMaterial:모듈"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "철판",
+   "id": "RawMaterial:철판"
+  },
+  {
+   "kind": "Company",
+   "name": "현대위아",
+   "id": "Company:현대위아"
+  },
+  {
+   "kind": "Segment",
+   "name": "NAVER/서치플랫폼",
+   "id": "Segment:NAVER/서치플랫폼"
+  },
+  {
+   "kind": "Product",
+   "name": "검색",
+   "id": "Product:검색"
+  },
+  {
+   "kind": "Product",
+   "name": "디스플레이",
+   "id": "Product:디스플레이"
+  },
+  {
+   "kind": "Segment",
+   "name": "NAVER/커머스",
+   "id": "Segment:NAVER/커머스"
+  },
+  {
+   "kind": "Product",
+   "name": "커머스 광고",
+   "id": "Product:커머스 광고"
+  },
+  {
+   "kind": "Product",
+   "name": "중개 및 판매",
+   "id": "Product:중개 및 판매"
+  },
+  {
+   "kind": "Product",
+   "name": "멤버십",
+   "id": "Product:멤버십"
+  },
+  {
+   "kind": "Segment",
+   "name": "NAVER/핀테크",
+   "id": "Segment:NAVER/핀테크"
+  },
+  {
+   "kind": "Product",
+   "name": "페이",
+   "id": "Product:페이"
+  },
+  {
+   "kind": "Product",
+   "name": "플랫폼 서비스",
+   "id": "Product:플랫폼 서비스"
+  },
+  {
+   "kind": "Segment",
+   "name": "NAVER/콘텐츠",
+   "id": "Segment:NAVER/콘텐츠"
+  },
+  {
+   "kind": "Product",
+   "name": "웹툰",
+   "id": "Product:웹툰"
+  },
+  {
+   "kind": "Product",
+   "name": "SNOW",
+   "id": "Product:SNOW"
+  },
+  {
+   "kind": "Segment",
+   "name": "NAVER/엔터프라이즈",
+   "id": "Segment:NAVER/엔터프라이즈"
+  },
+  {
+   "kind": "Product",
+   "name": "NCP",
+   "id": "Product:NCP"
+  },
+  {
+   "kind": "Product",
+   "name": "웍스",
+   "id": "Product:웍스"
+  },
+  {
+   "kind": "Product",
+   "name": "랩스",
+   "id": "Product:랩스"
+  },
+  {
+   "kind": "Market",
+   "name": "글로벌 시장",
+   "id": "Market:글로벌 시장"
+  },
+  {
+   "kind": "Market",
+   "name": "일본 시장",
+   "id": "Market:일본 시장"
+  },
+  {
+   "kind": "Company",
+   "name": "CJ대한통운",
+   "id": "Company:CJ대한통운"
+  },
+  {
+   "kind": "Company",
+   "name": "넷플릭스",
+   "id": "Company:넷플릭스"
+  },
+  {
+   "kind": "Company",
+   "name": "마이크로소프트(MS)",
+   "id": "Company:마이크로소프트(MS)"
+  },
+  {
+   "kind": "Company",
+   "name": "컬리",
+   "id": "Company:컬리"
+  },
+  {
+   "kind": "Segment",
+   "name": "카카오/플랫폼 부문",
+   "id": "Segment:카카오/플랫폼 부문"
+  },
+  {
+   "kind": "Product",
+   "name": "카카오톡",
+   "id": "Product:카카오톡"
+  },
+  {
+   "kind": "Product",
+   "name": "선물하기",
+   "id": "Product:선물하기"
+  },
+  {
+   "kind": "Product",
+   "name": "다음(Daum)",
+   "id": "Product:다음(Daum)"
+  },
+  {
+   "kind": "Product",
+   "name": "카카오T",
+   "id": "Product:카카오T"
+  },
+  {
+   "kind": "Segment",
+   "name": "카카오/콘텐츠 부문",
+   "id": "Segment:카카오/콘텐츠 부문"
+  },
+  {
+   "kind": "Product",
+   "name": "모바일 및 PC 게임",
+   "id": "Product:모바일 및 PC 게임"
+  },
+  {
+   "kind": "Product",
+   "name": "음원음반 유통",
+   "id": "Product:음원음반 유통"
+  },
+  {
+   "kind": "Product",
+   "name": "레이블",
+   "id": "Product:레이블"
+  },
+  {
+   "kind": "Product",
+   "name": "음원플랫폼",
+   "id": "Product:음원플랫폼"
+  },
+  {
+   "kind": "Product",
+   "name": "픽코마",
+   "id": "Product:픽코마"
+  },
+  {
+   "kind": "Product",
+   "name": "카카오페이지",
+   "id": "Product:카카오페이지"
+  },
+  {
+   "kind": "Product",
+   "name": "카카오웹툰",
+   "id": "Product:카카오웹툰"
+  },
+  {
+   "kind": "Product",
+   "name": "영상제작 등",
+   "id": "Product:영상제작 등"
+  },
+  {
+   "kind": "Company",
+   "name": "SM엔터테인먼트",
+   "id": "Company:SM엔터테인먼트"
+  },
+  {
+   "kind": "Segment",
+   "name": "아모레퍼시픽/화장품사업부문",
+   "id": "Segment:아모레퍼시픽/화장품사업부문"
+  },
+  {
+   "kind": "Product",
+   "name": "기초",
+   "id": "Product:기초"
+  },
+  {
+   "kind": "Product",
+   "name": "메이크업",
+   "id": "Product:메이크업"
+  },
+  {
+   "kind": "Product",
+   "name": "기타",
+   "id": "Product:기타"
+  },
+  {
+   "kind": "Product",
+   "name": "설화수 자음2종",
+   "id": "Product:설화수 자음2종"
+  },
+  {
+   "kind": "Product",
+   "name": "라네즈 립슬리핑마스크",
+   "id": "Product:라네즈 립슬리핑마스크"
+  },
+  {
+   "kind": "Product",
+   "name": "헤라 블랙쿠션",
+   "id": "Product:헤라 블랙쿠션"
+  },
+  {
+   "kind": "Segment",
+   "name": "아모레퍼시픽/헤어 앤 뷰티(Hair & Beauty)사업부문",
+   "id": "Segment:아모레퍼시픽/헤어 앤 뷰티(Hair & Beauty)사업부문"
+  },
+  {
+   "kind": "Product",
+   "name": "개인용생활용품",
+   "id": "Product:개인용생활용품"
+  },
+  {
+   "kind": "Product",
+   "name": "미쟝센 퍼펙트세럼",
+   "id": "Product:미쟝센 퍼펙트세럼"
+  },
+  {
+   "kind": "Product",
+   "name": "려 자양윤모샴푸",
+   "id": "Product:려 자양윤모샴푸"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "GLYCERINE",
+   "id": "RawMaterial:GLYCERINE"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "Synthetic Ethyl Alcohol 95%",
+   "id": "RawMaterial:Synthetic Ethyl Alcohol 95%"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "JAUM BALANCING COMPLEX (자음단)",
+   "id": "RawMaterial:JAUM BALANCING COMPLEX (자음단)"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "MYRISTIC ACID",
+   "id": "RawMaterial:MYRISTIC ACID"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "ECOROL 16/98P",
+   "id": "RawMaterial:ECOROL 16/98P"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "UHD Dermaon",
+   "id": "RawMaterial:UHD Dermaon"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "BUTYLENE GLYCOL(1,3)UK Grad",
+   "id": "RawMaterial:BUTYLENE GLYCOL(1,3)UK Grad"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "ACB Yeast Cholesterol JSQI",
+   "id": "RawMaterial:ACB Yeast Cholesterol JSQI"
+  },
+  {
+   "kind": "Market",
+   "name": "국내",
+   "id": "Market:국내"
+  },
+  {
+   "kind": "Market",
+   "name": "해외",
+   "id": "Market:해외"
+  },
+  {
+   "kind": "Company",
+   "name": "(주)욱성물산",
+   "id": "Company:(주)욱성물산"
+  },
+  {
+   "kind": "Company",
+   "name": "한국알콜산업(주)",
+   "id": "Company:한국알콜산업(주)"
+  },
+  {
+   "kind": "Company",
+   "name": "(주)현대바이오랜드",
+   "id": "Company:(주)현대바이오랜드"
+  },
+  {
+   "kind": "Company",
+   "name": "(주)오타종패키징퍼시픽",
+   "id": "Company:(주)오타종패키징퍼시픽"
+  },
+  {
+   "kind": "Company",
+   "name": "(주)장업시스템",
+   "id": "Company:(주)장업시스템"
+  },
+  {
+   "kind": "Company",
+   "name": "(주)코스비전",
+   "id": "Company:(주)코스비전"
+  },
+  {
+   "kind": "Company",
+   "name": "PALM-OLEO SDN.BHD",
+   "id": "Company:PALM-OLEO SDN.BHD"
+  },
+  {
+   "kind": "Company",
+   "name": "Ecogreen(indonesia)",
+   "id": "Company:Ecogreen(indonesia)"
+  },
+  {
+   "kind": "Company",
+   "name": "(주)태진화학",
+   "id": "Company:(주)태진화학"
+  },
+  {
+   "kind": "Company",
+   "name": "(주)케이피티",
+   "id": "Company:(주)케이피티"
+  },
+  {
+   "kind": "Company",
+   "name": "(주)아모레퍼시픽",
+   "id": "Company:(주)아모레퍼시픽"
+  },
+  {
+   "kind": "Company",
+   "name": "(주)모아캠",
+   "id": "Company:(주)모아캠"
+  },
+  {
+   "kind": "Company",
+   "name": "(주)마크로케어",
+   "id": "Company:(주)마크로케어"
+  },
+  {
+   "kind": "Company",
+   "name": "(주)펌텍코리아",
+   "id": "Company:(주)펌텍코리아"
+  },
+  {
+   "kind": "Company",
+   "name": "(주)제이유코스앤팩코리아",
+   "id": "Company:(주)제이유코스앤팩코리아"
+  },
+  {
+   "kind": "Company",
+   "name": "(주)코디",
+   "id": "Company:(주)코디"
+  },
+  {
+   "kind": "Company",
+   "name": "(주)씨앤씨인터내셔널",
+   "id": "Company:(주)씨앤씨인터내셔널"
+  },
+  {
+   "kind": "Company",
+   "name": "(주)코스메카코리아",
+   "id": "Company:(주)코스메카코리아"
+  },
+  {
+   "kind": "Company",
+   "name": "(주)한국기능성화장품연구센터",
+   "id": "Company:(주)한국기능성화장품연구센터"
+  },
+  {
+   "kind": "Company",
+   "name": "삼일회계법인",
+   "id": "Company:삼일회계법인"
+  },
+  {
+   "kind": "Segment",
+   "name": "LG생활건강/Beauty",
+   "id": "Segment:LG생활건강/Beauty"
+  },
+  {
+   "kind": "Product",
+   "name": "더후",
+   "id": "Product:더후"
+  },
+  {
+   "kind": "Product",
+   "name": "숨37˚",
+   "id": "Product:숨37˚"
+  },
+  {
+   "kind": "Product",
+   "name": "오휘",
+   "id": "Product:오휘"
+  },
+  {
+   "kind": "Product",
+   "name": "빌리프",
+   "id": "Product:빌리프"
+  },
+  {
+   "kind": "Product",
+   "name": "CNP",
+   "id": "Product:CNP"
+  },
+  {
+   "kind": "Product",
+   "name": "더페이스샵",
+   "id": "Product:더페이스샵"
+  },
+  {
+   "kind": "Product",
+   "name": "글린트",
+   "id": "Product:글린트"
+  },
+  {
+   "kind": "Product",
+   "name": "프레시안",
+   "id": "Product:프레시안"
+  },
+  {
+   "kind": "Segment",
+   "name": "LG생활건강/HDB",
+   "id": "Segment:LG생활건강/HDB"
+  },
+  {
+   "kind": "Product",
+   "name": "샴푸",
+   "id": "Product:샴푸"
+  },
+  {
+   "kind": "Product",
+   "name": "바디워시",
+   "id": "Product:바디워시"
+  },
+  {
+   "kind": "Product",
+   "name": "치약",
+   "id": "Product:치약"
+  },
+  {
+   "kind": "Segment",
+   "name": "LG생활건강/Refreshment",
+   "id": "Segment:LG생활건강/Refreshment"
+  },
+  {
+   "kind": "Product",
+   "name": "코카콜라",
+   "id": "Product:코카콜라"
+  },
+  {
+   "kind": "Product",
+   "name": "주스",
+   "id": "Product:주스"
+  },
+  {
+   "kind": "Product",
+   "name": "커피",
+   "id": "Product:커피"
+  },
+  {
+   "kind": "Product",
+   "name": "생수",
+   "id": "Product:생수"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "스쿠알란",
+   "id": "RawMaterial:스쿠알란"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "알부틴",
+   "id": "RawMaterial:알부틴"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "Macadamia Oil",
+   "id": "RawMaterial:Macadamia Oil"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "소다회",
+   "id": "RawMaterial:소다회"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "AOS",
+   "id": "RawMaterial:AOS"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "우지",
+   "id": "RawMaterial:우지"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "Palm Stearin Oil",
+   "id": "RawMaterial:Palm Stearin Oil"
+  },
+  {
+   "kind": "RawMaterial",
+   "name": "원액",
+   "id": "RawMaterial:원액"
+  },
+  {
+   "kind": "Market",
+   "name": "국내외 시장",
+   "id": "Market:국내외 시장"
+  },
+  {
+   "kind": "Market",
+   "name": "국내 시장",
+   "id": "Market:국내 시장"
+  },
+  {
+   "kind": "Market",
+   "name": "색조 화장품 시장",
+   "id": "Market:색조 화장품 시장"
+  },
+  {
+   "kind": "Market",
+   "name": "해외 시장",
+   "id": "Market:해외 시장"
+  },
+  {
+   "kind": "Company",
+   "name": "The Coca-Cola Company",
+   "id": "Company:The Coca-Cola Company"
+  }
+ ],
+ "edges": [
+  {
+   "rel": "BELONGS_TO",
+   "source": "Company:삼성전자",
+   "target": "Industry:반도체",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260310002820-43",
+   "source": "Company:삼성전자",
+   "target": "Segment:삼성전자/DX 부문",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260310002820-43",
+   "source": "Company:삼성전자",
+   "target": "Segment:삼성전자/DS 부문",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260310002820-43",
+   "source": "Company:삼성전자",
+   "target": "Segment:삼성전자/SDC",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260310002820-43",
+   "source": "Company:삼성전자",
+   "target": "Segment:삼성전자/Harman",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "RawMaterial:모바일AP 솔루션",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "RawMaterial:Camera Module",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "RawMaterial:디스플레이 패널",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "RawMaterial:Chemical",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "RawMaterial:Wafer",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "RawMaterial:FPCA",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "RawMaterial:Cover Glass",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "RawMaterial:MCU(Micro Controller Unit)를 포함한 SOC(System-On-Chip)",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "RawMaterial:통신 모듈",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "Company:Qualcomm",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "Company:삼성전기㈜",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "Company:CSOT",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "Company:솔브레인㈜",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "Company:SILTRONIC",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "Company:㈜비에이치",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "Company:Apple",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "Company:NVIDIA",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "Company:WNC",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "Company:MediaTek",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "Company:동우화인켐㈜",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "Company:SK실트론㈜",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "Company:SI FLEX",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "Company:LENS",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002820-46",
+   "source": "Company:삼성전자",
+   "target": "Company:Intel",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002954-274",
+   "source": "Company:삼성전자",
+   "target": "Company:삼성SDI",
+   "key": 0
+  },
+  {
+   "rel": "BELONGS_TO",
+   "source": "Company:SK하이닉스",
+   "target": "Industry:반도체",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260317000635-130",
+   "source": "Company:SK하이닉스",
+   "target": "Segment:SK하이닉스/반도체 부문",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260317000635-131",
+   "source": "Company:SK하이닉스",
+   "target": "RawMaterial:WAFER",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260317000635-131",
+   "source": "Company:SK하이닉스",
+   "target": "RawMaterial:Substrate",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260317000635-131",
+   "source": "Company:SK하이닉스",
+   "target": "RawMaterial:PCB",
+   "key": 0
+  },
+  {
+   "rel": "PEER_OF",
+   "source": "Company:SK하이닉스",
+   "target": "Company:삼성전자",
+   "key": 0
+  },
+  {
+   "rel": "BELONGS_TO",
+   "source": "Company:LG에너지솔루션",
+   "target": "Industry:2차전지",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260312000217-211",
+   "source": "Company:LG에너지솔루션",
+   "target": "Segment:LG에너지솔루션/에너지솔루션",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260312000217-212",
+   "source": "Company:LG에너지솔루션",
+   "target": "RawMaterial:양극재",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260312000217-212",
+   "source": "Company:LG에너지솔루션",
+   "target": "RawMaterial:음극재",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260312000217-212",
+   "source": "Company:LG에너지솔루션",
+   "target": "RawMaterial:분리막",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260312000217-212",
+   "source": "Company:LG에너지솔루션",
+   "target": "RawMaterial:소형 Application용 양극재",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260312000217-210",
+   "source": "Company:LG에너지솔루션",
+   "target": "Market:EV",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260312000217-210",
+   "source": "Company:LG에너지솔루션",
+   "target": "Market:ESS",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260312000217-210",
+   "source": "Company:LG에너지솔루션",
+   "target": "Market:IT기기",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260312000217-210",
+   "source": "Company:LG에너지솔루션",
+   "target": "Market:전동공구",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260312000217-210",
+   "source": "Company:LG에너지솔루션",
+   "target": "Market:LEV",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260312000217-212",
+   "source": "Company:LG에너지솔루션",
+   "target": "Company:㈜LG화학",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260312000217-212",
+   "source": "Company:LG에너지솔루션",
+   "target": "Company:포스코퓨처엠",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260312000217-212",
+   "source": "Company:LG에너지솔루션",
+   "target": "Company:Nichia",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260312000217-212",
+   "source": "Company:LG에너지솔루션",
+   "target": "Company:L&F",
+   "key": 0
+  },
+  {
+   "rel": "PEER_OF",
+   "source": "Company:LG에너지솔루션",
+   "target": "Company:삼성SDI",
+   "key": 0
+  },
+  {
+   "rel": "PEER_OF",
+   "source": "Company:LG에너지솔루션",
+   "target": "Company:에코프로비엠",
+   "key": 0
+  },
+  {
+   "rel": "BELONGS_TO",
+   "source": "Company:삼성SDI",
+   "target": "Industry:2차전지",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260310002954-268",
+   "source": "Company:삼성SDI",
+   "target": "Segment:삼성SDI/에너지솔루션 사업부문",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260310002954-268",
+   "source": "Company:삼성SDI",
+   "target": "Segment:삼성SDI/전자재료 사업부문",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260310002954-270",
+   "source": "Company:삼성SDI",
+   "target": "RawMaterial:극판자재",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260310002954-270",
+   "source": "Company:삼성SDI",
+   "target": "RawMaterial:조립자재",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260310002954-270",
+   "source": "Company:삼성SDI",
+   "target": "RawMaterial:PACK 자재 등",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260310002954-270",
+   "source": "Company:삼성SDI",
+   "target": "RawMaterial:MONOMER 등",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260310002954-270",
+   "source": "Company:삼성SDI",
+   "target": "RawMaterial:SILICA 등",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260310002954-268",
+   "source": "Company:삼성SDI",
+   "target": "Market:AI 산업",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002954-270",
+   "source": "Company:삼성SDI",
+   "target": "Company:유미코아",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002954-270",
+   "source": "Company:삼성SDI",
+   "target": "Company:에코프로이엠",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002954-270",
+   "source": "Company:삼성SDI",
+   "target": "Company:WCP",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002954-270",
+   "source": "Company:삼성SDI",
+   "target": "Company:상신EDP",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002954-270",
+   "source": "Company:삼성SDI",
+   "target": "Company:솔브레인",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002954-270",
+   "source": "Company:삼성SDI",
+   "target": "Company:파워로직스",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002954-270",
+   "source": "Company:삼성SDI",
+   "target": "Company:넥스콘",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318001622-354",
+   "source": "Company:삼성SDI",
+   "target": "Company:에코프로비엠",
+   "key": 0
+  },
+  {
+   "rel": "PEER_OF",
+   "source": "Company:삼성SDI",
+   "target": "Company:에코프로비엠",
+   "key": 1
+  },
+  {
+   "rel": "BELONGS_TO",
+   "source": "Company:에코프로비엠",
+   "target": "Industry:2차전지",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260318001622-347",
+   "source": "Company:에코프로비엠",
+   "target": "Segment:에코프로비엠/전지재료 사업",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260318001622-348",
+   "source": "Company:에코프로비엠",
+   "target": "RawMaterial:전구체",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260318001622-348",
+   "source": "Company:에코프로비엠",
+   "target": "RawMaterial:리튬",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260318001622-346",
+   "source": "Company:에코프로비엠",
+   "target": "Market:전동공구 시장",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260318001622-346",
+   "source": "Company:에코프로비엠",
+   "target": "Market:전기차 시장",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260318001622-346",
+   "source": "Company:에코프로비엠",
+   "target": "Market:북미 시장",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318001622-348",
+   "source": "Company:에코프로비엠",
+   "target": "Company:주식회사 에코프로머티리얼즈",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318001622-348",
+   "source": "Company:에코프로비엠",
+   "target": "Company:에코프로이노베이션",
+   "key": 0
+  },
+  {
+   "rel": "COMPETES_WITH",
+   "chunk": "20260318001622-348",
+   "source": "Company:에코프로비엠",
+   "target": "Company:BYD",
+   "key": 0
+  },
+  {
+   "rel": "COMPETES_WITH",
+   "chunk": "20260318001622-350",
+   "source": "Company:에코프로비엠",
+   "target": "Company:Albemarle",
+   "key": 0
+  },
+  {
+   "rel": "BELONGS_TO",
+   "source": "Company:현대자동차",
+   "target": "Industry:자동차",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260318001394-436",
+   "source": "Company:현대자동차",
+   "target": "Segment:현대자동차/차량부문",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260318001394-435",
+   "source": "Company:현대자동차",
+   "target": "Segment:현대자동차/기타부문",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260318001394-438",
+   "source": "Company:현대자동차",
+   "target": "RawMaterial:모듈/시트",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260318001394-438",
+   "source": "Company:현대자동차",
+   "target": "RawMaterial:강판",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260318001394-438",
+   "source": "Company:현대자동차",
+   "target": "RawMaterial:페인트",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260318001394-438",
+   "source": "Company:현대자동차",
+   "target": "RawMaterial:에어컨",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260318001394-438",
+   "source": "Company:현대자동차",
+   "target": "RawMaterial:범퍼",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260318001394-438",
+   "source": "Company:현대자동차",
+   "target": "RawMaterial:금속소재",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260318001394-438",
+   "source": "Company:현대자동차",
+   "target": "RawMaterial:철광석",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260318001394-438",
+   "source": "Company:현대자동차",
+   "target": "RawMaterial:알루미늄",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260318001394-444",
+   "source": "Company:현대자동차",
+   "target": "Market:북미",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260318001394-444",
+   "source": "Company:현대자동차",
+   "target": "Market:미국",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260318001394-444",
+   "source": "Company:현대자동차",
+   "target": "Market:중남미",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260318001394-444",
+   "source": "Company:현대자동차",
+   "target": "Market:유럽",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260318001394-444",
+   "source": "Company:현대자동차",
+   "target": "Market:터키",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260318001394-444",
+   "source": "Company:현대자동차",
+   "target": "Market:스페인",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260318001394-444",
+   "source": "Company:현대자동차",
+   "target": "Market:아중동",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318001394-438",
+   "source": "Company:현대자동차",
+   "target": "Company:현대모비스",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318001394-438",
+   "source": "Company:현대자동차",
+   "target": "Company:현대제철",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318001394-438",
+   "source": "Company:현대자동차",
+   "target": "Company:KCC",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318001394-438",
+   "source": "Company:현대자동차",
+   "target": "Company:대원산업",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318001394-438",
+   "source": "Company:현대자동차",
+   "target": "Company:현대트랜시스",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318001394-438",
+   "source": "Company:현대자동차",
+   "target": "Company:포스코",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318001394-438",
+   "source": "Company:현대자동차",
+   "target": "Company:현대비앤지스틸",
+   "key": 0
+  },
+  {
+   "rel": "BELONGS_TO",
+   "source": "Company:기아",
+   "target": "Industry:자동차",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260312001224-536",
+   "source": "Company:기아",
+   "target": "Segment:기아/완성차",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260312001224-538",
+   "source": "Company:기아",
+   "target": "RawMaterial:엔진",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260312001224-538",
+   "source": "Company:기아",
+   "target": "RawMaterial:미션",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260312001224-538",
+   "source": "Company:기아",
+   "target": "RawMaterial:모듈",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260312001224-538",
+   "source": "Company:기아",
+   "target": "RawMaterial:철판",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260312001224-538",
+   "source": "Company:기아",
+   "target": "RawMaterial:페인트",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260312001224-538",
+   "source": "Company:기아",
+   "target": "Company:현대모비스",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260312001224-538",
+   "source": "Company:기아",
+   "target": "Company:현대위아",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260312001224-538",
+   "source": "Company:기아",
+   "target": "Company:현대제철",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260312001224-538",
+   "source": "Company:기아",
+   "target": "Company:포스코",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260312001224-538",
+   "source": "Company:기아",
+   "target": "Company:현대자동차",
+   "key": 0
+  },
+  {
+   "rel": "PEER_OF",
+   "source": "Company:기아",
+   "target": "Company:현대자동차",
+   "key": 1
+  },
+  {
+   "rel": "BELONGS_TO",
+   "source": "Company:NAVER",
+   "target": "Industry:인터넷 플랫폼",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260313001021-639",
+   "source": "Company:NAVER",
+   "target": "Segment:NAVER/서치플랫폼",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260313001021-639",
+   "source": "Company:NAVER",
+   "target": "Segment:NAVER/커머스",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260313001021-639",
+   "source": "Company:NAVER",
+   "target": "Segment:NAVER/핀테크",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260313001021-639",
+   "source": "Company:NAVER",
+   "target": "Segment:NAVER/콘텐츠",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260313001021-639",
+   "source": "Company:NAVER",
+   "target": "Segment:NAVER/엔터프라이즈",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260313001021-639",
+   "source": "Company:NAVER",
+   "target": "Market:글로벌 시장",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260313001021-643",
+   "source": "Company:NAVER",
+   "target": "Market:일본 시장",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260313001021-641",
+   "source": "Company:NAVER",
+   "target": "Company:CJ대한통운",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260313001021-641",
+   "source": "Company:NAVER",
+   "target": "Company:넷플릭스",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260313001021-641",
+   "source": "Company:NAVER",
+   "target": "Company:마이크로소프트(MS)",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260313001021-641",
+   "source": "Company:NAVER",
+   "target": "Company:컬리",
+   "key": 0
+  },
+  {
+   "rel": "PEER_OF",
+   "source": "Company:NAVER",
+   "target": "Company:카카오",
+   "key": 0
+  },
+  {
+   "rel": "BELONGS_TO",
+   "source": "Company:카카오",
+   "target": "Industry:인터넷 플랫폼",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260318001423-767",
+   "source": "Company:카카오",
+   "target": "Segment:카카오/플랫폼 부문",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260318001423-767",
+   "source": "Company:카카오",
+   "target": "Segment:카카오/콘텐츠 부문",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318001423-764",
+   "source": "Company:카카오",
+   "target": "Company:SM엔터테인먼트",
+   "key": 0
+  },
+  {
+   "rel": "BELONGS_TO",
+   "source": "Company:아모레퍼시픽",
+   "target": "Industry:화장품",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260318000785-872",
+   "source": "Company:아모레퍼시픽",
+   "target": "Segment:아모레퍼시픽/화장품사업부문",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260318000785-872",
+   "source": "Company:아모레퍼시픽",
+   "target": "Segment:아모레퍼시픽/헤어 앤 뷰티(Hair & Beauty)사업부문",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "RawMaterial:GLYCERINE",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "RawMaterial:Synthetic Ethyl Alcohol 95%",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "RawMaterial:JAUM BALANCING COMPLEX (자음단)",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "RawMaterial:MYRISTIC ACID",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "RawMaterial:ECOROL 16/98P",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "RawMaterial:UHD Dermaon",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "RawMaterial:BUTYLENE GLYCOL(1,3)UK Grad",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "RawMaterial:ACB Yeast Cholesterol JSQI",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260318000785-871",
+   "source": "Company:아모레퍼시픽",
+   "target": "Market:국내",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260318000785-871",
+   "source": "Company:아모레퍼시픽",
+   "target": "Market:해외",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "Company:(주)욱성물산",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "Company:한국알콜산업(주)",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "Company:(주)현대바이오랜드",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "Company:(주)오타종패키징퍼시픽",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "Company:(주)장업시스템",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "Company:(주)코스비전",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "Company:PALM-OLEO SDN.BHD",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "Company:Ecogreen(indonesia)",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "Company:(주)태진화학",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "Company:(주)케이피티",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "Company:(주)아모레퍼시픽",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "Company:(주)모아캠",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "Company:(주)마크로케어",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "Company:(주)펌텍코리아",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "Company:(주)제이유코스앤팩코리아",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "Company:(주)코디",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "Company:(주)씨앤씨인터내셔널",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318000785-873",
+   "source": "Company:아모레퍼시픽",
+   "target": "Company:(주)코스메카코리아",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318000785-874",
+   "source": "Company:아모레퍼시픽",
+   "target": "Company:(주)한국기능성화장품연구센터",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318000785-879",
+   "source": "Company:아모레퍼시픽",
+   "target": "Company:삼일회계법인",
+   "key": 0
+  },
+  {
+   "rel": "BELONGS_TO",
+   "source": "Company:LG생활건강",
+   "target": "Industry:화장품",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260316000985-933",
+   "source": "Company:LG생활건강",
+   "target": "Segment:LG생활건강/Beauty",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260316000985-933",
+   "source": "Company:LG생활건강",
+   "target": "Segment:LG생활건강/HDB",
+   "key": 0
+  },
+  {
+   "rel": "HAS_SEGMENT",
+   "chunk": "20260316000985-933",
+   "source": "Company:LG생활건강",
+   "target": "Segment:LG생활건강/Refreshment",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260316000985-935",
+   "source": "Company:LG생활건강",
+   "target": "RawMaterial:스쿠알란",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260316000985-935",
+   "source": "Company:LG생활건강",
+   "target": "RawMaterial:알부틴",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260316000985-935",
+   "source": "Company:LG생활건강",
+   "target": "RawMaterial:Macadamia Oil",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260316000985-935",
+   "source": "Company:LG생활건강",
+   "target": "RawMaterial:소다회",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260316000985-935",
+   "source": "Company:LG생활건강",
+   "target": "RawMaterial:AOS",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260316000985-935",
+   "source": "Company:LG생활건강",
+   "target": "RawMaterial:우지",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260316000985-935",
+   "source": "Company:LG생활건강",
+   "target": "RawMaterial:Palm Stearin Oil",
+   "key": 0
+  },
+  {
+   "rel": "USES",
+   "chunk": "20260316000985-935",
+   "source": "Company:LG생활건강",
+   "target": "RawMaterial:원액",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260316000985-933",
+   "source": "Company:LG생활건강",
+   "target": "Market:국내외 시장",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260316000985-933",
+   "source": "Company:LG생활건강",
+   "target": "Market:국내 시장",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260316000985-933",
+   "source": "Company:LG생활건강",
+   "target": "Market:색조 화장품 시장",
+   "key": 0
+  },
+  {
+   "rel": "SELLS_TO",
+   "chunk": "20260316000985-933",
+   "source": "Company:LG생활건강",
+   "target": "Market:해외 시장",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260316000985-933",
+   "source": "Company:LG생활건강",
+   "target": "Company:The Coca-Cola Company",
+   "key": 0
+  },
+  {
+   "rel": "PEER_OF",
+   "source": "Company:LG생활건강",
+   "target": "Company:아모레퍼시픽",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002820-43",
+   "source": "Segment:삼성전자/DX 부문",
+   "target": "Product:TV",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002820-43",
+   "source": "Segment:삼성전자/DX 부문",
+   "target": "Product:모니터",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002820-43",
+   "source": "Segment:삼성전자/DX 부문",
+   "target": "Product:냉장고",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002820-43",
+   "source": "Segment:삼성전자/DX 부문",
+   "target": "Product:세탁기",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002820-43",
+   "source": "Segment:삼성전자/DX 부문",
+   "target": "Product:에어컨",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002820-43",
+   "source": "Segment:삼성전자/DX 부문",
+   "target": "Product:스마트폰",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002820-43",
+   "source": "Segment:삼성전자/DX 부문",
+   "target": "Product:네트워크시스템",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002820-43",
+   "source": "Segment:삼성전자/DX 부문",
+   "target": "Product:PC",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002820-43",
+   "source": "Segment:삼성전자/DS 부문",
+   "target": "Product:DRAM",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002820-43",
+   "source": "Segment:삼성전자/DS 부문",
+   "target": "Product:NAND Flash",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002820-43",
+   "source": "Segment:삼성전자/DS 부문",
+   "target": "Product:모바일AP",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002820-43",
+   "source": "Segment:삼성전자/SDC",
+   "target": "Product:스마트폰용 OLED 패널",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002820-43",
+   "source": "Segment:삼성전자/Harman",
+   "target": "Product:디지털 콕핏",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002820-43",
+   "source": "Segment:삼성전자/Harman",
+   "target": "Product:카오디오",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002820-43",
+   "source": "Segment:삼성전자/Harman",
+   "target": "Product:포터블/사운드바 스피커",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002820-44",
+   "source": "Company:Alphabet",
+   "target": "Company:삼성전자",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002820-44",
+   "source": "Company:Apple",
+   "target": "Company:삼성전자",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002820-44",
+   "source": "Company:Deutsche Telekom",
+   "target": "Company:삼성전자",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002820-44",
+   "source": "Company:Hong Kong Techtronics",
+   "target": "Company:삼성전자",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002820-44",
+   "source": "Company:Supreme Electronics",
+   "target": "Company:삼성전자",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260317000635-130",
+   "source": "Segment:SK하이닉스/반도체 부문",
+   "target": "Product:DRAM",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260317000635-130",
+   "source": "Segment:SK하이닉스/반도체 부문",
+   "target": "Product:NAND Flash",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260312000217-211",
+   "source": "Segment:LG에너지솔루션/에너지솔루션",
+   "target": "Product:EV용 배터리",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260312000217-211",
+   "source": "Segment:LG에너지솔루션/에너지솔루션",
+   "target": "Product:ESS용 배터리",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260312000217-211",
+   "source": "Segment:LG에너지솔루션/에너지솔루션",
+   "target": "Product:소형 Application용 배터리",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002954-268",
+   "source": "Segment:삼성SDI/에너지솔루션 사업부문",
+   "target": "Product:중ㆍ대형전지",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002954-268",
+   "source": "Segment:삼성SDI/에너지솔루션 사업부문",
+   "target": "Product:소형전지",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002954-268",
+   "source": "Segment:삼성SDI/에너지솔루션 사업부문",
+   "target": "Product:자동차용 중형전지",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002954-268",
+   "source": "Segment:삼성SDI/에너지솔루션 사업부문",
+   "target": "Product:ESS용 대형전지",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002954-268",
+   "source": "Segment:삼성SDI/전자재료 사업부문",
+   "target": "Product:반도체 소재",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002954-268",
+   "source": "Segment:삼성SDI/전자재료 사업부문",
+   "target": "Product:디스플레이 소재",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260310002954-268",
+   "source": "Segment:삼성SDI/전자재료 사업부문",
+   "target": "Product:OLED 소재",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002954-274",
+   "source": "Company:Bayerische Motoren Werke (\"BMW\")",
+   "target": "Company:삼성SDI",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002954-274",
+   "source": "Company:Volkswagen Group (\"VWG\")",
+   "target": "Company:삼성SDI",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002954-274",
+   "source": "Company:Stellantis",
+   "target": "Company:삼성SDI",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260310002954-274",
+   "source": "Company:AES",
+   "target": "Company:삼성SDI",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001622-347",
+   "source": "Segment:에코프로비엠/전지재료 사업",
+   "target": "Product:NCM811",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001622-347",
+   "source": "Segment:에코프로비엠/전지재료 사업",
+   "target": "Product:CSG",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001622-347",
+   "source": "Segment:에코프로비엠/전지재료 사업",
+   "target": "Product:CDS",
+   "key": 0
+  },
+  {
+   "rel": "SUPPLIES_TO",
+   "chunk": "20260318001622-354",
+   "source": "Company:SK온",
+   "target": "Company:에코프로비엠",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001394-436",
+   "source": "Segment:현대자동차/차량부문",
+   "target": "Product:승용",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001394-436",
+   "source": "Segment:현대자동차/차량부문",
+   "target": "Product:RV",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001394-436",
+   "source": "Segment:현대자동차/차량부문",
+   "target": "Product:소형상용",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001394-436",
+   "source": "Segment:현대자동차/차량부문",
+   "target": "Product:대형상용",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001394-436",
+   "source": "Segment:현대자동차/차량부문",
+   "target": "Product:자동차부품",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001394-435",
+   "source": "Segment:현대자동차/기타부문",
+   "target": "Product:철도차량",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001394-435",
+   "source": "Segment:현대자동차/기타부문",
+   "target": "Product:종합무기체계",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001394-435",
+   "source": "Segment:현대자동차/기타부문",
+   "target": "Product:우주발사체",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001394-435",
+   "source": "Segment:현대자동차/기타부문",
+   "target": "Product:미래무인체계",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001394-435",
+   "source": "Segment:현대자동차/기타부문",
+   "target": "Product:고속철",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001394-435",
+   "source": "Segment:현대자동차/기타부문",
+   "target": "Product:철도시스템 솔루션",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001394-435",
+   "source": "Segment:현대자동차/기타부문",
+   "target": "Product:수소인프라솔루션",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001394-435",
+   "source": "Segment:현대자동차/기타부문",
+   "target": "Product:산업용 로보틱스",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260312001224-536",
+   "source": "Segment:기아/완성차",
+   "target": "Product:모닝",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260312001224-536",
+   "source": "Segment:기아/완성차",
+   "target": "Product:레이",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260312001224-536",
+   "source": "Segment:기아/완성차",
+   "target": "Product:K5",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260312001224-536",
+   "source": "Segment:기아/완성차",
+   "target": "Product:K8",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260312001224-536",
+   "source": "Segment:기아/완성차",
+   "target": "Product:K9",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260312001224-536",
+   "source": "Segment:기아/완성차",
+   "target": "Product:EV4",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260312001224-536",
+   "source": "Segment:기아/완성차",
+   "target": "Product:니로",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260312001224-536",
+   "source": "Segment:기아/완성차",
+   "target": "Product:셀토스",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260313001021-639",
+   "source": "Segment:NAVER/서치플랫폼",
+   "target": "Product:검색",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260313001021-639",
+   "source": "Segment:NAVER/서치플랫폼",
+   "target": "Product:디스플레이",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260313001021-639",
+   "source": "Segment:NAVER/커머스",
+   "target": "Product:커머스 광고",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260313001021-639",
+   "source": "Segment:NAVER/커머스",
+   "target": "Product:중개 및 판매",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260313001021-639",
+   "source": "Segment:NAVER/커머스",
+   "target": "Product:멤버십",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260313001021-639",
+   "source": "Segment:NAVER/핀테크",
+   "target": "Product:페이",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260313001021-639",
+   "source": "Segment:NAVER/핀테크",
+   "target": "Product:플랫폼 서비스",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260313001021-639",
+   "source": "Segment:NAVER/콘텐츠",
+   "target": "Product:웹툰",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260313001021-639",
+   "source": "Segment:NAVER/콘텐츠",
+   "target": "Product:SNOW",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260313001021-639",
+   "source": "Segment:NAVER/엔터프라이즈",
+   "target": "Product:NCP",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260313001021-639",
+   "source": "Segment:NAVER/엔터프라이즈",
+   "target": "Product:웍스",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260313001021-639",
+   "source": "Segment:NAVER/엔터프라이즈",
+   "target": "Product:랩스",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001423-767",
+   "source": "Segment:카카오/플랫폼 부문",
+   "target": "Product:카카오톡",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001423-767",
+   "source": "Segment:카카오/플랫폼 부문",
+   "target": "Product:선물하기",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001423-767",
+   "source": "Segment:카카오/플랫폼 부문",
+   "target": "Product:다음(Daum)",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001423-767",
+   "source": "Segment:카카오/플랫폼 부문",
+   "target": "Product:카카오T",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001423-767",
+   "source": "Segment:카카오/콘텐츠 부문",
+   "target": "Product:모바일 및 PC 게임",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001423-767",
+   "source": "Segment:카카오/콘텐츠 부문",
+   "target": "Product:음원음반 유통",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001423-767",
+   "source": "Segment:카카오/콘텐츠 부문",
+   "target": "Product:레이블",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001423-767",
+   "source": "Segment:카카오/콘텐츠 부문",
+   "target": "Product:음원플랫폼",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001423-767",
+   "source": "Segment:카카오/콘텐츠 부문",
+   "target": "Product:픽코마",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001423-767",
+   "source": "Segment:카카오/콘텐츠 부문",
+   "target": "Product:카카오페이지",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001423-767",
+   "source": "Segment:카카오/콘텐츠 부문",
+   "target": "Product:카카오웹툰",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318001423-767",
+   "source": "Segment:카카오/콘텐츠 부문",
+   "target": "Product:영상제작 등",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318000785-872",
+   "source": "Segment:아모레퍼시픽/화장품사업부문",
+   "target": "Product:기초",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318000785-872",
+   "source": "Segment:아모레퍼시픽/화장품사업부문",
+   "target": "Product:메이크업",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318000785-872",
+   "source": "Segment:아모레퍼시픽/화장품사업부문",
+   "target": "Product:기타",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318000785-872",
+   "source": "Segment:아모레퍼시픽/화장품사업부문",
+   "target": "Product:설화수 자음2종",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318000785-872",
+   "source": "Segment:아모레퍼시픽/화장품사업부문",
+   "target": "Product:라네즈 립슬리핑마스크",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318000785-872",
+   "source": "Segment:아모레퍼시픽/화장품사업부문",
+   "target": "Product:헤라 블랙쿠션",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318000785-872",
+   "source": "Segment:아모레퍼시픽/헤어 앤 뷰티(Hair & Beauty)사업부문",
+   "target": "Product:개인용생활용품",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318000785-872",
+   "source": "Segment:아모레퍼시픽/헤어 앤 뷰티(Hair & Beauty)사업부문",
+   "target": "Product:미쟝센 퍼펙트세럼",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260318000785-872",
+   "source": "Segment:아모레퍼시픽/헤어 앤 뷰티(Hair & Beauty)사업부문",
+   "target": "Product:려 자양윤모샴푸",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260316000985-933",
+   "source": "Segment:LG생활건강/Beauty",
+   "target": "Product:더후",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260316000985-933",
+   "source": "Segment:LG생활건강/Beauty",
+   "target": "Product:숨37˚",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260316000985-933",
+   "source": "Segment:LG생활건강/Beauty",
+   "target": "Product:오휘",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260316000985-933",
+   "source": "Segment:LG생활건강/Beauty",
+   "target": "Product:빌리프",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260316000985-933",
+   "source": "Segment:LG생활건강/Beauty",
+   "target": "Product:CNP",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260316000985-933",
+   "source": "Segment:LG생활건강/Beauty",
+   "target": "Product:더페이스샵",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260316000985-933",
+   "source": "Segment:LG생활건강/Beauty",
+   "target": "Product:글린트",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260316000985-933",
+   "source": "Segment:LG생활건강/Beauty",
+   "target": "Product:프레시안",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260316000985-933",
+   "source": "Segment:LG생활건강/HDB",
+   "target": "Product:샴푸",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260316000985-933",
+   "source": "Segment:LG생활건강/HDB",
+   "target": "Product:바디워시",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260316000985-933",
+   "source": "Segment:LG생활건강/HDB",
+   "target": "Product:치약",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260316000985-933",
+   "source": "Segment:LG생활건강/Refreshment",
+   "target": "Product:코카콜라",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260316000985-933",
+   "source": "Segment:LG생활건강/Refreshment",
+   "target": "Product:주스",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260316000985-933",
+   "source": "Segment:LG생활건강/Refreshment",
+   "target": "Product:커피",
+   "key": 0
+  },
+  {
+   "rel": "OFFERS",
+   "chunk": "20260316000985-933",
+   "source": "Segment:LG생활건강/Refreshment",
+   "target": "Product:생수",
+   "key": 0
+  }
+ ]
+}

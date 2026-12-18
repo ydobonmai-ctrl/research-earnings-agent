@@ -1,0 +1,169 @@
+"""생성된 코멘트를 LLM 없이 규칙으로 검증한다.
+
+1) 숫자: 본문의 금액(조/억)·비율(%)·증감폭(%p)을 모두 뽑아 팩트 테이블과 대조
+2) 방향: '12% 감소'처럼 방향어가 붙은 비율은 부호까지 대조
+3) 상태어: 흑자전환/적자전환 등은 팩트에 있는 경우에만 허용
+   단, [S#]를 인용한 문장의 숫자는 인용한 근거 원문에 같은 숫자가 있으면 허용(예: 공시에 적힌 투자 금액)
+4) 근거: 원인을 말하는 문장(…영향, …때문)은 검색 근거 [S#] 인용 필수, 인용 번호는 실제 검색 결과여야 함
+5) 최상급: '사상 최대'·'역대'처럼 팩트 테이블 기간으로 확인할 수 없는 표현은 [S#] 인용이 있어야 함
+"""
+from __future__ import annotations
+
+import re
+from dataclasses import asdict, dataclass
+
+from .financials import allowed_numbers
+
+NEG = ("감소", "하락", "줄", "축소", "악화", "둔화", "역성장")
+POS = ("증가", "상승", "늘", "확대", "개선", "성장")
+TURN_WORDS = ("흑자전환", "적자전환", "적자축소", "적자확대")
+CAUSE_WORDS = ("영향", "때문", "덕분", "기인", "효과", "요인", "견인", "부진으로", "호조로")
+
+AMOUNT_RE = re.compile(
+    r"(?P<sign>[-+−△▲▽])?\s*(?:(?P<jo>\d+(?:\.\d+)?)\s*조(?:\s*원)?)?\s*(?:(?P<eok>\d{1,3}(?:,\d{3})*(?:\.\d+)?|\d+(?:\.\d+)?)\s*억(?:\s*원)?)?"
+)
+PCT_RE = re.compile(r"(?P<sign>[-+−△▲▽])?\s*(?P<num>\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)\s*(?P<unit>%\s*p|%p|%포인트|%P|퍼센트포인트|%)")
+SUPERLATIVE_RE = re.compile(r"사상\s*(?:최대|최고|최저|첫)|역대|신기록|최대\s*실적|최고\s*실적|분기\s*최대|창사\s*이래")
+CITE_RE = re.compile(r"\[S(\d+)\]")
+
+
+@dataclass
+class Claim:
+    text: str
+    kind: str          # amount | pct | pp
+    value: float
+    tol: float
+    status: str = "unsupported"   # ok | wrong_sign | unsupported
+    matched: str | None = None
+    after: str = ""               # 숫자 뒤 문맥(‘돌파’ 같은 하한 표현 판별용)
+
+
+def _decimals(s: str) -> int:
+    return len(s.split(".")[1]) if "." in s else 0
+
+
+def _direction(after: str) -> int:
+    after = after[:10]
+    n = min((after.find(w) for w in NEG if w in after), default=99)
+    p = min((after.find(w) for w in POS if w in after), default=99)
+    if n == p == 99:
+        return 0
+    return -1 if n < p else 1
+
+
+def extract_claims(text: str) -> list[Claim]:
+    claims: list[Claim] = []
+    taken: list[tuple[int, int]] = []
+    for m in PCT_RE.finditer(text):
+        num = float(m.group("num").replace(",", ""))
+        unit = m.group("unit").replace(" ", "")
+        kind = "pct" if unit == "%" else "pp"
+        sign = -1 if m.group("sign") in ("-", "−", "△", "▽") else (1 if m.group("sign") in ("+", "▲") else 0)
+        d = sign or _direction(text[m.end():])
+        val = num * (d if d else 1)
+        c = Claim(m.group(0).strip(), kind, val, 0.5 * 10 ** -_decimals(m.group("num")) + 0.06)
+        c.matched = "signed" if d else "abs"
+        claims.append(c)
+        taken.append(m.span())
+    for m in AMOUNT_RE.finditer(text):
+        if not (m.group("jo") or m.group("eok")):
+            continue
+        if any(a <= m.start() < b for a, b in taken):
+            continue
+        jo = float(m.group("jo")) if m.group("jo") else 0.0
+        eok = float(m.group("eok").replace(",", "")) if m.group("eok") else 0.0
+        val = jo * 10000 + eok
+        if m.group("eok"):
+            tol = 0.5 * 10 ** -_decimals(m.group("eok")) + 1.0
+        else:
+            tol = 5000 * 10 ** -_decimals(m.group("jo"))
+        sign = m.group("sign")
+        if sign in ("-", "−", "△", "▽"):
+            val = -val
+        claims.append(Claim(m.group(0).strip(), "amount", val, tol, matched="signed" if sign else "abs", after=text[m.end():m.end() + 6]))
+    return claims
+
+
+def _match(c: Claim, allowed: list[dict]) -> None:
+    mode = c.matched
+    c.matched = None
+    for a in allowed:
+        if a["kind"] != c.kind:
+            continue
+        if abs(c.value - a["value"]) <= c.tol:
+            c.status, c.matched = "ok", a["ref"]
+            return
+    for a in allowed:  # 크기는 맞는데 방향이 틀린 경우
+        if a["kind"] == c.kind and abs(abs(c.value) - abs(a["value"])) <= c.tol:
+            if mode == "abs":
+                c.status, c.matched = "ok", a["ref"]  # 방향 표현이 없으면 크기만 본다
+            else:
+                c.status, c.matched = "wrong_sign", a["ref"]
+            return
+
+
+LOWER_BOUND_RE = re.compile(r"\s*(?:을|를)?\s*(?:돌파|넘|상회|이상|웃돌)")
+SENT_RE = re.compile(r"\n+|(?<=\.)\s+")
+
+
+def verify(text: str, fact: dict, peer_facts: list[dict] | None = None, n_sources: int = 0,
+           sources: list[str] | None = None) -> dict:
+    allowed = allowed_numbers(fact)
+    for pf in peer_facts or []:
+        allowed += [dict(a, ref=f"{pf['company']}:{a['ref']}") for a in allowed_numbers(pf)]
+    if sources is not None:
+        n_sources = len(sources)
+    src_claims = [extract_claims(t) for t in (sources or [])]
+
+    claims: list[Claim] = []
+    for sent in SENT_RE.split(text):
+        cs = extract_claims(sent)
+        cited = [int(n) for n in CITE_RE.findall(sent) if 1 <= int(n) <= len(src_claims)]
+        for c in cs:
+            _match(c, allowed)
+            if c.status == "unsupported" and c.kind == "amount" and LOWER_BOUND_RE.match(c.after):
+                # 'N조 원 돌파/상회/이상' 은 실제 값이 N 이상(10% 이내)이면 맞는 표현
+                for a in allowed:
+                    if a["kind"] == "amount" and c.value <= a["value"] <= c.value * 1.1:
+                        c.status, c.matched = "ok", a["ref"] + "(하한 표현)"
+                        break
+            if c.status == "unsupported" and cited:  # 인용한 원문에 같은 숫자가 있는지
+                for n in cited:
+                    if any(sc.kind == c.kind and abs(abs(sc.value) - abs(c.value)) <= c.tol for sc in src_claims[n - 1]):
+                        c.status, c.matched = "ok", f"S{n} 원문"
+                        break
+        claims += cs
+
+    issues: list[str] = []
+    for c in claims:
+        if c.status == "unsupported":
+            issues.append(f"팩트 테이블에 없는 숫자: '{c.text}'")
+        elif c.status == "wrong_sign":
+            issues.append(f"방향(증가/감소)이 틀린 숫자: '{c.text}' (실제 {c.matched})")
+
+    turns = {it.get("yoy_turn") for it in fact["metrics"].values()} | {it.get("qoq_turn") for it in fact["metrics"].values()}
+    for pf in peer_facts or []:
+        turns |= {it.get("yoy_turn") for it in pf["metrics"].values()} | {it.get("qoq_turn") for it in pf["metrics"].values()}
+    for w in TURN_WORDS:
+        if w in text and w not in turns:
+            issues.append(f"팩트에 없는 상태 표현: '{w}'")
+
+    for n in CITE_RE.findall(text):
+        if not 1 <= int(n) <= n_sources:
+            issues.append(f"존재하지 않는 근거 번호: [S{n}]")
+    for sent in SENT_RE.split(text):
+        if any(w in sent for w in CAUSE_WORDS) and not CITE_RE.search(sent):
+            issues.append(f"근거 인용 없는 원인 서술: '{sent.strip()[:60]}'")
+        m = SUPERLATIVE_RE.search(sent)
+        if m and not CITE_RE.search(sent):
+            issues.append(f"근거 없는 최상급 표현: '{m.group(0)}' ('{sent.strip()[:40]}')")
+
+    n_ok = sum(c.status == "ok" for c in claims)
+    return {
+        "passed": not issues,
+        "n_numbers": len(claims),
+        "n_ok": n_ok,
+        "n_bad": len(claims) - n_ok,
+        "issues": issues,
+        "claims": [asdict(c) for c in claims],
+    }

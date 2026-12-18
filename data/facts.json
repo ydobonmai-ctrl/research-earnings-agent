@@ -1,0 +1,6991 @@
+{
+ "삼성전자": {
+  "2024Q1": {
+   "company": "삼성전자",
+   "period": "2024Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20240516001421",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 719156,
+     "prev_q_eok": null,
+     "prev_y_eok": 637454,
+     "qoq_pct": null,
+     "yoy_pct": 12.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 66060,
+     "prev_q_eok": null,
+     "prev_y_eok": 6402,
+     "qoq_pct": null,
+     "yoy_pct": 931.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 67547,
+     "prev_q_eok": null,
+     "prev_y_eok": 15746,
+     "qoq_pct": null,
+     "yoy_pct": 329.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 9.2,
+   "op_margin_prev_q_pct": null,
+   "op_margin_prev_y_pct": 1.0,
+   "op_margin_yoy_pp": 8.2,
+   "op_margin_qoq_pp": null
+  },
+  "2024Q2": {
+   "company": "삼성전자",
+   "period": "2024Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20240814003284",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 740683,
+     "prev_q_eok": 719156,
+     "prev_y_eok": 600055,
+     "qoq_pct": 3.0,
+     "yoy_pct": 23.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 104439,
+     "prev_q_eok": 66060,
+     "prev_y_eok": 6685,
+     "qoq_pct": 58.1,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 98413,
+     "prev_q_eok": 67547,
+     "prev_y_eok": 17236,
+     "qoq_pct": 45.7,
+     "yoy_pct": 471.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [
+    "영업이익: 전년동기 기준값이 작아 증감률 대신 금액 비교 권장"
+   ],
+   "ytd": {
+    "revenue": {
+     "value_eok": 1459839,
+     "prev_y_eok": 1237509,
+     "yoy_pct": 18.0
+    },
+    "op_income": {
+     "value_eok": 170499,
+     "prev_y_eok": 13087,
+     "yoy_pct": 1202.8
+    },
+    "net_income": {
+     "value_eok": 165961,
+     "prev_y_eok": 32982,
+     "yoy_pct": 403.2
+    },
+    "op_margin_pct": 11.7
+   },
+   "op_margin_pct": 14.1,
+   "op_margin_prev_q_pct": 9.2,
+   "op_margin_prev_y_pct": 1.1,
+   "op_margin_yoy_pp": 13.0,
+   "op_margin_qoq_pp": 4.9
+  },
+  "2024Q3": {
+   "company": "삼성전자",
+   "period": "2024Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20241114002642",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 790987,
+     "prev_q_eok": 740683,
+     "prev_y_eok": 674047,
+     "qoq_pct": 6.8,
+     "yoy_pct": 17.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 91834,
+     "prev_q_eok": 104439,
+     "prev_y_eok": 24335,
+     "qoq_pct": -12.1,
+     "yoy_pct": 277.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 101009,
+     "prev_q_eok": 98413,
+     "prev_y_eok": 58442,
+     "qoq_pct": 2.6,
+     "yoy_pct": 72.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 2250826,
+     "prev_y_eok": 1911556,
+     "yoy_pct": 17.7
+    },
+    "op_income": {
+     "value_eok": 262333,
+     "prev_y_eok": 37423,
+     "yoy_pct": 601.0
+    },
+    "net_income": {
+     "value_eok": 266970,
+     "prev_y_eok": 91423,
+     "yoy_pct": 192.0
+    },
+    "op_margin_pct": 11.7
+   },
+   "op_margin_pct": 11.6,
+   "op_margin_prev_q_pct": 14.1,
+   "op_margin_prev_y_pct": 3.6,
+   "op_margin_yoy_pp": 8.0,
+   "op_margin_qoq_pp": -2.5
+  },
+  "2024Q4": {
+   "company": "삼성전자",
+   "period": "2024Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20250311001085",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 757883,
+     "prev_q_eok": 790987,
+     "prev_y_eok": 677799,
+     "qoq_pct": -4.2,
+     "yoy_pct": 11.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 64927,
+     "prev_q_eok": 91834,
+     "prev_y_eok": 28247,
+     "qoq_pct": -29.3,
+     "yoy_pct": 129.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 77544,
+     "prev_q_eok": 101009,
+     "prev_y_eok": 63448,
+     "qoq_pct": -23.2,
+     "yoy_pct": 22.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 3008709,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_income": {
+     "value_eok": 327260,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": 344514,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_margin_pct": 10.9
+   },
+   "op_margin_pct": 8.6,
+   "op_margin_prev_q_pct": 11.6,
+   "op_margin_prev_y_pct": 4.2,
+   "op_margin_yoy_pp": 4.4,
+   "op_margin_qoq_pp": -3.0
+  },
+  "2025Q1": {
+   "company": "삼성전자",
+   "period": "2025Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20250515001922",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 791405,
+     "prev_q_eok": 757883,
+     "prev_y_eok": 719156,
+     "qoq_pct": 4.4,
+     "yoy_pct": 10.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 66853,
+     "prev_q_eok": 64927,
+     "prev_y_eok": 66060,
+     "qoq_pct": 3.0,
+     "yoy_pct": 1.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 82229,
+     "prev_q_eok": 77544,
+     "prev_y_eok": 67547,
+     "qoq_pct": 6.0,
+     "yoy_pct": 21.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 8.4,
+   "op_margin_prev_q_pct": 8.6,
+   "op_margin_prev_y_pct": 9.2,
+   "op_margin_yoy_pp": -0.7,
+   "op_margin_qoq_pp": -0.1
+  },
+  "2025Q2": {
+   "company": "삼성전자",
+   "period": "2025Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20250814003156",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 745663,
+     "prev_q_eok": 791405,
+     "prev_y_eok": 740683,
+     "qoq_pct": -5.8,
+     "yoy_pct": 0.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 46761,
+     "prev_q_eok": 66853,
+     "prev_y_eok": 104439,
+     "qoq_pct": -30.1,
+     "yoy_pct": -55.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 51164,
+     "prev_q_eok": 82229,
+     "prev_y_eok": 98413,
+     "qoq_pct": -37.8,
+     "yoy_pct": -48.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 1537068,
+     "prev_y_eok": 1459839,
+     "yoy_pct": 5.3
+    },
+    "op_income": {
+     "value_eok": 113613,
+     "prev_y_eok": 170499,
+     "yoy_pct": -33.4
+    },
+    "net_income": {
+     "value_eok": 133393,
+     "prev_y_eok": 165961,
+     "yoy_pct": -19.6
+    },
+    "op_margin_pct": 7.4
+   },
+   "op_margin_pct": 6.3,
+   "op_margin_prev_q_pct": 8.4,
+   "op_margin_prev_y_pct": 14.1,
+   "op_margin_yoy_pp": -7.8,
+   "op_margin_qoq_pp": -2.2
+  },
+  "2025Q3": {
+   "company": "삼성전자",
+   "period": "2025Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20251114002447",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 860617,
+     "prev_q_eok": 745663,
+     "prev_y_eok": 790987,
+     "qoq_pct": 15.4,
+     "yoy_pct": 8.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 121661,
+     "prev_q_eok": 46761,
+     "prev_y_eok": 91834,
+     "qoq_pct": 160.2,
+     "yoy_pct": 32.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 122257,
+     "prev_q_eok": 51164,
+     "prev_y_eok": 101009,
+     "qoq_pct": 139.0,
+     "yoy_pct": 21.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 2397686,
+     "prev_y_eok": 2250826,
+     "yoy_pct": 6.5
+    },
+    "op_income": {
+     "value_eok": 235274,
+     "prev_y_eok": 262333,
+     "yoy_pct": -10.3
+    },
+    "net_income": {
+     "value_eok": 255651,
+     "prev_y_eok": 266970,
+     "yoy_pct": -4.2
+    },
+    "op_margin_pct": 9.8
+   },
+   "op_margin_pct": 14.1,
+   "op_margin_prev_q_pct": 6.3,
+   "op_margin_prev_y_pct": 11.6,
+   "op_margin_yoy_pp": 2.5,
+   "op_margin_qoq_pp": 7.9
+  },
+  "2025Q4": {
+   "company": "삼성전자",
+   "period": "2025Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20260310002820",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 938374,
+     "prev_q_eok": 860617,
+     "prev_y_eok": 757883,
+     "qoq_pct": 9.0,
+     "yoy_pct": 23.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 200737,
+     "prev_q_eok": 121661,
+     "prev_y_eok": 64927,
+     "qoq_pct": 65.0,
+     "yoy_pct": 209.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 196417,
+     "prev_q_eok": 122257,
+     "prev_y_eok": 77544,
+     "qoq_pct": 60.7,
+     "yoy_pct": 153.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 3336059,
+     "prev_y_eok": 3008709,
+     "yoy_pct": 10.9
+    },
+    "op_income": {
+     "value_eok": 436011,
+     "prev_y_eok": 327260,
+     "yoy_pct": 33.2
+    },
+    "net_income": {
+     "value_eok": 452068,
+     "prev_y_eok": 344514,
+     "yoy_pct": 31.2
+    },
+    "op_margin_pct": 13.1
+   },
+   "op_margin_pct": 21.4,
+   "op_margin_prev_q_pct": 14.1,
+   "op_margin_prev_y_pct": 8.6,
+   "op_margin_yoy_pp": 12.8,
+   "op_margin_qoq_pp": 7.3
+  },
+  "2026Q1": {
+   "company": "삼성전자",
+   "period": "2026Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20260515002181",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 1338734,
+     "prev_q_eok": 938374,
+     "prev_y_eok": 791405,
+     "qoq_pct": 42.7,
+     "yoy_pct": 69.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 572328,
+     "prev_q_eok": 200737,
+     "prev_y_eok": 66853,
+     "qoq_pct": 185.1,
+     "yoy_pct": 756.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 472253,
+     "prev_q_eok": 196417,
+     "prev_y_eok": 82229,
+     "qoq_pct": 140.4,
+     "yoy_pct": 474.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 42.8,
+   "op_margin_prev_q_pct": 21.4,
+   "op_margin_prev_y_pct": 8.4,
+   "op_margin_yoy_pp": 34.3,
+   "op_margin_qoq_pp": 21.4
+  },
+  "2026Q2": {
+   "company": "삼성전자",
+   "period": "2026Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20260814003699",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 1714995,
+     "prev_q_eok": 1338734,
+     "prev_y_eok": 745663,
+     "qoq_pct": 28.1,
+     "yoy_pct": 130.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 894924,
+     "prev_q_eok": 572328,
+     "prev_y_eok": 46761,
+     "qoq_pct": 56.4,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 716245,
+     "prev_q_eok": 472253,
+     "prev_y_eok": 51164,
+     "qoq_pct": 51.7,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [
+    "영업이익: 전년동기 기준값이 작아 증감률 대신 금액 비교 권장",
+    "순이익: 전년동기 기준값이 작아 증감률 대신 금액 비교 권장"
+   ],
+   "ytd": {
+    "revenue": {
+     "value_eok": 3053729,
+     "prev_y_eok": 1537068,
+     "yoy_pct": 98.7
+    },
+    "op_income": {
+     "value_eok": 1467252,
+     "prev_y_eok": 113613,
+     "yoy_pct": 1191.4
+    },
+    "net_income": {
+     "value_eok": 1188497,
+     "prev_y_eok": 133393,
+     "yoy_pct": 791.0
+    },
+    "op_margin_pct": 48.0
+   },
+   "op_margin_pct": 52.2,
+   "op_margin_prev_q_pct": 42.8,
+   "op_margin_prev_y_pct": 6.3,
+   "op_margin_yoy_pp": 45.9,
+   "op_margin_qoq_pp": 9.4
+  },
+  "2026Q3": {
+   "company": "삼성전자",
+   "period": "2026Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20261116001482",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 1952532,
+     "prev_q_eok": 1714995,
+     "prev_y_eok": 860617,
+     "qoq_pct": 13.9,
+     "yoy_pct": 126.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 1074405,
+     "prev_q_eok": 894924,
+     "prev_y_eok": 121661,
+     "qoq_pct": 20.1,
+     "yoy_pct": 783.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 751361,
+     "prev_q_eok": 716245,
+     "prev_y_eok": 122257,
+     "qoq_pct": 4.9,
+     "yoy_pct": 514.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 5006261,
+     "prev_y_eok": 2397686,
+     "yoy_pct": 108.8
+    },
+    "op_income": {
+     "value_eok": 2541657,
+     "prev_y_eok": 235274,
+     "yoy_pct": 980.3
+    },
+    "net_income": {
+     "value_eok": 1939859,
+     "prev_y_eok": 255651,
+     "yoy_pct": 658.8
+    },
+    "op_margin_pct": 50.8
+   },
+   "op_margin_pct": 55.0,
+   "op_margin_prev_q_pct": 52.2,
+   "op_margin_prev_y_pct": 14.1,
+   "op_margin_yoy_pp": 40.9,
+   "op_margin_qoq_pp": 2.8
+  }
+ },
+ "SK하이닉스": {
+  "2024Q1": {
+   "company": "SK하이닉스",
+   "period": "2024Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20240516001638",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 124296,
+     "prev_q_eok": null,
+     "prev_y_eok": 50881,
+     "qoq_pct": null,
+     "yoy_pct": 144.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 28860,
+     "prev_q_eok": null,
+     "prev_y_eok": -34023,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": "흑자전환"
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 19170,
+     "prev_q_eok": null,
+     "prev_y_eok": -25855,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": "흑자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 23.2,
+   "op_margin_prev_q_pct": null,
+   "op_margin_prev_y_pct": -66.9,
+   "op_margin_yoy_pp": 90.1,
+   "op_margin_qoq_pp": null
+  },
+  "2024Q2": {
+   "company": "SK하이닉스",
+   "period": "2024Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20240814001887",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 164233,
+     "prev_q_eok": 124296,
+     "prev_y_eok": 73059,
+     "qoq_pct": 32.1,
+     "yoy_pct": 124.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 54685,
+     "prev_q_eok": 28860,
+     "prev_y_eok": -28821,
+     "qoq_pct": 89.5,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": "흑자전환"
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 41200,
+     "prev_q_eok": 19170,
+     "prev_y_eok": -29879,
+     "qoq_pct": 114.9,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": "흑자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 288529,
+     "prev_y_eok": 123940,
+     "yoy_pct": 132.8
+    },
+    "op_income": {
+     "value_eok": 83546,
+     "prev_y_eok": -62844,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": 60370,
+     "prev_y_eok": -55734,
+     "yoy_pct": null
+    },
+    "op_margin_pct": 29.0
+   },
+   "op_margin_pct": 33.3,
+   "op_margin_prev_q_pct": 23.2,
+   "op_margin_prev_y_pct": -39.4,
+   "op_margin_yoy_pp": 72.7,
+   "op_margin_qoq_pp": 10.1
+  },
+  "2024Q3": {
+   "company": "SK하이닉스",
+   "period": "2024Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20241114001712",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 175731,
+     "prev_q_eok": 164233,
+     "prev_y_eok": 90662,
+     "qoq_pct": 7.0,
+     "yoy_pct": 93.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 70300,
+     "prev_q_eok": 54685,
+     "prev_y_eok": -17920,
+     "qoq_pct": 28.6,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": "흑자전환"
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 57534,
+     "prev_q_eok": 41200,
+     "prev_y_eok": -21847,
+     "qoq_pct": 39.6,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": "흑자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 464259,
+     "prev_y_eok": 214602,
+     "yoy_pct": 116.3
+    },
+    "op_income": {
+     "value_eok": 153845,
+     "prev_y_eok": -80763,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": 117904,
+     "prev_y_eok": -77581,
+     "yoy_pct": null
+    },
+    "op_margin_pct": 33.1
+   },
+   "op_margin_pct": 40.0,
+   "op_margin_prev_q_pct": 33.3,
+   "op_margin_prev_y_pct": -19.8,
+   "op_margin_yoy_pp": 59.8,
+   "op_margin_qoq_pp": 6.7
+  },
+  "2024Q4": {
+   "company": "SK하이닉스",
+   "period": "2024Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20250319000665",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 197670,
+     "prev_q_eok": 175731,
+     "prev_y_eok": 113055,
+     "qoq_pct": 12.5,
+     "yoy_pct": 74.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 80828,
+     "prev_q_eok": 70300,
+     "prev_y_eok": 3460,
+     "qoq_pct": 15.0,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 80065,
+     "prev_q_eok": 57534,
+     "prev_y_eok": -13794,
+     "qoq_pct": 39.2,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": "흑자전환"
+    }
+   },
+   "notes": [
+    "영업이익: 전년동기 기준값이 작아 증감률 대신 금액 비교 권장"
+   ],
+   "ytd": {
+    "revenue": {
+     "value_eok": 661930,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_income": {
+     "value_eok": 234673,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": 197969,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_margin_pct": 35.5
+   },
+   "op_margin_pct": 40.9,
+   "op_margin_prev_q_pct": 40.0,
+   "op_margin_prev_y_pct": 3.1,
+   "op_margin_yoy_pp": 37.8,
+   "op_margin_qoq_pp": 0.9
+  },
+  "2025Q1": {
+   "company": "SK하이닉스",
+   "period": "2025Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20250515002103",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 176391,
+     "prev_q_eok": 197670,
+     "prev_y_eok": 124296,
+     "qoq_pct": -10.8,
+     "yoy_pct": 41.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 74405,
+     "prev_q_eok": 80828,
+     "prev_y_eok": 28860,
+     "qoq_pct": -7.9,
+     "yoy_pct": 157.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 81082,
+     "prev_q_eok": 80065,
+     "prev_y_eok": 19170,
+     "qoq_pct": 1.3,
+     "yoy_pct": 323.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 42.2,
+   "op_margin_prev_q_pct": 40.9,
+   "op_margin_prev_y_pct": 23.2,
+   "op_margin_yoy_pp": 19.0,
+   "op_margin_qoq_pp": 1.3
+  },
+  "2025Q2": {
+   "company": "SK하이닉스",
+   "period": "2025Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20250814003049",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 222320,
+     "prev_q_eok": 176391,
+     "prev_y_eok": 164233,
+     "qoq_pct": 26.0,
+     "yoy_pct": 35.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 92129,
+     "prev_q_eok": 74405,
+     "prev_y_eok": 54685,
+     "qoq_pct": 23.8,
+     "yoy_pct": 68.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 69962,
+     "prev_q_eok": 81082,
+     "prev_y_eok": 41200,
+     "qoq_pct": -13.7,
+     "yoy_pct": 69.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 398711,
+     "prev_y_eok": 288529,
+     "yoy_pct": 38.2
+    },
+    "op_income": {
+     "value_eok": 166534,
+     "prev_y_eok": 83546,
+     "yoy_pct": 99.3
+    },
+    "net_income": {
+     "value_eok": 151044,
+     "prev_y_eok": 60370,
+     "yoy_pct": 150.2
+    },
+    "op_margin_pct": 41.8
+   },
+   "op_margin_pct": 41.4,
+   "op_margin_prev_q_pct": 42.2,
+   "op_margin_prev_y_pct": 33.3,
+   "op_margin_yoy_pp": 8.1,
+   "op_margin_qoq_pp": -0.7
+  },
+  "2025Q3": {
+   "company": "SK하이닉스",
+   "period": "2025Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20251114001805",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 244489,
+     "prev_q_eok": 222320,
+     "prev_y_eok": 175731,
+     "qoq_pct": 10.0,
+     "yoy_pct": 39.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 113834,
+     "prev_q_eok": 92129,
+     "prev_y_eok": 70300,
+     "qoq_pct": 23.6,
+     "yoy_pct": 61.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 125975,
+     "prev_q_eok": 69962,
+     "prev_y_eok": 57534,
+     "qoq_pct": 80.1,
+     "yoy_pct": 119.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 643200,
+     "prev_y_eok": 464259,
+     "yoy_pct": 38.5
+    },
+    "op_income": {
+     "value_eok": 280367,
+     "prev_y_eok": 153845,
+     "yoy_pct": 82.2
+    },
+    "net_income": {
+     "value_eok": 277019,
+     "prev_y_eok": 117904,
+     "yoy_pct": 135.0
+    },
+    "op_margin_pct": 43.6
+   },
+   "op_margin_pct": 46.6,
+   "op_margin_prev_q_pct": 41.4,
+   "op_margin_prev_y_pct": 40.0,
+   "op_margin_yoy_pp": 6.6,
+   "op_margin_qoq_pp": 5.1
+  },
+  "2025Q4": {
+   "company": "SK하이닉스",
+   "period": "2025Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20260317000635",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 328267,
+     "prev_q_eok": 244489,
+     "prev_y_eok": 197670,
+     "qoq_pct": 34.3,
+     "yoy_pct": 66.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 191696,
+     "prev_q_eok": 113834,
+     "prev_y_eok": 80828,
+     "qoq_pct": 68.4,
+     "yoy_pct": 137.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 152460,
+     "prev_q_eok": 125975,
+     "prev_y_eok": 80065,
+     "qoq_pct": 21.0,
+     "yoy_pct": 90.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 971467,
+     "prev_y_eok": 661930,
+     "yoy_pct": 46.8
+    },
+    "op_income": {
+     "value_eok": 472063,
+     "prev_y_eok": 234673,
+     "yoy_pct": 101.2
+    },
+    "net_income": {
+     "value_eok": 429479,
+     "prev_y_eok": 197969,
+     "yoy_pct": 116.9
+    },
+    "op_margin_pct": 48.6
+   },
+   "op_margin_pct": 58.4,
+   "op_margin_prev_q_pct": 46.6,
+   "op_margin_prev_y_pct": 40.9,
+   "op_margin_yoy_pp": 17.5,
+   "op_margin_qoq_pp": 11.8
+  },
+  "2026Q1": {
+   "company": "SK하이닉스",
+   "period": "2026Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20260515002287",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 525763,
+     "prev_q_eok": 328267,
+     "prev_y_eok": 176391,
+     "qoq_pct": 60.2,
+     "yoy_pct": 198.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 376103,
+     "prev_q_eok": 191696,
+     "prev_y_eok": 74405,
+     "qoq_pct": 96.2,
+     "yoy_pct": 405.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 403459,
+     "prev_q_eok": 152460,
+     "prev_y_eok": 81082,
+     "qoq_pct": 164.6,
+     "yoy_pct": 397.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 71.5,
+   "op_margin_prev_q_pct": 58.4,
+   "op_margin_prev_y_pct": 42.2,
+   "op_margin_yoy_pp": 29.4,
+   "op_margin_qoq_pp": 13.1
+  },
+  "2026Q2": {
+   "company": "SK하이닉스",
+   "period": "2026Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20260814003509",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 793187,
+     "prev_q_eok": 525763,
+     "prev_y_eok": 222320,
+     "qoq_pct": 50.9,
+     "yoy_pct": 256.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 605426,
+     "prev_q_eok": 376103,
+     "prev_y_eok": 92129,
+     "qoq_pct": 61.0,
+     "yoy_pct": 557.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 939226,
+     "prev_q_eok": 403459,
+     "prev_y_eok": 69962,
+     "qoq_pct": 132.8,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [
+    "순이익: 전년동기 기준값이 작아 증감률 대신 금액 비교 권장"
+   ],
+   "ytd": {
+    "revenue": {
+     "value_eok": 1318950,
+     "prev_y_eok": 398711,
+     "yoy_pct": 230.8
+    },
+    "op_income": {
+     "value_eok": 981529,
+     "prev_y_eok": 166534,
+     "yoy_pct": 489.4
+    },
+    "net_income": {
+     "value_eok": 1342685,
+     "prev_y_eok": 151044,
+     "yoy_pct": 788.9
+    },
+    "op_margin_pct": 74.4
+   },
+   "op_margin_pct": 76.3,
+   "op_margin_prev_q_pct": 71.5,
+   "op_margin_prev_y_pct": 41.4,
+   "op_margin_yoy_pp": 34.9,
+   "op_margin_qoq_pp": 4.8
+  },
+  "2026Q3": {
+   "company": "SK하이닉스",
+   "period": "2026Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20261116001715",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 1046155,
+     "prev_q_eok": 793187,
+     "prev_y_eok": 244489,
+     "qoq_pct": 31.9,
+     "yoy_pct": 327.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 833338,
+     "prev_q_eok": 605426,
+     "prev_y_eok": 113834,
+     "qoq_pct": 37.6,
+     "yoy_pct": 632.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 397756,
+     "prev_q_eok": 939226,
+     "prev_y_eok": 125975,
+     "qoq_pct": -57.7,
+     "yoy_pct": 215.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 2365105,
+     "prev_y_eok": 643200,
+     "yoy_pct": 267.7
+    },
+    "op_income": {
+     "value_eok": 1814867,
+     "prev_y_eok": 280367,
+     "yoy_pct": 547.3
+    },
+    "net_income": {
+     "value_eok": 1740441,
+     "prev_y_eok": 277019,
+     "yoy_pct": 528.3
+    },
+    "op_margin_pct": 76.7
+   },
+   "op_margin_pct": 79.7,
+   "op_margin_prev_q_pct": 76.3,
+   "op_margin_prev_y_pct": 46.6,
+   "op_margin_yoy_pp": 33.1,
+   "op_margin_qoq_pp": 3.3
+  }
+ },
+ "LG에너지솔루션": {
+  "2024Q1": {
+   "company": "LG에너지솔루션",
+   "period": "2024Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20240514000898",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 61287,
+     "prev_q_eok": null,
+     "prev_y_eok": 87471,
+     "qoq_pct": null,
+     "yoy_pct": -29.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 1573,
+     "prev_q_eok": null,
+     "prev_y_eok": 6332,
+     "qoq_pct": null,
+     "yoy_pct": -75.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 2121,
+     "prev_q_eok": null,
+     "prev_y_eok": 5620,
+     "qoq_pct": null,
+     "yoy_pct": -62.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 2.6,
+   "op_margin_prev_q_pct": null,
+   "op_margin_prev_y_pct": 7.2,
+   "op_margin_yoy_pp": -4.7,
+   "op_margin_qoq_pp": null
+  },
+  "2024Q2": {
+   "company": "LG에너지솔루션",
+   "period": "2024Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20240814001471",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 61619,
+     "prev_q_eok": 61287,
+     "prev_y_eok": 87735,
+     "qoq_pct": 0.5,
+     "yoy_pct": -29.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 1953,
+     "prev_q_eok": 1573,
+     "prev_y_eok": 4606,
+     "qoq_pct": 24.1,
+     "yoy_pct": -57.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -237,
+     "prev_q_eok": 2121,
+     "prev_y_eok": 4651,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자전환",
+     "yoy_turn": "적자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 122906,
+     "prev_y_eok": 175206,
+     "yoy_pct": -29.9
+    },
+    "op_income": {
+     "value_eok": 3527,
+     "prev_y_eok": 10938,
+     "yoy_pct": -67.8
+    },
+    "net_income": {
+     "value_eok": 1883,
+     "prev_y_eok": 10271,
+     "yoy_pct": -81.7
+    },
+    "op_margin_pct": 2.9
+   },
+   "op_margin_pct": 3.2,
+   "op_margin_prev_q_pct": 2.6,
+   "op_margin_prev_y_pct": 5.2,
+   "op_margin_yoy_pp": -2.1,
+   "op_margin_qoq_pp": 0.6
+  },
+  "2024Q3": {
+   "company": "LG에너지솔루션",
+   "period": "2024Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20241114000371",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 68778,
+     "prev_q_eok": 61619,
+     "prev_y_eok": 82235,
+     "qoq_pct": 11.6,
+     "yoy_pct": -16.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 4483,
+     "prev_q_eok": 1953,
+     "prev_y_eok": 7312,
+     "qoq_pct": 129.5,
+     "yoy_pct": -38.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 5613,
+     "prev_q_eok": -237,
+     "prev_y_eok": 4205,
+     "qoq_pct": null,
+     "yoy_pct": 33.5,
+     "qoq_turn": "흑자전환",
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 191684,
+     "prev_y_eok": 257441,
+     "yoy_pct": -25.5
+    },
+    "op_income": {
+     "value_eok": 8009,
+     "prev_y_eok": 18250,
+     "yoy_pct": -56.1
+    },
+    "net_income": {
+     "value_eok": 7496,
+     "prev_y_eok": 14477,
+     "yoy_pct": -48.2
+    },
+    "op_margin_pct": 4.2
+   },
+   "op_margin_pct": 6.5,
+   "op_margin_prev_q_pct": 3.2,
+   "op_margin_prev_y_pct": 8.9,
+   "op_margin_yoy_pp": -2.4,
+   "op_margin_qoq_pp": 3.3
+  },
+  "2024Q4": {
+   "company": "LG에너지솔루션",
+   "period": "2024Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20250312000405",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 64512,
+     "prev_q_eok": 68778,
+     "prev_y_eok": 80013,
+     "qoq_pct": -6.2,
+     "yoy_pct": -19.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": -2255,
+     "prev_q_eok": 4483,
+     "prev_y_eok": 3382,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자전환",
+     "yoy_turn": "적자전환"
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -4110,
+     "prev_q_eok": 5613,
+     "prev_y_eok": 1903,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자전환",
+     "yoy_turn": "적자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 256196,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_income": {
+     "value_eok": 5754,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": 3386,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_margin_pct": 2.2
+   },
+   "op_margin_pct": -3.5,
+   "op_margin_prev_q_pct": 6.5,
+   "op_margin_prev_y_pct": 4.2,
+   "op_margin_yoy_pp": -7.7,
+   "op_margin_qoq_pp": -10.0
+  },
+  "2025Q1": {
+   "company": "LG에너지솔루션",
+   "period": "2025Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20250515000407",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 62650,
+     "prev_q_eok": 64512,
+     "prev_y_eok": 61287,
+     "qoq_pct": -2.9,
+     "yoy_pct": 2.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 3747,
+     "prev_q_eok": -2255,
+     "prev_y_eok": 1573,
+     "qoq_pct": null,
+     "yoy_pct": 138.1,
+     "qoq_turn": "흑자전환",
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 2266,
+     "prev_q_eok": -4110,
+     "prev_y_eok": 2121,
+     "qoq_pct": null,
+     "yoy_pct": 6.8,
+     "qoq_turn": "흑자전환",
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 6.0,
+   "op_margin_prev_q_pct": -3.5,
+   "op_margin_prev_y_pct": 2.6,
+   "op_margin_yoy_pp": 3.4,
+   "op_margin_qoq_pp": 9.5
+  },
+  "2025Q2": {
+   "company": "LG에너지솔루션",
+   "period": "2025Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20250814001590",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 55654,
+     "prev_q_eok": 62650,
+     "prev_y_eok": 61619,
+     "qoq_pct": -11.2,
+     "yoy_pct": -9.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 4922,
+     "prev_q_eok": 3747,
+     "prev_y_eok": 1953,
+     "qoq_pct": 31.4,
+     "yoy_pct": 152.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 906,
+     "prev_q_eok": 2266,
+     "prev_y_eok": -237,
+     "qoq_pct": -60.0,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": "흑자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 118304,
+     "prev_y_eok": 122906,
+     "yoy_pct": -3.7
+    },
+    "op_income": {
+     "value_eok": 8668,
+     "prev_y_eok": 3527,
+     "yoy_pct": 145.8
+    },
+    "net_income": {
+     "value_eok": 3172,
+     "prev_y_eok": 1883,
+     "yoy_pct": 68.4
+    },
+    "op_margin_pct": 7.3
+   },
+   "op_margin_pct": 8.8,
+   "op_margin_prev_q_pct": 6.0,
+   "op_margin_prev_y_pct": 3.2,
+   "op_margin_yoy_pp": 5.7,
+   "op_margin_qoq_pp": 2.9
+  },
+  "2025Q3": {
+   "company": "LG에너지솔루션",
+   "period": "2025Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20251114000625",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 56999,
+     "prev_q_eok": 55654,
+     "prev_y_eok": 68778,
+     "qoq_pct": 2.4,
+     "yoy_pct": -17.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 6013,
+     "prev_q_eok": 4922,
+     "prev_y_eok": 4483,
+     "qoq_pct": 22.2,
+     "yoy_pct": 34.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 5361,
+     "prev_q_eok": 906,
+     "prev_y_eok": 5613,
+     "qoq_pct": 491.7,
+     "yoy_pct": -4.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 175303,
+     "prev_y_eok": 191684,
+     "yoy_pct": -8.5
+    },
+    "op_income": {
+     "value_eok": 14681,
+     "prev_y_eok": 8009,
+     "yoy_pct": 83.3
+    },
+    "net_income": {
+     "value_eok": 8533,
+     "prev_y_eok": 7496,
+     "yoy_pct": 13.8
+    },
+    "op_margin_pct": 8.4
+   },
+   "op_margin_pct": 10.5,
+   "op_margin_prev_q_pct": 8.8,
+   "op_margin_prev_y_pct": 6.5,
+   "op_margin_yoy_pp": 4.0,
+   "op_margin_qoq_pp": 1.7
+  },
+  "2025Q4": {
+   "company": "LG에너지솔루션",
+   "period": "2025Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20260312000217",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 61415,
+     "prev_q_eok": 56999,
+     "prev_y_eok": 64512,
+     "qoq_pct": 7.7,
+     "yoy_pct": -4.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": -1220,
+     "prev_q_eok": 6013,
+     "prev_y_eok": -2255,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자전환",
+     "yoy_turn": "적자축소"
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -7725,
+     "prev_q_eok": 5361,
+     "prev_y_eok": -4110,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자전환",
+     "yoy_turn": "적자확대"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 236718,
+     "prev_y_eok": 256196,
+     "yoy_pct": -7.6
+    },
+    "op_income": {
+     "value_eok": 13461,
+     "prev_y_eok": 5754,
+     "yoy_pct": 134.0
+    },
+    "net_income": {
+     "value_eok": 808,
+     "prev_y_eok": 3386,
+     "yoy_pct": -76.1
+    },
+    "op_margin_pct": 5.7
+   },
+   "op_margin_pct": -2.0,
+   "op_margin_prev_q_pct": 10.5,
+   "op_margin_prev_y_pct": -3.5,
+   "op_margin_yoy_pp": 1.5,
+   "op_margin_qoq_pp": -12.5
+  },
+  "2026Q1": {
+   "company": "LG에너지솔루션",
+   "period": "2026Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20260514001046",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 65550,
+     "prev_q_eok": 61415,
+     "prev_y_eok": 67227,
+     "qoq_pct": 6.7,
+     "yoy_pct": -2.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": -2078,
+     "prev_q_eok": -1220,
+     "prev_y_eok": 3747,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자확대",
+     "yoy_turn": "적자전환"
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -9440,
+     "prev_q_eok": -7725,
+     "prev_y_eok": 2266,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자확대",
+     "yoy_turn": "적자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": -3.2,
+   "op_margin_prev_q_pct": -2.0,
+   "op_margin_prev_y_pct": 5.6,
+   "op_margin_yoy_pp": -8.7,
+   "op_margin_qoq_pp": -1.2
+  },
+  "2026Q2": {
+   "company": "LG에너지솔루션",
+   "period": "2026Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20260813000255",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 75602,
+     "prev_q_eok": 65550,
+     "prev_y_eok": 60562,
+     "qoq_pct": 15.3,
+     "yoy_pct": 24.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 1133,
+     "prev_q_eok": -2078,
+     "prev_y_eok": 4922,
+     "qoq_pct": null,
+     "yoy_pct": -77.0,
+     "qoq_turn": "흑자전환",
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -3286,
+     "prev_q_eok": -9440,
+     "prev_y_eok": 906,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자축소",
+     "yoy_turn": "적자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 141152,
+     "prev_y_eok": 127789,
+     "yoy_pct": 10.5
+    },
+    "op_income": {
+     "value_eok": -945,
+     "prev_y_eok": 8668,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": -12727,
+     "prev_y_eok": 3172,
+     "yoy_pct": null
+    },
+    "op_margin_pct": -0.7
+   },
+   "op_margin_pct": 1.5,
+   "op_margin_prev_q_pct": -3.2,
+   "op_margin_prev_y_pct": 8.1,
+   "op_margin_yoy_pp": -6.6,
+   "op_margin_qoq_pp": 4.7
+  },
+  "2026Q3": {
+   "company": "LG에너지솔루션",
+   "period": "2026Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20261113000421",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 96434,
+     "prev_q_eok": 75602,
+     "prev_y_eok": 60654,
+     "qoq_pct": 27.6,
+     "yoy_pct": 59.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 7560,
+     "prev_q_eok": 1133,
+     "prev_y_eok": 6013,
+     "qoq_pct": 567.2,
+     "yoy_pct": 25.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -2969,
+     "prev_q_eok": -3286,
+     "prev_y_eok": 5361,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자축소",
+     "yoy_turn": "적자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 237586,
+     "prev_y_eok": 188442,
+     "yoy_pct": 26.1
+    },
+    "op_income": {
+     "value_eok": 6616,
+     "prev_y_eok": 14681,
+     "yoy_pct": -54.9
+    },
+    "net_income": {
+     "value_eok": -15696,
+     "prev_y_eok": 8533,
+     "yoy_pct": null
+    },
+    "op_margin_pct": 2.8
+   },
+   "op_margin_pct": 7.8,
+   "op_margin_prev_q_pct": 1.5,
+   "op_margin_prev_y_pct": 9.9,
+   "op_margin_yoy_pp": -2.1,
+   "op_margin_qoq_pp": 6.3
+  }
+ },
+ "삼성SDI": {
+  "2024Q1": {
+   "company": "삼성SDI",
+   "period": "2024Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20240516002154",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 51309,
+     "prev_q_eok": null,
+     "prev_y_eok": 53548,
+     "qoq_pct": null,
+     "yoy_pct": -4.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 2674,
+     "prev_q_eok": null,
+     "prev_y_eok": 3754,
+     "qoq_pct": null,
+     "yoy_pct": -28.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 2867,
+     "prev_q_eok": null,
+     "prev_y_eok": 4645,
+     "qoq_pct": null,
+     "yoy_pct": -38.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 5.2,
+   "op_margin_prev_q_pct": null,
+   "op_margin_prev_y_pct": 7.0,
+   "op_margin_yoy_pp": -1.8,
+   "op_margin_qoq_pp": null
+  },
+  "2024Q2": {
+   "company": "삼성SDI",
+   "period": "2024Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20240814004401",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 44501,
+     "prev_q_eok": 51309,
+     "prev_y_eok": 58406,
+     "qoq_pct": -13.3,
+     "yoy_pct": -23.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 2802,
+     "prev_q_eok": 2674,
+     "prev_y_eok": 4502,
+     "qoq_pct": 4.8,
+     "yoy_pct": -37.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 3012,
+     "prev_q_eok": 2867,
+     "prev_y_eok": 4858,
+     "qoq_pct": 5.0,
+     "yoy_pct": -38.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 95810,
+     "prev_y_eok": 111954,
+     "yoy_pct": -14.4
+    },
+    "op_income": {
+     "value_eok": 5476,
+     "prev_y_eok": 8256,
+     "yoy_pct": -33.7
+    },
+    "net_income": {
+     "value_eok": 5878,
+     "prev_y_eok": 9503,
+     "yoy_pct": -38.1
+    },
+    "op_margin_pct": 5.7
+   },
+   "op_margin_pct": 6.3,
+   "op_margin_prev_q_pct": 5.2,
+   "op_margin_prev_y_pct": 7.7,
+   "op_margin_yoy_pp": -1.4,
+   "op_margin_qoq_pp": 1.1
+  },
+  "2024Q3": {
+   "company": "삼성SDI",
+   "period": "2024Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20241114002265",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 39357,
+     "prev_q_eok": null,
+     "prev_y_eok": 56030,
+     "qoq_pct": null,
+     "yoy_pct": -29.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 1299,
+     "prev_q_eok": null,
+     "prev_y_eok": 4652,
+     "qoq_pct": null,
+     "yoy_pct": -72.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 2304,
+     "prev_q_eok": 3012,
+     "prev_y_eok": 6224,
+     "qoq_pct": -23.5,
+     "yoy_pct": -63.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [
+    "영업이익: 앞 분기 재작성으로 전분기 비교 불가",
+    "매출액: 앞 분기 재작성으로 전분기 비교 불가"
+   ],
+   "ytd": {
+    "revenue": {
+     "value_eok": 128378,
+     "prev_y_eok": 161633,
+     "yoy_pct": -20.6
+    },
+    "op_income": {
+     "value_eok": 6200,
+     "prev_y_eok": 12502,
+     "yoy_pct": -50.4
+    },
+    "net_income": {
+     "value_eok": 8182,
+     "prev_y_eok": 15727,
+     "yoy_pct": -48.0
+    },
+    "op_margin_pct": 4.8
+   },
+   "op_margin_pct": 3.3,
+   "op_margin_prev_q_pct": null,
+   "op_margin_prev_y_pct": 8.3,
+   "op_margin_yoy_pp": -5.0,
+   "op_margin_qoq_pp": null
+  },
+  "2024Q4": {
+   "company": "삼성SDI",
+   "period": "2024Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20250311001275",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 37545,
+     "prev_q_eok": 39357,
+     "prev_y_eok": 52735,
+     "qoq_pct": -4.6,
+     "yoy_pct": -28.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": -2567,
+     "prev_q_eok": 1299,
+     "prev_y_eok": 2953,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자전환",
+     "yoy_turn": "적자전환"
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -2427,
+     "prev_q_eok": 2304,
+     "prev_y_eok": 4933,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자전환",
+     "yoy_turn": "적자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 172712,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_income": {
+     "value_eok": 4209,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": 5755,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_margin_pct": 2.4
+   },
+   "op_margin_pct": -6.8,
+   "op_margin_prev_q_pct": 3.3,
+   "op_margin_prev_y_pct": 5.6,
+   "op_margin_yoy_pp": -12.4,
+   "op_margin_qoq_pp": -10.1
+  },
+  "2025Q1": {
+   "company": "삼성SDI",
+   "period": "2025Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20250430000991",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 31768,
+     "prev_q_eok": 37545,
+     "prev_y_eok": 48162,
+     "qoq_pct": -15.4,
+     "yoy_pct": -34.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": -4341,
+     "prev_q_eok": -2567,
+     "prev_y_eok": 2491,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자확대",
+     "yoy_turn": "적자전환"
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -2160,
+     "prev_q_eok": -2427,
+     "prev_y_eok": 2867,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자축소",
+     "yoy_turn": "적자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": -13.7,
+   "op_margin_prev_q_pct": -6.8,
+   "op_margin_prev_y_pct": 5.2,
+   "op_margin_yoy_pp": -18.8,
+   "op_margin_qoq_pp": -6.8
+  },
+  "2025Q2": {
+   "company": "삼성SDI",
+   "period": "2025Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20250814003107",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 31794,
+     "prev_q_eok": 31768,
+     "prev_y_eok": 40859,
+     "qoq_pct": 0.1,
+     "yoy_pct": -22.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": -3978,
+     "prev_q_eok": -4341,
+     "prev_y_eok": 2410,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자축소",
+     "yoy_turn": "적자전환"
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -1667,
+     "prev_q_eok": -2160,
+     "prev_y_eok": 3012,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자축소",
+     "yoy_turn": "적자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 63562,
+     "prev_y_eok": 89021,
+     "yoy_pct": -28.6
+    },
+    "op_income": {
+     "value_eok": -8319,
+     "prev_y_eok": 4901,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": -3827,
+     "prev_y_eok": 5878,
+     "yoy_pct": null
+    },
+    "op_margin_pct": -13.1
+   },
+   "op_margin_pct": -12.5,
+   "op_margin_prev_q_pct": -13.7,
+   "op_margin_prev_y_pct": 5.9,
+   "op_margin_yoy_pp": -18.4,
+   "op_margin_qoq_pp": 1.2
+  },
+  "2025Q3": {
+   "company": "삼성SDI",
+   "period": "2025Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20251114002598",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 30518,
+     "prev_q_eok": 31794,
+     "prev_y_eok": 39357,
+     "qoq_pct": -4.0,
+     "yoy_pct": -22.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": -5913,
+     "prev_q_eok": -3978,
+     "prev_y_eok": 1299,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자확대",
+     "yoy_turn": "적자전환"
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 57,
+     "prev_q_eok": -1667,
+     "prev_y_eok": 2304,
+     "qoq_pct": null,
+     "yoy_pct": -97.5,
+     "qoq_turn": "흑자전환",
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 94080,
+     "prev_y_eok": 128378,
+     "yoy_pct": -26.7
+    },
+    "op_income": {
+     "value_eok": -14232,
+     "prev_y_eok": 6200,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": -3770,
+     "prev_y_eok": 8182,
+     "yoy_pct": null
+    },
+    "op_margin_pct": -15.1
+   },
+   "op_margin_pct": -19.4,
+   "op_margin_prev_q_pct": -12.5,
+   "op_margin_prev_y_pct": 3.3,
+   "op_margin_yoy_pp": -22.7,
+   "op_margin_qoq_pp": -6.9
+  },
+  "2025Q4": {
+   "company": "삼성SDI",
+   "period": "2025Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20260310002954",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 38587,
+     "prev_q_eok": 30518,
+     "prev_y_eok": 37545,
+     "qoq_pct": 26.4,
+     "yoy_pct": 2.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": -2992,
+     "prev_q_eok": -5913,
+     "prev_y_eok": -2567,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자축소",
+     "yoy_turn": "적자확대"
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -2078,
+     "prev_q_eok": 57,
+     "prev_y_eok": -2427,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자전환",
+     "yoy_turn": "적자축소"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 132667,
+     "prev_y_eok": 172712,
+     "yoy_pct": -23.2
+    },
+    "op_income": {
+     "value_eok": -17224,
+     "prev_y_eok": 4209,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": -5849,
+     "prev_y_eok": 5755,
+     "yoy_pct": null
+    },
+    "op_margin_pct": -13.0
+   },
+   "op_margin_pct": -7.8,
+   "op_margin_prev_q_pct": -19.4,
+   "op_margin_prev_y_pct": -6.8,
+   "op_margin_yoy_pp": -0.9,
+   "op_margin_qoq_pp": 11.6
+  },
+  "2026Q1": {
+   "company": "삼성SDI",
+   "period": "2026Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20260515002408",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 35764,
+     "prev_q_eok": 38587,
+     "prev_y_eok": 31768,
+     "qoq_pct": -7.3,
+     "yoy_pct": 12.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": -1556,
+     "prev_q_eok": -2992,
+     "prev_y_eok": -4341,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자축소",
+     "yoy_turn": "적자축소"
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 561,
+     "prev_q_eok": -2078,
+     "prev_y_eok": -2160,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "흑자전환",
+     "yoy_turn": "흑자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": -4.4,
+   "op_margin_prev_q_pct": -7.8,
+   "op_margin_prev_y_pct": -13.7,
+   "op_margin_yoy_pp": 9.3,
+   "op_margin_qoq_pp": 3.4
+  },
+  "2026Q2": {
+   "company": "삼성SDI",
+   "period": "2026Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20260814003578",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 37688,
+     "prev_q_eok": 35764,
+     "prev_y_eok": 31794,
+     "qoq_pct": 5.4,
+     "yoy_pct": 18.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 2038,
+     "prev_q_eok": -1556,
+     "prev_y_eok": -3978,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "흑자전환",
+     "yoy_turn": "흑자전환"
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 4716,
+     "prev_q_eok": 561,
+     "prev_y_eok": -1667,
+     "qoq_pct": 740.5,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": "흑자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 73452,
+     "prev_y_eok": 63562,
+     "yoy_pct": 15.6
+    },
+    "op_income": {
+     "value_eok": 482,
+     "prev_y_eok": -8319,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": 5277,
+     "prev_y_eok": -3827,
+     "yoy_pct": null
+    },
+    "op_margin_pct": 0.7
+   },
+   "op_margin_pct": 5.4,
+   "op_margin_prev_q_pct": -4.4,
+   "op_margin_prev_y_pct": -12.5,
+   "op_margin_yoy_pp": 17.9,
+   "op_margin_qoq_pp": 9.8
+  },
+  "2026Q3": {
+   "company": "삼성SDI",
+   "period": "2026Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20261116002248",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 46856,
+     "prev_q_eok": null,
+     "prev_y_eok": 30714,
+     "qoq_pct": null,
+     "yoy_pct": 52.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 4078,
+     "prev_q_eok": 2038,
+     "prev_y_eok": -5913,
+     "qoq_pct": 100.1,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": "흑자전환"
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 6480,
+     "prev_q_eok": 4716,
+     "prev_y_eok": 57,
+     "qoq_pct": 37.4,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [
+    "매출액: 앞 분기 재작성으로 전분기 비교 불가",
+    "순이익: 전년동기 기준값이 작아 증감률 대신 금액 비교 권장"
+   ],
+   "ytd": {
+    "revenue": {
+     "value_eok": 122189,
+     "prev_y_eok": 96033,
+     "yoy_pct": 27.2
+    },
+    "op_income": {
+     "value_eok": 4560,
+     "prev_y_eok": -14232,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": 11757,
+     "prev_y_eok": -3770,
+     "yoy_pct": null
+    },
+    "op_margin_pct": 3.7
+   },
+   "op_margin_pct": 8.7,
+   "op_margin_prev_q_pct": null,
+   "op_margin_prev_y_pct": -19.3,
+   "op_margin_yoy_pp": 28.0,
+   "op_margin_qoq_pp": null
+  }
+ },
+ "에코프로비엠": {
+  "2024Q1": {
+   "company": "에코프로비엠",
+   "period": "2024Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20240514001631",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 9705,
+     "prev_q_eok": null,
+     "prev_y_eok": 20110,
+     "qoq_pct": null,
+     "yoy_pct": -51.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 67,
+     "prev_q_eok": null,
+     "prev_y_eok": 1073,
+     "qoq_pct": null,
+     "yoy_pct": -93.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -49,
+     "prev_q_eok": null,
+     "prev_y_eok": 804,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": "적자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 0.7,
+   "op_margin_prev_q_pct": null,
+   "op_margin_prev_y_pct": 5.3,
+   "op_margin_yoy_pp": -4.6,
+   "op_margin_qoq_pp": null
+  },
+  "2024Q2": {
+   "company": "에코프로비엠",
+   "period": "2024Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20240814002004",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 8095,
+     "prev_q_eok": 9705,
+     "prev_y_eok": 19062,
+     "qoq_pct": -16.6,
+     "yoy_pct": -57.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 39,
+     "prev_q_eok": 67,
+     "prev_y_eok": 1147,
+     "qoq_pct": -41.8,
+     "yoy_pct": -96.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 69,
+     "prev_q_eok": -49,
+     "prev_y_eok": 825,
+     "qoq_pct": null,
+     "yoy_pct": -91.6,
+     "qoq_turn": "흑자전환",
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 17800,
+     "prev_y_eok": 39172,
+     "yoy_pct": -54.6
+    },
+    "op_income": {
+     "value_eok": 106,
+     "prev_y_eok": 2220,
+     "yoy_pct": -95.2
+    },
+    "net_income": {
+     "value_eok": 20,
+     "prev_y_eok": 1629,
+     "yoy_pct": -98.8
+    },
+    "op_margin_pct": 0.6
+   },
+   "op_margin_pct": 0.5,
+   "op_margin_prev_q_pct": 0.7,
+   "op_margin_prev_y_pct": 6.0,
+   "op_margin_yoy_pp": -5.5,
+   "op_margin_qoq_pp": -0.2
+  },
+  "2024Q3": {
+   "company": "에코프로비엠",
+   "period": "2024Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20241114002816",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 5219,
+     "prev_q_eok": 8095,
+     "prev_y_eok": 18033,
+     "qoq_pct": -35.5,
+     "yoy_pct": -71.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": -412,
+     "prev_q_eok": 39,
+     "prev_y_eok": 459,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자전환",
+     "yoy_turn": "적자전환"
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -495,
+     "prev_q_eok": 69,
+     "prev_y_eok": 212,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자전환",
+     "yoy_turn": "적자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 23019,
+     "prev_y_eok": 57205,
+     "yoy_pct": -59.8
+    },
+    "op_income": {
+     "value_eok": -307,
+     "prev_y_eok": 2679,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": -475,
+     "prev_y_eok": 1840,
+     "yoy_pct": null
+    },
+    "op_margin_pct": -1.3
+   },
+   "op_margin_pct": -7.9,
+   "op_margin_prev_q_pct": 0.5,
+   "op_margin_prev_y_pct": 2.5,
+   "op_margin_yoy_pp": -10.4,
+   "op_margin_qoq_pp": -8.4
+  },
+  "2024Q4": {
+   "company": "에코프로비엠",
+   "period": "2024Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20250325000761",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 4649,
+     "prev_q_eok": 5219,
+     "prev_y_eok": 11804,
+     "qoq_pct": -10.9,
+     "yoy_pct": -60.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": -35,
+     "prev_q_eok": -412,
+     "prev_y_eok": -1119,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자축소",
+     "yoy_turn": "적자축소"
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -110,
+     "prev_q_eok": -495,
+     "prev_y_eok": -1294,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자축소",
+     "yoy_turn": "적자축소"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 27668,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_income": {
+     "value_eok": -341,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": -585,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_margin_pct": -1.2
+   },
+   "op_margin_pct": -0.7,
+   "op_margin_prev_q_pct": -7.9,
+   "op_margin_prev_y_pct": -9.5,
+   "op_margin_yoy_pp": 8.7,
+   "op_margin_qoq_pp": 7.2
+  },
+  "2025Q1": {
+   "company": "에코프로비엠",
+   "period": "2025Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20250514000385",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 6298,
+     "prev_q_eok": 4649,
+     "prev_y_eok": 9705,
+     "qoq_pct": 35.5,
+     "yoy_pct": -35.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 23,
+     "prev_q_eok": -35,
+     "prev_y_eok": 67,
+     "qoq_pct": null,
+     "yoy_pct": -66.0,
+     "qoq_turn": "흑자전환",
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -100,
+     "prev_q_eok": -110,
+     "prev_y_eok": -49,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자축소",
+     "yoy_turn": "적자확대"
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 0.4,
+   "op_margin_prev_q_pct": -0.7,
+   "op_margin_prev_y_pct": 0.7,
+   "op_margin_yoy_pp": -0.3,
+   "op_margin_qoq_pp": 1.1
+  },
+  "2025Q2": {
+   "company": "에코프로비엠",
+   "period": "2025Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20250814001299",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 7797,
+     "prev_q_eok": 6298,
+     "prev_y_eok": 8095,
+     "qoq_pct": 23.8,
+     "yoy_pct": -3.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 490,
+     "prev_q_eok": 23,
+     "prev_y_eok": 39,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 343,
+     "prev_q_eok": -100,
+     "prev_y_eok": 69,
+     "qoq_pct": null,
+     "yoy_pct": 393.4,
+     "qoq_turn": "흑자전환",
+     "yoy_turn": null
+    }
+   },
+   "notes": [
+    "영업이익: 전분기 기준값이 작아 증감률 대신 금액 비교 권장",
+    "영업이익: 전년동기 기준값이 작아 증감률 대신 금액 비교 권장"
+   ],
+   "ytd": {
+    "revenue": {
+     "value_eok": 14095,
+     "prev_y_eok": 17800,
+     "yoy_pct": -20.8
+    },
+    "op_income": {
+     "value_eok": 513,
+     "prev_y_eok": 106,
+     "yoy_pct": 384.8
+    },
+    "net_income": {
+     "value_eok": 243,
+     "prev_y_eok": 20,
+     "yoy_pct": 1115.6
+    },
+    "op_margin_pct": 3.6
+   },
+   "op_margin_pct": 6.3,
+   "op_margin_prev_q_pct": 0.4,
+   "op_margin_prev_y_pct": 0.5,
+   "op_margin_yoy_pp": 5.8,
+   "op_margin_qoq_pp": 5.9
+  },
+  "2025Q3": {
+   "company": "에코프로비엠",
+   "period": "2025Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20251114000765",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 6251,
+     "prev_q_eok": 7797,
+     "prev_y_eok": 5219,
+     "qoq_pct": -19.8,
+     "yoy_pct": 19.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 505,
+     "prev_q_eok": 490,
+     "prev_y_eok": -412,
+     "qoq_pct": 3.0,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": "흑자전환"
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 491,
+     "prev_q_eok": 343,
+     "prev_y_eok": -495,
+     "qoq_pct": 43.2,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": "흑자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 20346,
+     "prev_y_eok": 23019,
+     "yoy_pct": -11.6
+    },
+    "op_income": {
+     "value_eok": 1018,
+     "prev_y_eok": -307,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": 734,
+     "prev_y_eok": -475,
+     "yoy_pct": null
+    },
+    "op_margin_pct": 5.0
+   },
+   "op_margin_pct": 8.1,
+   "op_margin_prev_q_pct": 6.3,
+   "op_margin_prev_y_pct": -7.9,
+   "op_margin_yoy_pp": 16.0,
+   "op_margin_qoq_pp": 1.8
+  },
+  "2025Q4": {
+   "company": "에코프로비엠",
+   "period": "2025Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20260318001622",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 4970,
+     "prev_q_eok": 6251,
+     "prev_y_eok": 4649,
+     "qoq_pct": -20.5,
+     "yoy_pct": 6.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 416,
+     "prev_q_eok": 505,
+     "prev_y_eok": -35,
+     "qoq_pct": -17.7,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": "흑자전환"
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 182,
+     "prev_q_eok": 491,
+     "prev_y_eok": -110,
+     "qoq_pct": -62.9,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": "흑자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 25316,
+     "prev_y_eok": 27668,
+     "yoy_pct": -8.5
+    },
+    "op_income": {
+     "value_eok": 1433,
+     "prev_y_eok": -341,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": 916,
+     "prev_y_eok": -585,
+     "yoy_pct": null
+    },
+    "op_margin_pct": 5.7
+   },
+   "op_margin_pct": 8.4,
+   "op_margin_prev_q_pct": 8.1,
+   "op_margin_prev_y_pct": -0.7,
+   "op_margin_yoy_pp": 9.1,
+   "op_margin_qoq_pp": 0.3
+  },
+  "2026Q1": {
+   "company": "에코프로비엠",
+   "period": "2026Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20260515001109",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 6054,
+     "prev_q_eok": 4970,
+     "prev_y_eok": 6298,
+     "qoq_pct": 21.8,
+     "yoy_pct": -3.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 209,
+     "prev_q_eok": 416,
+     "prev_y_eok": 23,
+     "qoq_pct": -49.6,
+     "yoy_pct": 822.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 122,
+     "prev_q_eok": 182,
+     "prev_y_eok": -100,
+     "qoq_pct": -33.3,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": "흑자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 3.5,
+   "op_margin_prev_q_pct": 8.4,
+   "op_margin_prev_y_pct": 0.4,
+   "op_margin_yoy_pp": 3.1,
+   "op_margin_qoq_pp": -4.9
+  },
+  "2026Q2": {
+   "company": "에코프로비엠",
+   "period": "2026Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20260814002535",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 5767,
+     "prev_q_eok": 6054,
+     "prev_y_eok": 7797,
+     "qoq_pct": -4.7,
+     "yoy_pct": -26.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 180,
+     "prev_q_eok": 209,
+     "prev_y_eok": 490,
+     "qoq_pct": -14.0,
+     "yoy_pct": -63.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -5,
+     "prev_q_eok": 122,
+     "prev_y_eok": 343,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자전환",
+     "yoy_turn": "적자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 11821,
+     "prev_y_eok": 14095,
+     "yoy_pct": -16.1
+    },
+    "op_income": {
+     "value_eok": 390,
+     "prev_y_eok": 513,
+     "yoy_pct": -24.0
+    },
+    "net_income": {
+     "value_eok": 117,
+     "prev_y_eok": 243,
+     "yoy_pct": -51.8
+    },
+    "op_margin_pct": 3.3
+   },
+   "op_margin_pct": 3.1,
+   "op_margin_prev_q_pct": 3.5,
+   "op_margin_prev_y_pct": 6.3,
+   "op_margin_yoy_pp": -3.2,
+   "op_margin_qoq_pp": -0.3
+  },
+  "2026Q3": {
+   "company": "에코프로비엠",
+   "period": "2026Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20261116001828",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 5579,
+     "prev_q_eok": 5767,
+     "prev_y_eok": 6251,
+     "qoq_pct": -3.3,
+     "yoy_pct": -10.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 120,
+     "prev_q_eok": 180,
+     "prev_y_eok": 505,
+     "qoq_pct": -33.3,
+     "yoy_pct": -76.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -18,
+     "prev_q_eok": -5,
+     "prev_y_eok": 491,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자확대",
+     "yoy_turn": "적자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 17400,
+     "prev_y_eok": 20346,
+     "yoy_pct": -14.5
+    },
+    "op_income": {
+     "value_eok": 510,
+     "prev_y_eok": 1018,
+     "yoy_pct": -49.9
+    },
+    "net_income": {
+     "value_eok": 99,
+     "prev_y_eok": 734,
+     "yoy_pct": -86.5
+    },
+    "op_margin_pct": 2.9
+   },
+   "op_margin_pct": 2.2,
+   "op_margin_prev_q_pct": 3.1,
+   "op_margin_prev_y_pct": 8.1,
+   "op_margin_yoy_pp": -5.9,
+   "op_margin_qoq_pp": -1.0
+  }
+ },
+ "현대자동차": {
+  "2024Q1": {
+   "company": "현대자동차",
+   "period": "2024Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20240516001860",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 406585,
+     "prev_q_eok": null,
+     "prev_y_eok": 377700,
+     "qoq_pct": null,
+     "yoy_pct": 7.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 35574,
+     "prev_q_eok": null,
+     "prev_y_eok": 36423,
+     "qoq_pct": null,
+     "yoy_pct": -2.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 33760,
+     "prev_q_eok": null,
+     "prev_y_eok": 34194,
+     "qoq_pct": null,
+     "yoy_pct": -1.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 8.7,
+   "op_margin_prev_q_pct": null,
+   "op_margin_prev_y_pct": 9.6,
+   "op_margin_yoy_pp": -0.9,
+   "op_margin_qoq_pp": null
+  },
+  "2024Q2": {
+   "company": "현대자동차",
+   "period": "2024Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20240814004199",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 450206,
+     "prev_q_eok": 406585,
+     "prev_y_eok": 422332,
+     "qoq_pct": 10.7,
+     "yoy_pct": 6.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 42791,
+     "prev_q_eok": 35574,
+     "prev_y_eok": 42483,
+     "qoq_pct": 20.3,
+     "yoy_pct": 0.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 41739,
+     "prev_q_eok": 33760,
+     "prev_y_eok": 33468,
+     "qoq_pct": 23.6,
+     "yoy_pct": 24.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 856791,
+     "prev_y_eok": 800032,
+     "yoy_pct": 7.1
+    },
+    "op_income": {
+     "value_eok": 78365,
+     "prev_y_eok": 78906,
+     "yoy_pct": -0.7
+    },
+    "net_income": {
+     "value_eok": 75499,
+     "prev_y_eok": 67662,
+     "yoy_pct": 11.6
+    },
+    "op_margin_pct": 9.1
+   },
+   "op_margin_pct": 9.5,
+   "op_margin_prev_q_pct": 8.7,
+   "op_margin_prev_y_pct": 10.1,
+   "op_margin_yoy_pp": -0.6,
+   "op_margin_qoq_pp": 0.8
+  },
+  "2024Q3": {
+   "company": "현대자동차",
+   "period": "2024Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20241114002593",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 429283,
+     "prev_q_eok": 450206,
+     "prev_y_eok": 409911,
+     "qoq_pct": -4.6,
+     "yoy_pct": 4.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 35809,
+     "prev_q_eok": 42791,
+     "prev_y_eok": 38285,
+     "qoq_pct": -16.3,
+     "yoy_pct": -6.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 32058,
+     "prev_q_eok": 41739,
+     "prev_y_eok": 33035,
+     "qoq_pct": -23.2,
+     "yoy_pct": -3.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 1286075,
+     "prev_y_eok": 1209943,
+     "yoy_pct": 6.3
+    },
+    "op_income": {
+     "value_eok": 114174,
+     "prev_y_eok": 117191,
+     "yoy_pct": -2.6
+    },
+    "net_income": {
+     "value_eok": 107558,
+     "prev_y_eok": 100697,
+     "yoy_pct": 6.8
+    },
+    "op_margin_pct": 8.9
+   },
+   "op_margin_pct": 8.3,
+   "op_margin_prev_q_pct": 9.5,
+   "op_margin_prev_y_pct": 9.3,
+   "op_margin_yoy_pp": -1.0,
+   "op_margin_qoq_pp": -1.2
+  },
+  "2024Q4": {
+   "company": "현대자동차",
+   "period": "2024Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20250312001148",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 466237,
+     "prev_q_eok": 429283,
+     "prev_y_eok": 416692,
+     "qoq_pct": 8.6,
+     "yoy_pct": 11.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 28222,
+     "prev_q_eok": 35809,
+     "prev_y_eok": 34078,
+     "qoq_pct": -21.2,
+     "yoy_pct": -17.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 24742,
+     "prev_q_eok": 32058,
+     "prev_y_eok": 22026,
+     "qoq_pct": -22.8,
+     "yoy_pct": 12.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 1752312,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_income": {
+     "value_eok": 142396,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": 132299,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_margin_pct": 8.1
+   },
+   "op_margin_pct": 6.1,
+   "op_margin_prev_q_pct": 8.3,
+   "op_margin_prev_y_pct": 8.2,
+   "op_margin_yoy_pp": -2.1,
+   "op_margin_qoq_pp": -2.3
+  },
+  "2025Q1": {
+   "company": "현대자동차",
+   "period": "2025Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20250515001159",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 444078,
+     "prev_q_eok": 466237,
+     "prev_y_eok": 406585,
+     "qoq_pct": -4.8,
+     "yoy_pct": 9.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 36336,
+     "prev_q_eok": 28222,
+     "prev_y_eok": 35574,
+     "qoq_pct": 28.8,
+     "yoy_pct": 2.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 33822,
+     "prev_q_eok": 24742,
+     "prev_y_eok": 33760,
+     "qoq_pct": 36.7,
+     "yoy_pct": 0.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 8.2,
+   "op_margin_prev_q_pct": 6.1,
+   "op_margin_prev_y_pct": 8.7,
+   "op_margin_yoy_pp": -0.6,
+   "op_margin_qoq_pp": 2.1
+  },
+  "2025Q2": {
+   "company": "현대자동차",
+   "period": "2025Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20250814003906",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 482867,
+     "prev_q_eok": 444078,
+     "prev_y_eok": 450206,
+     "qoq_pct": 8.7,
+     "yoy_pct": 7.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 36016,
+     "prev_q_eok": 36336,
+     "prev_y_eok": 42791,
+     "qoq_pct": -0.9,
+     "yoy_pct": -15.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 32504,
+     "prev_q_eok": 33822,
+     "prev_y_eok": 41739,
+     "qoq_pct": -3.9,
+     "yoy_pct": -22.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 926944,
+     "prev_y_eok": 856791,
+     "yoy_pct": 8.2
+    },
+    "op_income": {
+     "value_eok": 72352,
+     "prev_y_eok": 78365,
+     "yoy_pct": -7.7
+    },
+    "net_income": {
+     "value_eok": 66326,
+     "prev_y_eok": 75499,
+     "yoy_pct": -12.2
+    },
+    "op_margin_pct": 7.8
+   },
+   "op_margin_pct": 7.5,
+   "op_margin_prev_q_pct": 8.2,
+   "op_margin_prev_y_pct": 9.5,
+   "op_margin_yoy_pp": -2.0,
+   "op_margin_qoq_pp": -0.7
+  },
+  "2025Q3": {
+   "company": "현대자동차",
+   "period": "2025Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20251114002658",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 467214,
+     "prev_q_eok": 482867,
+     "prev_y_eok": 429283,
+     "qoq_pct": -3.2,
+     "yoy_pct": 8.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 25373,
+     "prev_q_eok": 36016,
+     "prev_y_eok": 35809,
+     "qoq_pct": -29.6,
+     "yoy_pct": -29.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 25482,
+     "prev_q_eok": 32504,
+     "prev_y_eok": 32058,
+     "qoq_pct": -21.6,
+     "yoy_pct": -20.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 1394159,
+     "prev_y_eok": 1286075,
+     "yoy_pct": 8.4
+    },
+    "op_income": {
+     "value_eok": 97725,
+     "prev_y_eok": 114174,
+     "yoy_pct": -14.4
+    },
+    "net_income": {
+     "value_eok": 91807,
+     "prev_y_eok": 107558,
+     "yoy_pct": -14.6
+    },
+    "op_margin_pct": 7.0
+   },
+   "op_margin_pct": 5.4,
+   "op_margin_prev_q_pct": 7.5,
+   "op_margin_prev_y_pct": 8.3,
+   "op_margin_yoy_pp": -2.9,
+   "op_margin_qoq_pp": -2.0
+  },
+  "2025Q4": {
+   "company": "현대자동차",
+   "period": "2025Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20260318001394",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 468386,
+     "prev_q_eok": 467214,
+     "prev_y_eok": 466237,
+     "qoq_pct": 0.3,
+     "yoy_pct": 0.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 16954,
+     "prev_q_eok": 25373,
+     "prev_y_eok": 28222,
+     "qoq_pct": -33.2,
+     "yoy_pct": -39.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 11840,
+     "prev_q_eok": 25482,
+     "prev_y_eok": 24742,
+     "qoq_pct": -53.5,
+     "yoy_pct": -52.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 1862545,
+     "prev_y_eok": 1752312,
+     "yoy_pct": 6.3
+    },
+    "op_income": {
+     "value_eok": 114679,
+     "prev_y_eok": 142396,
+     "yoy_pct": -19.5
+    },
+    "net_income": {
+     "value_eok": 103648,
+     "prev_y_eok": 132299,
+     "yoy_pct": -21.7
+    },
+    "op_margin_pct": 6.2
+   },
+   "op_margin_pct": 3.6,
+   "op_margin_prev_q_pct": 5.4,
+   "op_margin_prev_y_pct": 6.1,
+   "op_margin_yoy_pp": -2.4,
+   "op_margin_qoq_pp": -1.8
+  },
+  "2026Q1": {
+   "company": "현대자동차",
+   "period": "2026Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20260515002418",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 459389,
+     "prev_q_eok": 468386,
+     "prev_y_eok": 444078,
+     "qoq_pct": -1.9,
+     "yoy_pct": 3.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 25147,
+     "prev_q_eok": 16954,
+     "prev_y_eok": 36336,
+     "qoq_pct": 48.3,
+     "yoy_pct": -30.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 25849,
+     "prev_q_eok": 11840,
+     "prev_y_eok": 33822,
+     "qoq_pct": 118.3,
+     "yoy_pct": -23.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 5.5,
+   "op_margin_prev_q_pct": 3.6,
+   "op_margin_prev_y_pct": 8.2,
+   "op_margin_yoy_pp": -2.7,
+   "op_margin_qoq_pp": 1.9
+  },
+  "2026Q2": {
+   "company": "현대자동차",
+   "period": "2026Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20260814003521",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 492153,
+     "prev_q_eok": 459389,
+     "prev_y_eok": 482867,
+     "qoq_pct": 7.1,
+     "yoy_pct": 1.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 28509,
+     "prev_q_eok": 25147,
+     "prev_y_eok": 36016,
+     "qoq_pct": 13.4,
+     "yoy_pct": -20.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 28880,
+     "prev_q_eok": 25849,
+     "prev_y_eok": 32504,
+     "qoq_pct": 11.7,
+     "yoy_pct": -11.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 951542,
+     "prev_y_eok": 926944,
+     "yoy_pct": 2.7
+    },
+    "op_income": {
+     "value_eok": 53656,
+     "prev_y_eok": 72352,
+     "yoy_pct": -25.8
+    },
+    "net_income": {
+     "value_eok": 54729,
+     "prev_y_eok": 66326,
+     "yoy_pct": -17.5
+    },
+    "op_margin_pct": 5.6
+   },
+   "op_margin_pct": 5.8,
+   "op_margin_prev_q_pct": 5.5,
+   "op_margin_prev_y_pct": 7.5,
+   "op_margin_yoy_pp": -1.7,
+   "op_margin_qoq_pp": 0.3
+  },
+  "2026Q3": {
+   "company": "현대자동차",
+   "period": "2026Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20261116001437",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 451102,
+     "prev_q_eok": 492153,
+     "prev_y_eok": 467214,
+     "qoq_pct": -8.3,
+     "yoy_pct": -3.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 26772,
+     "prev_q_eok": 28509,
+     "prev_y_eok": 25373,
+     "qoq_pct": -6.1,
+     "yoy_pct": 5.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 19317,
+     "prev_q_eok": 28880,
+     "prev_y_eok": 25482,
+     "qoq_pct": -33.1,
+     "yoy_pct": -24.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 1402645,
+     "prev_y_eok": 1394159,
+     "yoy_pct": 0.6
+    },
+    "op_income": {
+     "value_eok": 80428,
+     "prev_y_eok": 97725,
+     "yoy_pct": -17.7
+    },
+    "net_income": {
+     "value_eok": 74046,
+     "prev_y_eok": 91807,
+     "yoy_pct": -19.3
+    },
+    "op_margin_pct": 5.7
+   },
+   "op_margin_pct": 5.9,
+   "op_margin_prev_q_pct": 5.8,
+   "op_margin_prev_y_pct": 5.4,
+   "op_margin_yoy_pp": 0.5,
+   "op_margin_qoq_pp": 0.1
+  }
+ },
+ "기아": {
+  "2024Q1": {
+   "company": "기아",
+   "period": "2024Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20240516001819",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 262129,
+     "prev_q_eok": null,
+     "prev_y_eok": 236907,
+     "qoq_pct": null,
+     "yoy_pct": 10.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 34257,
+     "prev_q_eok": null,
+     "prev_y_eok": 28740,
+     "qoq_pct": null,
+     "yoy_pct": 19.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 28091,
+     "prev_q_eok": null,
+     "prev_y_eok": 21198,
+     "qoq_pct": null,
+     "yoy_pct": 32.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 13.1,
+   "op_margin_prev_q_pct": null,
+   "op_margin_prev_y_pct": 12.1,
+   "op_margin_yoy_pp": 0.9,
+   "op_margin_qoq_pp": null
+  },
+  "2024Q2": {
+   "company": "기아",
+   "period": "2024Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20240814004358",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 275679,
+     "prev_q_eok": 262129,
+     "prev_y_eok": 262442,
+     "qoq_pct": 5.2,
+     "yoy_pct": 5.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 36437,
+     "prev_q_eok": 34257,
+     "prev_y_eok": 34030,
+     "qoq_pct": 6.4,
+     "yoy_pct": 7.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 29566,
+     "prev_q_eok": 28091,
+     "prev_y_eok": 28169,
+     "qoq_pct": 5.3,
+     "yoy_pct": 5.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 537808,
+     "prev_y_eok": 499349,
+     "yoy_pct": 7.7
+    },
+    "op_income": {
+     "value_eok": 70694,
+     "prev_y_eok": 62770,
+     "yoy_pct": 12.6
+    },
+    "net_income": {
+     "value_eok": 57657,
+     "prev_y_eok": 49368,
+     "yoy_pct": 16.8
+    },
+    "op_margin_pct": 13.1
+   },
+   "op_margin_pct": 13.2,
+   "op_margin_prev_q_pct": 13.1,
+   "op_margin_prev_y_pct": 13.0,
+   "op_margin_yoy_pp": 0.3,
+   "op_margin_qoq_pp": 0.1
+  },
+  "2024Q3": {
+   "company": "기아",
+   "period": "2024Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20241114002124",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 265199,
+     "prev_q_eok": 275679,
+     "prev_y_eok": 255454,
+     "qoq_pct": -3.8,
+     "yoy_pct": 3.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 28813,
+     "prev_q_eok": 36437,
+     "prev_y_eok": 28651,
+     "qoq_pct": -20.9,
+     "yoy_pct": 0.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 22679,
+     "prev_q_eok": 29566,
+     "prev_y_eok": 22210,
+     "qoq_pct": -23.3,
+     "yoy_pct": 2.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 803006,
+     "prev_y_eok": 754803,
+     "yoy_pct": 6.4
+    },
+    "op_income": {
+     "value_eok": 99507,
+     "prev_y_eok": 91421,
+     "yoy_pct": 8.8
+    },
+    "net_income": {
+     "value_eok": 80336,
+     "prev_y_eok": 71578,
+     "yoy_pct": 12.2
+    },
+    "op_margin_pct": 12.4
+   },
+   "op_margin_pct": 10.9,
+   "op_margin_prev_q_pct": 13.2,
+   "op_margin_prev_y_pct": 11.2,
+   "op_margin_yoy_pp": -0.4,
+   "op_margin_qoq_pp": -2.4
+  },
+  "2024Q4": {
+   "company": "기아",
+   "period": "2024Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20250313001390",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 271481,
+     "prev_q_eok": 265199,
+     "prev_y_eok": 243282,
+     "qoq_pct": 2.4,
+     "yoy_pct": 11.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 27164,
+     "prev_q_eok": 28813,
+     "prev_y_eok": 24658,
+     "qoq_pct": -5.7,
+     "yoy_pct": 10.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 17414,
+     "prev_q_eok": 22679,
+     "prev_y_eok": 16201,
+     "qoq_pct": -23.2,
+     "yoy_pct": 7.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 1074488,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_income": {
+     "value_eok": 126671,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": 97750,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_margin_pct": 11.8
+   },
+   "op_margin_pct": 10.0,
+   "op_margin_prev_q_pct": 10.9,
+   "op_margin_prev_y_pct": 10.1,
+   "op_margin_yoy_pp": -0.1,
+   "op_margin_qoq_pp": -0.9
+  },
+  "2025Q1": {
+   "company": "기아",
+   "period": "2025Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20250515001947",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 280175,
+     "prev_q_eok": 271481,
+     "prev_y_eok": 262129,
+     "qoq_pct": 3.2,
+     "yoy_pct": 6.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 30086,
+     "prev_q_eok": 27164,
+     "prev_y_eok": 34257,
+     "qoq_pct": 10.8,
+     "yoy_pct": -12.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 23926,
+     "prev_q_eok": 17414,
+     "prev_y_eok": 28091,
+     "qoq_pct": 37.4,
+     "yoy_pct": -14.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 10.7,
+   "op_margin_prev_q_pct": 10.0,
+   "op_margin_prev_y_pct": 13.1,
+   "op_margin_yoy_pp": -2.3,
+   "op_margin_qoq_pp": 0.7
+  },
+  "2025Q2": {
+   "company": "기아",
+   "period": "2025Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20250814003814",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 293496,
+     "prev_q_eok": 280175,
+     "prev_y_eok": 275679,
+     "qoq_pct": 4.8,
+     "yoy_pct": 6.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 27648,
+     "prev_q_eok": 30086,
+     "prev_y_eok": 36437,
+     "qoq_pct": -8.1,
+     "yoy_pct": -24.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 22682,
+     "prev_q_eok": 23926,
+     "prev_y_eok": 29566,
+     "qoq_pct": -5.2,
+     "yoy_pct": -23.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 573671,
+     "prev_y_eok": 537808,
+     "yoy_pct": 6.7
+    },
+    "op_income": {
+     "value_eok": 57734,
+     "prev_y_eok": 70694,
+     "yoy_pct": -18.3
+    },
+    "net_income": {
+     "value_eok": 46608,
+     "prev_y_eok": 57657,
+     "yoy_pct": -19.2
+    },
+    "op_margin_pct": 10.1
+   },
+   "op_margin_pct": 9.4,
+   "op_margin_prev_q_pct": 10.7,
+   "op_margin_prev_y_pct": 13.2,
+   "op_margin_yoy_pp": -3.8,
+   "op_margin_qoq_pp": -1.3
+  },
+  "2025Q3": {
+   "company": "기아",
+   "period": "2025Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20251114002676",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 286860,
+     "prev_q_eok": 293496,
+     "prev_y_eok": 265199,
+     "qoq_pct": -2.3,
+     "yoy_pct": 8.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 14623,
+     "prev_q_eok": 27648,
+     "prev_y_eok": 28813,
+     "qoq_pct": -47.1,
+     "yoy_pct": -49.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 14225,
+     "prev_q_eok": 22682,
+     "prev_y_eok": 22679,
+     "qoq_pct": -37.3,
+     "yoy_pct": -37.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 860532,
+     "prev_y_eok": 803006,
+     "yoy_pct": 7.2
+    },
+    "op_income": {
+     "value_eok": 72356,
+     "prev_y_eok": 99507,
+     "yoy_pct": -27.3
+    },
+    "net_income": {
+     "value_eok": 60833,
+     "prev_y_eok": 80336,
+     "yoy_pct": -24.3
+    },
+    "op_margin_pct": 8.4
+   },
+   "op_margin_pct": 5.1,
+   "op_margin_prev_q_pct": 9.4,
+   "op_margin_prev_y_pct": 10.9,
+   "op_margin_yoy_pp": -5.8,
+   "op_margin_qoq_pp": -4.3
+  },
+  "2025Q4": {
+   "company": "기아",
+   "period": "2025Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20260312001224",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 280877,
+     "prev_q_eok": 286860,
+     "prev_y_eok": 271481,
+     "qoq_pct": -2.1,
+     "yoy_pct": 3.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 18425,
+     "prev_q_eok": 14623,
+     "prev_y_eok": 27164,
+     "qoq_pct": 26.0,
+     "yoy_pct": -32.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 14709,
+     "prev_q_eok": 14225,
+     "prev_y_eok": 17414,
+     "qoq_pct": 3.4,
+     "yoy_pct": -15.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 1141409,
+     "prev_y_eok": 1074488,
+     "yoy_pct": 6.2
+    },
+    "op_income": {
+     "value_eok": 90781,
+     "prev_y_eok": 126671,
+     "yoy_pct": -28.3
+    },
+    "net_income": {
+     "value_eok": 75542,
+     "prev_y_eok": 97750,
+     "yoy_pct": -22.7
+    },
+    "op_margin_pct": 8.0
+   },
+   "op_margin_pct": 6.6,
+   "op_margin_prev_q_pct": 5.1,
+   "op_margin_prev_y_pct": 10.0,
+   "op_margin_yoy_pp": -3.4,
+   "op_margin_qoq_pp": 1.5
+  },
+  "2026Q1": {
+   "company": "기아",
+   "period": "2026Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20260515002675",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 295019,
+     "prev_q_eok": 280877,
+     "prev_y_eok": 280175,
+     "qoq_pct": 5.0,
+     "yoy_pct": 5.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 22051,
+     "prev_q_eok": 18425,
+     "prev_y_eok": 30086,
+     "qoq_pct": 19.7,
+     "yoy_pct": -26.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 18302,
+     "prev_q_eok": 14709,
+     "prev_y_eok": 23926,
+     "qoq_pct": 24.4,
+     "yoy_pct": -23.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 7.5,
+   "op_margin_prev_q_pct": 6.6,
+   "op_margin_prev_y_pct": 10.7,
+   "op_margin_yoy_pp": -3.3,
+   "op_margin_qoq_pp": 0.9
+  },
+  "2026Q2": {
+   "company": "기아",
+   "period": "2026Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20260916000427",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 330371,
+     "prev_q_eok": 295019,
+     "prev_y_eok": 293496,
+     "qoq_pct": 12.0,
+     "yoy_pct": 12.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 26286,
+     "prev_q_eok": 22051,
+     "prev_y_eok": 27648,
+     "qoq_pct": 19.2,
+     "yoy_pct": -4.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 23277,
+     "prev_q_eok": 18302,
+     "prev_y_eok": 22682,
+     "qoq_pct": 27.2,
+     "yoy_pct": 2.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 625389,
+     "prev_y_eok": 573671,
+     "yoy_pct": 9.0
+    },
+    "op_income": {
+     "value_eok": 48336,
+     "prev_y_eok": 57734,
+     "yoy_pct": -16.3
+    },
+    "net_income": {
+     "value_eok": 41579,
+     "prev_y_eok": 46608,
+     "yoy_pct": -10.8
+    },
+    "op_margin_pct": 7.7
+   },
+   "op_margin_pct": 8.0,
+   "op_margin_prev_q_pct": 7.5,
+   "op_margin_prev_y_pct": 9.4,
+   "op_margin_yoy_pp": -1.5,
+   "op_margin_qoq_pp": 0.5
+  },
+  "2026Q3": {
+   "company": "기아",
+   "period": "2026Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20261116001529",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 315974,
+     "prev_q_eok": 330371,
+     "prev_y_eok": 286860,
+     "qoq_pct": -4.4,
+     "yoy_pct": 10.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 18183,
+     "prev_q_eok": 26286,
+     "prev_y_eok": 14623,
+     "qoq_pct": -30.8,
+     "yoy_pct": 24.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 12855,
+     "prev_q_eok": 23277,
+     "prev_y_eok": 14225,
+     "qoq_pct": -44.8,
+     "yoy_pct": -9.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 941364,
+     "prev_y_eok": 860532,
+     "yoy_pct": 9.4
+    },
+    "op_income": {
+     "value_eok": 66519,
+     "prev_y_eok": 72356,
+     "yoy_pct": -8.1
+    },
+    "net_income": {
+     "value_eok": 54435,
+     "prev_y_eok": 60833,
+     "yoy_pct": -10.5
+    },
+    "op_margin_pct": 7.1
+   },
+   "op_margin_pct": 5.8,
+   "op_margin_prev_q_pct": 8.0,
+   "op_margin_prev_y_pct": 5.1,
+   "op_margin_yoy_pp": 0.7,
+   "op_margin_qoq_pp": -2.2
+  }
+ },
+ "NAVER": {
+  "2024Q1": {
+   "company": "NAVER",
+   "period": "2024Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20240516001974",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 25261,
+     "prev_q_eok": null,
+     "prev_y_eok": 22804,
+     "qoq_pct": null,
+     "yoy_pct": 10.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 4393,
+     "prev_q_eok": null,
+     "prev_y_eok": 3305,
+     "qoq_pct": null,
+     "yoy_pct": 32.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 5558,
+     "prev_q_eok": null,
+     "prev_y_eok": 437,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [
+    "순이익: 전년동기 기준값이 작아 증감률 대신 금액 비교 권장"
+   ],
+   "ytd": {},
+   "op_margin_pct": 17.4,
+   "op_margin_prev_q_pct": null,
+   "op_margin_prev_y_pct": 14.5,
+   "op_margin_yoy_pp": 2.9,
+   "op_margin_qoq_pp": null
+  },
+  "2024Q2": {
+   "company": "NAVER",
+   "period": "2024Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20240814002406",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 26105,
+     "prev_q_eok": 25261,
+     "prev_y_eok": 24079,
+     "qoq_pct": 3.3,
+     "yoy_pct": 8.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 4727,
+     "prev_q_eok": 4393,
+     "prev_y_eok": 3727,
+     "qoq_pct": 7.6,
+     "yoy_pct": 26.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 3321,
+     "prev_q_eok": 5558,
+     "prev_y_eok": 2867,
+     "qoq_pct": -40.3,
+     "yoy_pct": 15.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 51365,
+     "prev_y_eok": 46883,
+     "yoy_pct": 9.6
+    },
+    "op_income": {
+     "value_eok": 9120,
+     "prev_y_eok": 7031,
+     "yoy_pct": 29.7
+    },
+    "net_income": {
+     "value_eok": 8879,
+     "prev_y_eok": 3304,
+     "yoy_pct": 168.7
+    },
+    "op_margin_pct": 17.8
+   },
+   "op_margin_pct": 18.1,
+   "op_margin_prev_q_pct": 17.4,
+   "op_margin_prev_y_pct": 15.5,
+   "op_margin_yoy_pp": 2.6,
+   "op_margin_qoq_pp": 0.7
+  },
+  "2024Q3": {
+   "company": "NAVER",
+   "period": "2024Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20241114001252",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 27156,
+     "prev_q_eok": 26105,
+     "prev_y_eok": 24453,
+     "qoq_pct": 4.0,
+     "yoy_pct": 11.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 5253,
+     "prev_q_eok": 4727,
+     "prev_y_eok": 3802,
+     "qoq_pct": 11.1,
+     "yoy_pct": 38.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 5301,
+     "prev_q_eok": 3321,
+     "prev_y_eok": 3562,
+     "qoq_pct": 59.6,
+     "yoy_pct": 48.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 78521,
+     "prev_y_eok": 71336,
+     "yoy_pct": 10.1
+    },
+    "op_income": {
+     "value_eok": 14372,
+     "prev_y_eok": 10833,
+     "yoy_pct": 32.7
+    },
+    "net_income": {
+     "value_eok": 14179,
+     "prev_y_eok": 6866,
+     "yoy_pct": 106.5
+    },
+    "op_margin_pct": 18.3
+   },
+   "op_margin_pct": 19.3,
+   "op_margin_prev_q_pct": 18.1,
+   "op_margin_prev_y_pct": 15.5,
+   "op_margin_yoy_pp": 3.8,
+   "op_margin_qoq_pp": 1.2
+  },
+  "2024Q4": {
+   "company": "NAVER",
+   "period": "2024Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20250318000645",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 28856,
+     "prev_q_eok": 27156,
+     "prev_y_eok": 25370,
+     "qoq_pct": 6.3,
+     "yoy_pct": 13.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 5420,
+     "prev_q_eok": 5253,
+     "prev_y_eok": 4055,
+     "qoq_pct": 3.2,
+     "yoy_pct": 33.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 5140,
+     "prev_q_eok": 5301,
+     "prev_y_eok": 2984,
+     "qoq_pct": -3.0,
+     "yoy_pct": 72.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 107377,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_income": {
+     "value_eok": 19793,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": 19320,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_margin_pct": 18.4
+   },
+   "op_margin_pct": 18.8,
+   "op_margin_prev_q_pct": 19.3,
+   "op_margin_prev_y_pct": 16.0,
+   "op_margin_yoy_pp": 2.8,
+   "op_margin_qoq_pp": -0.6
+  },
+  "2025Q1": {
+   "company": "NAVER",
+   "period": "2025Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20250515001302",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 27868,
+     "prev_q_eok": 28856,
+     "prev_y_eok": 25261,
+     "qoq_pct": -3.4,
+     "yoy_pct": 10.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 5053,
+     "prev_q_eok": 5420,
+     "prev_y_eok": 4393,
+     "qoq_pct": -6.8,
+     "yoy_pct": 15.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 4237,
+     "prev_q_eok": 5140,
+     "prev_y_eok": 5558,
+     "qoq_pct": -17.6,
+     "yoy_pct": -23.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 18.1,
+   "op_margin_prev_q_pct": 18.8,
+   "op_margin_prev_y_pct": 17.4,
+   "op_margin_yoy_pp": 0.7,
+   "op_margin_qoq_pp": -0.7
+  },
+  "2025Q2": {
+   "company": "NAVER",
+   "period": "2025Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20250814002281",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 29151,
+     "prev_q_eok": 27868,
+     "prev_y_eok": 26105,
+     "qoq_pct": 4.6,
+     "yoy_pct": 11.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 5216,
+     "prev_q_eok": 5053,
+     "prev_y_eok": 4727,
+     "qoq_pct": 3.2,
+     "yoy_pct": 10.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 4974,
+     "prev_q_eok": 4237,
+     "prev_y_eok": 3321,
+     "qoq_pct": 17.4,
+     "yoy_pct": 49.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 57019,
+     "prev_y_eok": 51365,
+     "yoy_pct": 11.0
+    },
+    "op_income": {
+     "value_eok": 10269,
+     "prev_y_eok": 9120,
+     "yoy_pct": 12.6
+    },
+    "net_income": {
+     "value_eok": 9210,
+     "prev_y_eok": 8879,
+     "yoy_pct": 3.7
+    },
+    "op_margin_pct": 18.0
+   },
+   "op_margin_pct": 17.9,
+   "op_margin_prev_q_pct": 18.1,
+   "op_margin_prev_y_pct": 18.1,
+   "op_margin_yoy_pp": -0.2,
+   "op_margin_qoq_pp": -0.2
+  },
+  "2025Q3": {
+   "company": "NAVER",
+   "period": "2025Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20251114001436",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 31381,
+     "prev_q_eok": 29151,
+     "prev_y_eok": 27156,
+     "qoq_pct": 7.6,
+     "yoy_pct": 15.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 5706,
+     "prev_q_eok": 5216,
+     "prev_y_eok": 5253,
+     "qoq_pct": 9.4,
+     "yoy_pct": 8.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 7347,
+     "prev_q_eok": 4974,
+     "prev_y_eok": 5301,
+     "qoq_pct": 47.7,
+     "yoy_pct": 38.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 88399,
+     "prev_y_eok": 78521,
+     "yoy_pct": 12.6
+    },
+    "op_income": {
+     "value_eok": 15975,
+     "prev_y_eok": 14372,
+     "yoy_pct": 11.2
+    },
+    "net_income": {
+     "value_eok": 16557,
+     "prev_y_eok": 14179,
+     "yoy_pct": 16.8
+    },
+    "op_margin_pct": 18.1
+   },
+   "op_margin_pct": 18.2,
+   "op_margin_prev_q_pct": 17.9,
+   "op_margin_prev_y_pct": 19.3,
+   "op_margin_yoy_pp": -1.2,
+   "op_margin_qoq_pp": 0.3
+  },
+  "2025Q4": {
+   "company": "NAVER",
+   "period": "2025Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20260313001021",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 31951,
+     "prev_q_eok": 31381,
+     "prev_y_eok": 28856,
+     "qoq_pct": 1.8,
+     "yoy_pct": 10.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 6106,
+     "prev_q_eok": 5706,
+     "prev_y_eok": 5420,
+     "qoq_pct": 7.0,
+     "yoy_pct": 12.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 1630,
+     "prev_q_eok": 7347,
+     "prev_y_eok": 5140,
+     "qoq_pct": -77.8,
+     "yoy_pct": -68.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 120350,
+     "prev_y_eok": 107377,
+     "yoy_pct": 12.1
+    },
+    "op_income": {
+     "value_eok": 22081,
+     "prev_y_eok": 19793,
+     "yoy_pct": 11.6
+    },
+    "net_income": {
+     "value_eok": 18187,
+     "prev_y_eok": 19320,
+     "yoy_pct": -5.9
+    },
+    "op_margin_pct": 18.3
+   },
+   "op_margin_pct": 19.1,
+   "op_margin_prev_q_pct": 18.2,
+   "op_margin_prev_y_pct": 18.8,
+   "op_margin_yoy_pp": 0.3,
+   "op_margin_qoq_pp": 0.9
+  },
+  "2026Q1": {
+   "company": "NAVER",
+   "period": "2026Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20260515001511",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 32411,
+     "prev_q_eok": 31951,
+     "prev_y_eok": 27868,
+     "qoq_pct": 1.4,
+     "yoy_pct": 16.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 5418,
+     "prev_q_eok": 6106,
+     "prev_y_eok": 5053,
+     "qoq_pct": -11.3,
+     "yoy_pct": 7.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 2910,
+     "prev_q_eok": 1630,
+     "prev_y_eok": 4237,
+     "qoq_pct": 78.5,
+     "yoy_pct": -31.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 16.7,
+   "op_margin_prev_q_pct": 19.1,
+   "op_margin_prev_y_pct": 18.1,
+   "op_margin_yoy_pp": -1.4,
+   "op_margin_qoq_pp": -2.4
+  },
+  "2026Q2": {
+   "company": "NAVER",
+   "period": "2026Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20260814002266",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 33888,
+     "prev_q_eok": 32411,
+     "prev_y_eok": 29151,
+     "qoq_pct": 4.6,
+     "yoy_pct": 16.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 5203,
+     "prev_q_eok": 5418,
+     "prev_y_eok": 5216,
+     "qoq_pct": -4.0,
+     "yoy_pct": -0.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 7043,
+     "prev_q_eok": 2910,
+     "prev_y_eok": 4974,
+     "qoq_pct": 142.0,
+     "yoy_pct": 41.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 66298,
+     "prev_y_eok": 57019,
+     "yoy_pct": 16.3
+    },
+    "op_income": {
+     "value_eok": 10621,
+     "prev_y_eok": 10269,
+     "yoy_pct": 3.4
+    },
+    "net_income": {
+     "value_eok": 9953,
+     "prev_y_eok": 9210,
+     "yoy_pct": 8.1
+    },
+    "op_margin_pct": 16.0
+   },
+   "op_margin_pct": 15.4,
+   "op_margin_prev_q_pct": 16.7,
+   "op_margin_prev_y_pct": 17.9,
+   "op_margin_yoy_pp": -2.5,
+   "op_margin_qoq_pp": -1.4
+  },
+  "2026Q3": {
+   "company": "NAVER",
+   "period": "2026Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20261113001140",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 34724,
+     "prev_q_eok": 33888,
+     "prev_y_eok": 31381,
+     "qoq_pct": 2.5,
+     "yoy_pct": 10.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 4513,
+     "prev_q_eok": 5203,
+     "prev_y_eok": 5706,
+     "qoq_pct": -13.3,
+     "yoy_pct": -20.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 4025,
+     "prev_q_eok": 7043,
+     "prev_y_eok": 7347,
+     "qoq_pct": -42.9,
+     "yoy_pct": -45.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 101022,
+     "prev_y_eok": 88399,
+     "yoy_pct": 14.3
+    },
+    "op_income": {
+     "value_eok": 15134,
+     "prev_y_eok": 15975,
+     "yoy_pct": -5.3
+    },
+    "net_income": {
+     "value_eok": 13977,
+     "prev_y_eok": 16557,
+     "yoy_pct": -15.6
+    },
+    "op_margin_pct": 15.0
+   },
+   "op_margin_pct": 13.0,
+   "op_margin_prev_q_pct": 15.4,
+   "op_margin_prev_y_pct": 18.2,
+   "op_margin_yoy_pp": -5.2,
+   "op_margin_qoq_pp": -2.4
+  }
+ },
+ "카카오": {
+  "2024Q1": {
+   "company": "카카오",
+   "period": "2024Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20240621000676",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 19884,
+     "prev_q_eok": null,
+     "prev_y_eok": 16238,
+     "qoq_pct": null,
+     "yoy_pct": 22.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 1203,
+     "prev_q_eok": null,
+     "prev_y_eok": 626,
+     "qoq_pct": null,
+     "yoy_pct": 92.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 677,
+     "prev_q_eok": null,
+     "prev_y_eok": 83,
+     "qoq_pct": null,
+     "yoy_pct": 711.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 6.0,
+   "op_margin_prev_q_pct": null,
+   "op_margin_prev_y_pct": 3.9,
+   "op_margin_yoy_pp": 2.2,
+   "op_margin_qoq_pp": null
+  },
+  "2024Q2": {
+   "company": "카카오",
+   "period": "2024Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20240926000448",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 20049,
+     "prev_q_eok": 19884,
+     "prev_y_eok": 19233,
+     "qoq_pct": 0.8,
+     "yoy_pct": 4.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 1340,
+     "prev_q_eok": 1203,
+     "prev_y_eok": 1131,
+     "qoq_pct": 11.4,
+     "yoy_pct": 18.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 871,
+     "prev_q_eok": 677,
+     "prev_y_eok": 548,
+     "qoq_pct": 28.8,
+     "yoy_pct": 59.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 39932,
+     "prev_y_eok": 35470,
+     "yoy_pct": 12.6
+    },
+    "op_income": {
+     "value_eok": 2543,
+     "prev_y_eok": 1757,
+     "yoy_pct": 44.7
+    },
+    "net_income": {
+     "value_eok": 1548,
+     "prev_y_eok": 631,
+     "yoy_pct": 145.3
+    },
+    "op_margin_pct": 6.4
+   },
+   "op_margin_pct": 6.7,
+   "op_margin_prev_q_pct": 6.0,
+   "op_margin_prev_y_pct": 5.9,
+   "op_margin_yoy_pp": 0.8,
+   "op_margin_qoq_pp": 0.6
+  },
+  "2024Q3": {
+   "company": "카카오",
+   "period": "2024Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20241226000456",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 19214,
+     "prev_q_eok": 20049,
+     "prev_y_eok": 20115,
+     "qoq_pct": -4.2,
+     "yoy_pct": -4.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 1305,
+     "prev_q_eok": 1340,
+     "prev_y_eok": 1243,
+     "qoq_pct": -2.6,
+     "yoy_pct": 5.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 785,
+     "prev_q_eok": 871,
+     "prev_y_eok": 369,
+     "qoq_pct": -9.9,
+     "yoy_pct": 113.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 59146,
+     "prev_y_eok": 55585,
+     "yoy_pct": 6.4
+    },
+    "op_income": {
+     "value_eok": 3848,
+     "prev_y_eok": 3000,
+     "yoy_pct": 28.3
+    },
+    "net_income": {
+     "value_eok": 2333,
+     "prev_y_eok": 1000,
+     "yoy_pct": 133.4
+    },
+    "op_margin_pct": 6.5
+   },
+   "op_margin_pct": 6.8,
+   "op_margin_prev_q_pct": 6.7,
+   "op_margin_prev_y_pct": 6.2,
+   "op_margin_yoy_pp": 0.6,
+   "op_margin_qoq_pp": 0.1
+  },
+  "2024Q4": {
+   "company": "카카오",
+   "period": "2024Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20250324000901",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 19570,
+     "prev_q_eok": 19214,
+     "prev_y_eok": 19985,
+     "qoq_pct": 1.9,
+     "yoy_pct": -2.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 754,
+     "prev_q_eok": 1305,
+     "prev_y_eok": 1609,
+     "qoq_pct": -42.2,
+     "yoy_pct": -53.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -3952,
+     "prev_q_eok": 785,
+     "prev_y_eok": -19166,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자전환",
+     "yoy_turn": "적자축소"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 78717,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_income": {
+     "value_eok": 4602,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": -1619,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_margin_pct": 5.8
+   },
+   "op_margin_pct": 3.9,
+   "op_margin_prev_q_pct": 6.8,
+   "op_margin_prev_y_pct": 8.0,
+   "op_margin_yoy_pp": -4.2,
+   "op_margin_qoq_pp": -2.9
+  },
+  "2025Q1": {
+   "company": "카카오",
+   "period": "2025Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20250514001239",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 18637,
+     "prev_q_eok": 19570,
+     "prev_y_eok": 19884,
+     "qoq_pct": -4.8,
+     "yoy_pct": -6.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 1054,
+     "prev_q_eok": 754,
+     "prev_y_eok": 1203,
+     "qoq_pct": 39.7,
+     "yoy_pct": -12.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 2003,
+     "prev_q_eok": -3952,
+     "prev_y_eok": 677,
+     "qoq_pct": null,
+     "yoy_pct": 196.0,
+     "qoq_turn": "흑자전환",
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 5.7,
+   "op_margin_prev_q_pct": 3.9,
+   "op_margin_prev_y_pct": 6.0,
+   "op_margin_yoy_pp": -0.4,
+   "op_margin_qoq_pp": 1.8
+  },
+  "2025Q2": {
+   "company": "카카오",
+   "period": "2025Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20250814003953",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 20283,
+     "prev_q_eok": 18637,
+     "prev_y_eok": 20049,
+     "qoq_pct": 8.8,
+     "yoy_pct": 1.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 1859,
+     "prev_q_eok": 1054,
+     "prev_y_eok": 1340,
+     "qoq_pct": 76.4,
+     "yoy_pct": 38.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 1718,
+     "prev_q_eok": 2003,
+     "prev_y_eok": 871,
+     "qoq_pct": -14.2,
+     "yoy_pct": 97.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 38920,
+     "prev_y_eok": 39932,
+     "yoy_pct": -2.5
+    },
+    "op_income": {
+     "value_eok": 2913,
+     "prev_y_eok": 2543,
+     "yoy_pct": 14.6
+    },
+    "net_income": {
+     "value_eok": 3721,
+     "prev_y_eok": 1548,
+     "yoy_pct": 140.4
+    },
+    "op_margin_pct": 7.5
+   },
+   "op_margin_pct": 9.2,
+   "op_margin_prev_q_pct": 5.7,
+   "op_margin_prev_y_pct": 6.7,
+   "op_margin_yoy_pp": 2.5,
+   "op_margin_qoq_pp": 3.5
+  },
+  "2025Q3": {
+   "company": "카카오",
+   "period": "2025Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20251114002572",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 20866,
+     "prev_q_eok": 20283,
+     "prev_y_eok": 19214,
+     "qoq_pct": 2.9,
+     "yoy_pct": 8.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 2080,
+     "prev_q_eok": 1859,
+     "prev_y_eok": 1305,
+     "qoq_pct": 11.9,
+     "yoy_pct": 59.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 1929,
+     "prev_q_eok": 1718,
+     "prev_y_eok": 785,
+     "qoq_pct": 12.3,
+     "yoy_pct": 145.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 59786,
+     "prev_y_eok": 59146,
+     "yoy_pct": 1.1
+    },
+    "op_income": {
+     "value_eok": 4994,
+     "prev_y_eok": 3848,
+     "yoy_pct": 29.8
+    },
+    "net_income": {
+     "value_eok": 5650,
+     "prev_y_eok": 2333,
+     "yoy_pct": 142.1
+    },
+    "op_margin_pct": 8.4
+   },
+   "op_margin_pct": 10.0,
+   "op_margin_prev_q_pct": 9.2,
+   "op_margin_prev_y_pct": 6.8,
+   "op_margin_yoy_pp": 3.2,
+   "op_margin_qoq_pp": 0.8
+  },
+  "2025Q4": {
+   "company": "카카오",
+   "period": "2025Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20260318001423",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 21205,
+     "prev_q_eok": 20866,
+     "prev_y_eok": 19494,
+     "qoq_pct": 1.6,
+     "yoy_pct": 8.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 2327,
+     "prev_q_eok": 2080,
+     "prev_y_eok": 1105,
+     "qoq_pct": 11.8,
+     "yoy_pct": 110.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -471,
+     "prev_q_eok": 1929,
+     "prev_y_eok": -3952,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자전환",
+     "yoy_turn": "적자축소"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 80991,
+     "prev_y_eok": 78717,
+     "yoy_pct": 2.9
+    },
+    "op_income": {
+     "value_eok": 7320,
+     "prev_y_eok": 4602,
+     "yoy_pct": 59.1
+    },
+    "net_income": {
+     "value_eok": 5180,
+     "prev_y_eok": -1619,
+     "yoy_pct": null
+    },
+    "op_margin_pct": 9.0
+   },
+   "op_margin_pct": 11.0,
+   "op_margin_prev_q_pct": 10.0,
+   "op_margin_prev_y_pct": 5.7,
+   "op_margin_yoy_pp": 5.3,
+   "op_margin_qoq_pp": 1.0
+  },
+  "2026Q1": {
+   "company": "카카오",
+   "period": "2026Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20260515001802",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 19421,
+     "prev_q_eok": 21205,
+     "prev_y_eok": 17479,
+     "qoq_pct": -8.4,
+     "yoy_pct": 11.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 2114,
+     "prev_q_eok": 2327,
+     "prev_y_eok": 1274,
+     "qoq_pct": -9.1,
+     "yoy_pct": 66.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 2268,
+     "prev_q_eok": -471,
+     "prev_y_eok": 2003,
+     "qoq_pct": null,
+     "yoy_pct": 13.2,
+     "qoq_turn": "흑자전환",
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 10.9,
+   "op_margin_prev_q_pct": 11.0,
+   "op_margin_prev_y_pct": 7.3,
+   "op_margin_yoy_pp": 3.6,
+   "op_margin_qoq_pp": -0.1
+  },
+  "2026Q2": {
+   "company": "카카오",
+   "period": "2026Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20260819000055",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 20985,
+     "prev_q_eok": 19421,
+     "prev_y_eok": 19175,
+     "qoq_pct": 8.1,
+     "yoy_pct": 9.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 2770,
+     "prev_q_eok": 2114,
+     "prev_y_eok": 2039,
+     "qoq_pct": 31.0,
+     "yoy_pct": 35.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 180,
+     "prev_q_eok": 2268,
+     "prev_y_eok": 1718,
+     "qoq_pct": -92.1,
+     "yoy_pct": -89.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 40405,
+     "prev_y_eok": 36654,
+     "yoy_pct": 10.2
+    },
+    "op_income": {
+     "value_eok": 4884,
+     "prev_y_eok": 3313,
+     "yoy_pct": 47.4
+    },
+    "net_income": {
+     "value_eok": 2448,
+     "prev_y_eok": 3721,
+     "yoy_pct": -34.2
+    },
+    "op_margin_pct": 12.1
+   },
+   "op_margin_pct": 13.2,
+   "op_margin_prev_q_pct": 10.9,
+   "op_margin_prev_y_pct": 10.6,
+   "op_margin_yoy_pp": 2.6,
+   "op_margin_qoq_pp": 2.3
+  },
+  "2026Q3": {
+   "company": "카카오",
+   "period": "2026Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20261113001344",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 20868,
+     "prev_q_eok": 20985,
+     "prev_y_eok": 19622,
+     "qoq_pct": -0.6,
+     "yoy_pct": 6.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 2403,
+     "prev_q_eok": 2770,
+     "prev_y_eok": 2238,
+     "qoq_pct": -13.3,
+     "yoy_pct": 7.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 1777,
+     "prev_q_eok": 180,
+     "prev_y_eok": 1929,
+     "qoq_pct": 888.2,
+     "yoy_pct": -7.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 61273,
+     "prev_y_eok": 56276,
+     "yoy_pct": 8.9
+    },
+    "op_income": {
+     "value_eok": 7287,
+     "prev_y_eok": 5551,
+     "yoy_pct": 31.3
+    },
+    "net_income": {
+     "value_eok": 4225,
+     "prev_y_eok": 5650,
+     "yoy_pct": -25.2
+    },
+    "op_margin_pct": 11.9
+   },
+   "op_margin_pct": 11.5,
+   "op_margin_prev_q_pct": 13.2,
+   "op_margin_prev_y_pct": 11.4,
+   "op_margin_yoy_pp": 0.1,
+   "op_margin_qoq_pp": -1.7
+  }
+ },
+ "아모레퍼시픽": {
+  "2024Q1": {
+   "company": "아모레퍼시픽",
+   "period": "2024Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20240516000601",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 9115,
+     "prev_q_eok": null,
+     "prev_y_eok": 9137,
+     "qoq_pct": null,
+     "yoy_pct": -0.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 727,
+     "prev_q_eok": null,
+     "prev_y_eok": 644,
+     "qoq_pct": null,
+     "yoy_pct": 12.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 801,
+     "prev_q_eok": null,
+     "prev_y_eok": 897,
+     "qoq_pct": null,
+     "yoy_pct": -10.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 8.0,
+   "op_margin_prev_q_pct": null,
+   "op_margin_prev_y_pct": 7.0,
+   "op_margin_yoy_pp": 0.9,
+   "op_margin_qoq_pp": null
+  },
+  "2024Q2": {
+   "company": "아모레퍼시픽",
+   "period": "2024Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20240814002094",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 9048,
+     "prev_q_eok": 9115,
+     "prev_y_eok": 9454,
+     "qoq_pct": -0.7,
+     "yoy_pct": -4.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 42,
+     "prev_q_eok": 727,
+     "prev_y_eok": 59,
+     "qoq_pct": -94.3,
+     "yoy_pct": -29.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 5306,
+     "prev_q_eok": 801,
+     "prev_y_eok": 193,
+     "qoq_pct": 562.3,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [
+    "순이익: 전년동기 기준값이 작아 증감률 대신 금액 비교 권장"
+   ],
+   "ytd": {
+    "revenue": {
+     "value_eok": 18162,
+     "prev_y_eok": 18591,
+     "yoy_pct": -2.3
+    },
+    "op_income": {
+     "value_eok": 768,
+     "prev_y_eok": 702,
+     "yoy_pct": 9.4
+    },
+    "net_income": {
+     "value_eok": 6107,
+     "prev_y_eok": 1090,
+     "yoy_pct": 460.3
+    },
+    "op_margin_pct": 4.2
+   },
+   "op_margin_pct": 0.5,
+   "op_margin_prev_q_pct": 8.0,
+   "op_margin_prev_y_pct": 0.6,
+   "op_margin_yoy_pp": -0.2,
+   "op_margin_qoq_pp": -7.5
+  },
+  "2024Q3": {
+   "company": "아모레퍼시픽",
+   "period": "2024Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20241114001073",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 9772,
+     "prev_q_eok": 9048,
+     "prev_y_eok": 8888,
+     "qoq_pct": 8.0,
+     "yoy_pct": 9.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 652,
+     "prev_q_eok": 42,
+     "prev_y_eok": 173,
+     "qoq_pct": null,
+     "yoy_pct": 277.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 372,
+     "prev_q_eok": 5306,
+     "prev_y_eok": 266,
+     "qoq_pct": -93.0,
+     "yoy_pct": 39.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [
+    "영업이익: 전분기 기준값이 작아 증감률 대신 금액 비교 권장"
+   ],
+   "ytd": {
+    "revenue": {
+     "value_eok": 27934,
+     "prev_y_eok": 27479,
+     "yoy_pct": 1.7
+    },
+    "op_income": {
+     "value_eok": 1420,
+     "prev_y_eok": 875,
+     "yoy_pct": 62.3
+    },
+    "net_income": {
+     "value_eok": 6479,
+     "prev_y_eok": 1356,
+     "yoy_pct": 377.6
+    },
+    "op_margin_pct": 5.1
+   },
+   "op_margin_pct": 6.7,
+   "op_margin_prev_q_pct": 0.5,
+   "op_margin_prev_y_pct": 1.9,
+   "op_margin_yoy_pp": 4.7,
+   "op_margin_qoq_pp": 6.2
+  },
+  "2024Q4": {
+   "company": "아모레퍼시픽",
+   "period": "2024Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20250317000429",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 10917,
+     "prev_q_eok": 9772,
+     "prev_y_eok": 9260,
+     "qoq_pct": 11.7,
+     "yoy_pct": 17.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 785,
+     "prev_q_eok": 652,
+     "prev_y_eok": 207,
+     "qoq_pct": 20.4,
+     "yoy_pct": 279.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -462,
+     "prev_q_eok": 372,
+     "prev_y_eok": 382,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자전환",
+     "yoy_turn": "적자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 38851,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_income": {
+     "value_eok": 2205,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": 6016,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_margin_pct": 5.7
+   },
+   "op_margin_pct": 7.2,
+   "op_margin_prev_q_pct": 6.7,
+   "op_margin_prev_y_pct": 2.2,
+   "op_margin_yoy_pp": 5.0,
+   "op_margin_qoq_pp": 0.5
+  },
+  "2025Q1": {
+   "company": "아모레퍼시픽",
+   "period": "2025Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20250515001510",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 10675,
+     "prev_q_eok": 10917,
+     "prev_y_eok": 9115,
+     "qoq_pct": -2.2,
+     "yoy_pct": 17.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 1177,
+     "prev_q_eok": 785,
+     "prev_y_eok": 727,
+     "qoq_pct": 50.0,
+     "yoy_pct": 62.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 1190,
+     "prev_q_eok": -462,
+     "prev_y_eok": 801,
+     "qoq_pct": null,
+     "yoy_pct": 48.5,
+     "qoq_turn": "흑자전환",
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 11.0,
+   "op_margin_prev_q_pct": 7.2,
+   "op_margin_prev_y_pct": 8.0,
+   "op_margin_yoy_pp": 3.1,
+   "op_margin_qoq_pp": 3.8
+  },
+  "2025Q2": {
+   "company": "아모레퍼시픽",
+   "period": "2025Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20250814001993",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 10050,
+     "prev_q_eok": 10675,
+     "prev_y_eok": 9048,
+     "qoq_pct": -5.9,
+     "yoy_pct": 11.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 737,
+     "prev_q_eok": 1177,
+     "prev_y_eok": 42,
+     "qoq_pct": -37.4,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 376,
+     "prev_q_eok": 1190,
+     "prev_y_eok": 5306,
+     "qoq_pct": -68.4,
+     "yoy_pct": -92.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [
+    "영업이익: 전년동기 기준값이 작아 증감률 대신 금액 비교 권장"
+   ],
+   "ytd": {
+    "revenue": {
+     "value_eok": 20725,
+     "prev_y_eok": 18162,
+     "yoy_pct": 14.1
+    },
+    "op_income": {
+     "value_eok": 1914,
+     "prev_y_eok": 768,
+     "yoy_pct": 149.1
+    },
+    "net_income": {
+     "value_eok": 1566,
+     "prev_y_eok": 6107,
+     "yoy_pct": -74.4
+    },
+    "op_margin_pct": 9.2
+   },
+   "op_margin_pct": 7.3,
+   "op_margin_prev_q_pct": 11.0,
+   "op_margin_prev_y_pct": 0.5,
+   "op_margin_yoy_pp": 6.9,
+   "op_margin_qoq_pp": -3.7
+  },
+  "2025Q3": {
+   "company": "아모레퍼시픽",
+   "period": "2025Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20251114001075",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 10169,
+     "prev_q_eok": 10050,
+     "prev_y_eok": 9772,
+     "qoq_pct": 1.2,
+     "yoy_pct": 4.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 919,
+     "prev_q_eok": 737,
+     "prev_y_eok": 652,
+     "qoq_pct": 24.7,
+     "yoy_pct": 41.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 682,
+     "prev_q_eok": 376,
+     "prev_y_eok": 372,
+     "qoq_pct": 81.3,
+     "yoy_pct": 83.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 30894,
+     "prev_y_eok": 27934,
+     "yoy_pct": 10.6
+    },
+    "op_income": {
+     "value_eok": 2833,
+     "prev_y_eok": 1420,
+     "yoy_pct": 99.5
+    },
+    "net_income": {
+     "value_eok": 2248,
+     "prev_y_eok": 6479,
+     "yoy_pct": -65.3
+    },
+    "op_margin_pct": 9.2
+   },
+   "op_margin_pct": 9.0,
+   "op_margin_prev_q_pct": 7.3,
+   "op_margin_prev_y_pct": 6.7,
+   "op_margin_yoy_pp": 2.4,
+   "op_margin_qoq_pp": 1.7
+  },
+  "2025Q4": {
+   "company": "아모레퍼시픽",
+   "period": "2025Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20260318000785",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 11634,
+     "prev_q_eok": 10169,
+     "prev_y_eok": 10917,
+     "qoq_pct": 14.4,
+     "yoy_pct": 6.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 525,
+     "prev_q_eok": 919,
+     "prev_y_eok": 785,
+     "qoq_pct": -42.8,
+     "yoy_pct": -33.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 225,
+     "prev_q_eok": 682,
+     "prev_y_eok": -462,
+     "qoq_pct": -67.0,
+     "yoy_pct": null,
+     "qoq_turn": null,
+     "yoy_turn": "흑자전환"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 42528,
+     "prev_y_eok": 38851,
+     "yoy_pct": 9.5
+    },
+    "op_income": {
+     "value_eok": 3358,
+     "prev_y_eok": 2205,
+     "yoy_pct": 52.3
+    },
+    "net_income": {
+     "value_eok": 2473,
+     "prev_y_eok": 6016,
+     "yoy_pct": -58.9
+    },
+    "op_margin_pct": 7.9
+   },
+   "op_margin_pct": 4.5,
+   "op_margin_prev_q_pct": 9.0,
+   "op_margin_prev_y_pct": 7.2,
+   "op_margin_yoy_pp": -2.7,
+   "op_margin_qoq_pp": -4.5
+  },
+  "2026Q1": {
+   "company": "아모레퍼시픽",
+   "period": "2026Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20260515001182",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 11358,
+     "prev_q_eok": 11634,
+     "prev_y_eok": 10675,
+     "qoq_pct": -2.4,
+     "yoy_pct": 6.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 1267,
+     "prev_q_eok": 525,
+     "prev_y_eok": 1177,
+     "qoq_pct": 141.1,
+     "yoy_pct": 7.6,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 1130,
+     "prev_q_eok": 225,
+     "prev_y_eok": 1190,
+     "qoq_pct": 402.3,
+     "yoy_pct": -5.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 11.2,
+   "op_margin_prev_q_pct": 4.5,
+   "op_margin_prev_y_pct": 11.0,
+   "op_margin_yoy_pp": 0.1,
+   "op_margin_qoq_pp": 6.6
+  },
+  "2026Q2": {
+   "company": "아모레퍼시픽",
+   "period": "2026Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20260814002449",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 11759,
+     "prev_q_eok": 11358,
+     "prev_y_eok": 10050,
+     "qoq_pct": 3.5,
+     "yoy_pct": 17.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 1173,
+     "prev_q_eok": 1267,
+     "prev_y_eok": 737,
+     "qoq_pct": -7.4,
+     "yoy_pct": 59.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 934,
+     "prev_q_eok": 1130,
+     "prev_y_eok": 376,
+     "qoq_pct": -17.4,
+     "yoy_pct": 148.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 23117,
+     "prev_y_eok": 20725,
+     "yoy_pct": 11.5
+    },
+    "op_income": {
+     "value_eok": 2440,
+     "prev_y_eok": 1914,
+     "yoy_pct": 27.5
+    },
+    "net_income": {
+     "value_eok": 2064,
+     "prev_y_eok": 1566,
+     "yoy_pct": 31.8
+    },
+    "op_margin_pct": 10.6
+   },
+   "op_margin_pct": 10.0,
+   "op_margin_prev_q_pct": 11.2,
+   "op_margin_prev_y_pct": 7.3,
+   "op_margin_yoy_pp": 2.6,
+   "op_margin_qoq_pp": -1.2
+  },
+  "2026Q3": {
+   "company": "아모레퍼시픽",
+   "period": "2026Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20261116001414",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 11295,
+     "prev_q_eok": 11759,
+     "prev_y_eok": 10169,
+     "qoq_pct": -3.9,
+     "yoy_pct": 11.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 1152,
+     "prev_q_eok": 1173,
+     "prev_y_eok": 919,
+     "qoq_pct": -1.8,
+     "yoy_pct": 25.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 585,
+     "prev_q_eok": 934,
+     "prev_y_eok": 682,
+     "qoq_pct": -37.4,
+     "yoy_pct": -14.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 34411,
+     "prev_y_eok": 30894,
+     "yoy_pct": 11.4
+    },
+    "op_income": {
+     "value_eok": 3593,
+     "prev_y_eok": 2833,
+     "yoy_pct": 26.8
+    },
+    "net_income": {
+     "value_eok": 2648,
+     "prev_y_eok": 2248,
+     "yoy_pct": 17.8
+    },
+    "op_margin_pct": 10.4
+   },
+   "op_margin_pct": 10.2,
+   "op_margin_prev_q_pct": 10.0,
+   "op_margin_prev_y_pct": 9.0,
+   "op_margin_yoy_pp": 1.2,
+   "op_margin_qoq_pp": 0.2
+  }
+ },
+ "LG생활건강": {
+  "2024Q1": {
+   "company": "LG생활건강",
+   "period": "2024Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20240516001238",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 17287,
+     "prev_q_eok": null,
+     "prev_y_eok": 16837,
+     "qoq_pct": null,
+     "yoy_pct": 2.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 1510,
+     "prev_q_eok": null,
+     "prev_y_eok": 1459,
+     "qoq_pct": null,
+     "yoy_pct": 3.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 1131,
+     "prev_q_eok": null,
+     "prev_y_eok": 963,
+     "qoq_pct": null,
+     "yoy_pct": 17.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 8.7,
+   "op_margin_prev_q_pct": null,
+   "op_margin_prev_y_pct": 8.7,
+   "op_margin_yoy_pp": 0.1,
+   "op_margin_qoq_pp": null
+  },
+  "2024Q2": {
+   "company": "LG생활건강",
+   "period": "2024Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20240814002778",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 17597,
+     "prev_q_eok": 17287,
+     "prev_y_eok": 18077,
+     "qoq_pct": 1.8,
+     "yoy_pct": -2.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 1585,
+     "prev_q_eok": 1510,
+     "prev_y_eok": 1578,
+     "qoq_pct": 5.0,
+     "yoy_pct": 0.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 1072,
+     "prev_q_eok": 1131,
+     "prev_y_eok": 964,
+     "qoq_pct": -5.2,
+     "yoy_pct": 11.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 34884,
+     "prev_y_eok": 34914,
+     "yoy_pct": -0.1
+    },
+    "op_income": {
+     "value_eok": 3096,
+     "prev_y_eok": 3038,
+     "yoy_pct": 1.9
+    },
+    "net_income": {
+     "value_eok": 2203,
+     "prev_y_eok": 1927,
+     "yoy_pct": 14.3
+    },
+    "op_margin_pct": 8.9
+   },
+   "op_margin_pct": 9.0,
+   "op_margin_prev_q_pct": 8.7,
+   "op_margin_prev_y_pct": 8.7,
+   "op_margin_yoy_pp": 0.3,
+   "op_margin_qoq_pp": 0.3
+  },
+  "2024Q3": {
+   "company": "LG생활건강",
+   "period": "2024Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20241114001593",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 17136,
+     "prev_q_eok": 17597,
+     "prev_y_eok": 17462,
+     "qoq_pct": -2.6,
+     "yoy_pct": -1.9,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 1061,
+     "prev_q_eok": 1585,
+     "prev_y_eok": 1285,
+     "qoq_pct": -33.1,
+     "yoy_pct": -17.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 735,
+     "prev_q_eok": 1072,
+     "prev_y_eok": 913,
+     "qoq_pct": -31.4,
+     "yoy_pct": -19.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 52020,
+     "prev_y_eok": 52376,
+     "yoy_pct": -0.7
+    },
+    "op_income": {
+     "value_eok": 4156,
+     "prev_y_eok": 4323,
+     "yoy_pct": -3.8
+    },
+    "net_income": {
+     "value_eok": 2938,
+     "prev_y_eok": 2840,
+     "yoy_pct": 3.5
+    },
+    "op_margin_pct": 8.0
+   },
+   "op_margin_pct": 6.2,
+   "op_margin_prev_q_pct": 9.0,
+   "op_margin_prev_y_pct": 7.4,
+   "op_margin_yoy_pp": -1.2,
+   "op_margin_qoq_pp": -2.8
+  },
+  "2024Q4": {
+   "company": "LG생활건강",
+   "period": "2024Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20250317000790",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 16099,
+     "prev_q_eok": 17136,
+     "prev_y_eok": 15672,
+     "qoq_pct": -6.1,
+     "yoy_pct": 2.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 434,
+     "prev_q_eok": 1061,
+     "prev_y_eok": 547,
+     "qoq_pct": -59.1,
+     "yoy_pct": -20.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -899,
+     "prev_q_eok": 735,
+     "prev_y_eok": -1204,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자전환",
+     "yoy_turn": "적자축소"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 68119,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_income": {
+     "value_eok": 4590,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "net_income": {
+     "value_eok": 2039,
+     "prev_y_eok": null,
+     "yoy_pct": null
+    },
+    "op_margin_pct": 6.7
+   },
+   "op_margin_pct": 2.7,
+   "op_margin_prev_q_pct": 6.2,
+   "op_margin_prev_y_pct": 3.5,
+   "op_margin_yoy_pp": -0.8,
+   "op_margin_qoq_pp": -3.5
+  },
+  "2025Q1": {
+   "company": "LG생활건강",
+   "period": "2025Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20250515001309",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 16979,
+     "prev_q_eok": 16099,
+     "prev_y_eok": 17287,
+     "qoq_pct": 5.5,
+     "yoy_pct": -1.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 1424,
+     "prev_q_eok": 434,
+     "prev_y_eok": 1510,
+     "qoq_pct": 228.1,
+     "yoy_pct": -5.7,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 1035,
+     "prev_q_eok": -899,
+     "prev_y_eok": 1131,
+     "qoq_pct": null,
+     "yoy_pct": -8.5,
+     "qoq_turn": "흑자전환",
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 8.4,
+   "op_margin_prev_q_pct": 2.7,
+   "op_margin_prev_y_pct": 8.7,
+   "op_margin_yoy_pp": -0.4,
+   "op_margin_qoq_pp": 5.7
+  },
+  "2025Q2": {
+   "company": "LG생활건강",
+   "period": "2025Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20250814002650",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 16049,
+     "prev_q_eok": 16979,
+     "prev_y_eok": 17597,
+     "qoq_pct": -5.5,
+     "yoy_pct": -8.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 548,
+     "prev_q_eok": 1424,
+     "prev_y_eok": 1585,
+     "qoq_pct": -61.5,
+     "yoy_pct": -65.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 386,
+     "prev_q_eok": 1035,
+     "prev_y_eok": 1072,
+     "qoq_pct": -62.7,
+     "yoy_pct": -64.0,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 33027,
+     "prev_y_eok": 34884,
+     "yoy_pct": -5.3
+    },
+    "op_income": {
+     "value_eok": 1972,
+     "prev_y_eok": 3096,
+     "yoy_pct": -36.3
+    },
+    "net_income": {
+     "value_eok": 1420,
+     "prev_y_eok": 2203,
+     "yoy_pct": -35.5
+    },
+    "op_margin_pct": 6.0
+   },
+   "op_margin_pct": 3.4,
+   "op_margin_prev_q_pct": 8.4,
+   "op_margin_prev_y_pct": 9.0,
+   "op_margin_yoy_pp": -5.6,
+   "op_margin_qoq_pp": -5.0
+  },
+  "2025Q3": {
+   "company": "LG생활건강",
+   "period": "2025Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20251114001449",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 15800,
+     "prev_q_eok": 16049,
+     "prev_y_eok": 17136,
+     "qoq_pct": -1.6,
+     "yoy_pct": -7.8,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 462,
+     "prev_q_eok": 548,
+     "prev_y_eok": 1061,
+     "qoq_pct": -15.7,
+     "yoy_pct": -56.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 234,
+     "prev_q_eok": 386,
+     "prev_y_eok": 735,
+     "qoq_pct": -39.3,
+     "yoy_pct": -68.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 48827,
+     "prev_y_eok": 52020,
+     "yoy_pct": -6.1
+    },
+    "op_income": {
+     "value_eok": 2434,
+     "prev_y_eok": 4156,
+     "yoy_pct": -41.4
+    },
+    "net_income": {
+     "value_eok": 1654,
+     "prev_y_eok": 2938,
+     "yoy_pct": -43.7
+    },
+    "op_margin_pct": 5.0
+   },
+   "op_margin_pct": 2.9,
+   "op_margin_prev_q_pct": 3.4,
+   "op_margin_prev_y_pct": 6.2,
+   "op_margin_yoy_pp": -3.3,
+   "op_margin_qoq_pp": -0.5
+  },
+  "2025Q4": {
+   "company": "LG생활건강",
+   "period": "2025Q4",
+   "fs_div": "CFS",
+   "rcept_no": "20260316000985",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 14728,
+     "prev_q_eok": 15800,
+     "prev_y_eok": 16099,
+     "qoq_pct": -6.8,
+     "yoy_pct": -8.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": -727,
+     "prev_q_eok": 462,
+     "prev_y_eok": 434,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자전환",
+     "yoy_turn": "적자전환"
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": -2512,
+     "prev_q_eok": 234,
+     "prev_y_eok": -899,
+     "qoq_pct": null,
+     "yoy_pct": null,
+     "qoq_turn": "적자전환",
+     "yoy_turn": "적자확대"
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 63555,
+     "prev_y_eok": 68119,
+     "yoy_pct": -6.7
+    },
+    "op_income": {
+     "value_eok": 1707,
+     "prev_y_eok": 4590,
+     "yoy_pct": -62.8
+    },
+    "net_income": {
+     "value_eok": -858,
+     "prev_y_eok": 2039,
+     "yoy_pct": null
+    },
+    "op_margin_pct": 2.7
+   },
+   "op_margin_pct": -4.9,
+   "op_margin_prev_q_pct": 2.9,
+   "op_margin_prev_y_pct": 2.7,
+   "op_margin_yoy_pp": -7.6,
+   "op_margin_qoq_pp": -7.9
+  },
+  "2026Q1": {
+   "company": "LG생활건강",
+   "period": "2026Q1",
+   "fs_div": "CFS",
+   "rcept_no": "20260515001540",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 15766,
+     "prev_q_eok": 14728,
+     "prev_y_eok": 16979,
+     "qoq_pct": 7.0,
+     "yoy_pct": -7.1,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 1078,
+     "prev_q_eok": -727,
+     "prev_y_eok": 1424,
+     "qoq_pct": null,
+     "yoy_pct": -24.3,
+     "qoq_turn": "흑자전환",
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 887,
+     "prev_q_eok": -2512,
+     "prev_y_eok": 1035,
+     "qoq_pct": null,
+     "yoy_pct": -14.2,
+     "qoq_turn": "흑자전환",
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {},
+   "op_margin_pct": 6.8,
+   "op_margin_prev_q_pct": -4.9,
+   "op_margin_prev_y_pct": 8.4,
+   "op_margin_yoy_pp": -1.5,
+   "op_margin_qoq_pp": 11.8
+  },
+  "2026Q2": {
+   "company": "LG생활건강",
+   "period": "2026Q2",
+   "fs_div": "CFS",
+   "rcept_no": "20260814002412",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 16574,
+     "prev_q_eok": 15766,
+     "prev_y_eok": 16049,
+     "qoq_pct": 5.1,
+     "yoy_pct": 3.3,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 1028,
+     "prev_q_eok": 1078,
+     "prev_y_eok": 548,
+     "qoq_pct": -4.7,
+     "yoy_pct": 87.5,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 776,
+     "prev_q_eok": 887,
+     "prev_y_eok": 386,
+     "qoq_pct": -12.6,
+     "yoy_pct": 101.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 32340,
+     "prev_y_eok": 33027,
+     "yoy_pct": -2.1
+    },
+    "op_income": {
+     "value_eok": 2106,
+     "prev_y_eok": 1972,
+     "yoy_pct": 6.8
+    },
+    "net_income": {
+     "value_eok": 1664,
+     "prev_y_eok": 1420,
+     "yoy_pct": 17.1
+    },
+    "op_margin_pct": 6.5
+   },
+   "op_margin_pct": 6.2,
+   "op_margin_prev_q_pct": 6.8,
+   "op_margin_prev_y_pct": 3.4,
+   "op_margin_yoy_pp": 2.8,
+   "op_margin_qoq_pp": -0.6
+  },
+  "2026Q3": {
+   "company": "LG생활건강",
+   "period": "2026Q3",
+   "fs_div": "CFS",
+   "rcept_no": "20261116001266",
+   "metrics": {
+    "revenue": {
+     "label": "매출액",
+     "value_eok": 15774,
+     "prev_q_eok": 16574,
+     "prev_y_eok": 15800,
+     "qoq_pct": -4.8,
+     "yoy_pct": -0.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "op_income": {
+     "label": "영업이익",
+     "value_eok": 704,
+     "prev_q_eok": 1028,
+     "prev_y_eok": 462,
+     "qoq_pct": -31.5,
+     "yoy_pct": 52.4,
+     "qoq_turn": null,
+     "yoy_turn": null
+    },
+    "net_income": {
+     "label": "순이익",
+     "value_eok": 128,
+     "prev_q_eok": 776,
+     "prev_y_eok": 234,
+     "qoq_pct": -83.5,
+     "yoy_pct": -45.2,
+     "qoq_turn": null,
+     "yoy_turn": null
+    }
+   },
+   "notes": [],
+   "ytd": {
+    "revenue": {
+     "value_eok": 48114,
+     "prev_y_eok": 48827,
+     "yoy_pct": -1.5
+    },
+    "op_income": {
+     "value_eok": 2810,
+     "prev_y_eok": 2434,
+     "yoy_pct": 15.5
+    },
+    "net_income": {
+     "value_eok": 1792,
+     "prev_y_eok": 1654,
+     "yoy_pct": 8.3
+    },
+    "op_margin_pct": 5.8
+   },
+   "op_margin_pct": 4.5,
+   "op_margin_prev_q_pct": 6.2,
+   "op_margin_prev_y_pct": 2.9,
+   "op_margin_yoy_pp": 1.5,
+   "op_margin_qoq_pp": -1.7
+  }
+ }
+}

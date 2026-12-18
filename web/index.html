@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>실적 코멘트 Agent · 숫자 검증 데모</title>
+<meta name="description" content="DART 공시 기반 실적 코멘트 생성·검증 AI Agent 데모. 숫자는 코드가 계산하고, AI는 쓰기만 하며, 모든 숫자와 근거를 검증한 뒤 출력합니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--navy:#12305a;--blue:#1f4e79;--or:#e8692c;--ink:#1a1d23;--mute:#5d6472;--line:#e2e6ed;--bg:#f5f7fa;--sky:#eaf1f8;--ok:#1d7a46;--okbg:#e6f4ec;--ng:#b3261e;--ngbg:#fdecea;--warn:#8a5a00;--warnbg:#fff4dc}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Pretendard,-apple-system,"Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg);font-size:15px;line-height:1.6}
+a{color:var(--blue)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);color:#fff;padding:28px 0 24px}
+header .kick{font-size:13px;opacity:.8;letter-spacing:.3px}
+header h1{font-size:28px;font-weight:800;letter-spacing:-.6px;margin:4px 0 6px}
+header h1 em{font-style:normal;color:#ffb48a}
+header p{opacity:.9;max-width:820px}
+header .links{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+header .links a{color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:6px;padding:4px 10px;font-size:13px;text-decoration:none}
+header .links a:hover{background:rgba(255,255,255,.1)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:-18px 0 18px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 16px;box-shadow:0 2px 8px rgba(18,48,90,.06)}
+.kpi span{display:block;font-size:12.5px;color:var(--mute)}
+.kpi b{font-size:26px;font-weight:800;color:var(--navy);letter-spacing:-.5px}
+.kpi b.or{color:var(--or)}
+.kpi i{font-style:normal;font-size:12.5px;color:var(--mute);margin-left:4px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+h2{font-size:18px;font-weight:800;color:var(--navy);margin-bottom:10px;letter-spacing:-.3px}
+h2 small{font-size:13px;color:var(--mute);font-weight:500;margin-left:6px}
+h3{font-size:15px;font-weight:700;margin-bottom:6px}
+.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:7px;background:#fff;min-width:150px}
+.legend{font-size:13px;color:var(--mute);display:flex;gap:12px;flex-wrap:wrap;margin-left:auto}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pane{border:1px solid var(--line);border-radius:9px;overflow:hidden;display:flex;flex-direction:column}
+.pane .ph{padding:10px 14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:8px}
+.pane.agent .ph{background:var(--sky)}
+.pane.base .ph{background:#f7f7f8}
+.pane .ph b{font-size:14.5px}
+.pane .ph .sub{font-size:12.5px;color:var(--mute)}
+.badge{font-size:12.5px;font-weight:700;padding:2px 9px;border-radius:20px;white-space:nowrap}
+.badge.ok{background:var(--okbg);color:var(--ok)}
+.badge.ng{background:var(--ngbg);color:var(--ng)}
+.body{padding:12px 16px;font-size:14.5px;flex:1}
+.body .ttl{font-weight:700;margin-bottom:6px}
+.body li{margin:4px 0 4px 18px}
+mark{background:none;padding:0 1px;border-radius:3px;cursor:help;position:relative}
+mark.ok{background:var(--okbg);color:var(--ok);font-weight:600}
+mark.ng{background:var(--ngbg);color:var(--ng);font-weight:700;text-decoration:underline wavy}
+mark.cite{background:#eef1ff;color:#3a4bb5;font-weight:600}
+.issues{border-top:1px dashed var(--line);padding:10px 16px;font-size:13px;background:#fcfcfd}
+.issues li{margin:3px 0 3px 16px;color:var(--ng)}
+.issues .none{color:var(--ok)}
+.grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{background:var(--bg);color:var(--mute);font-weight:600}
+.note{font-size:12.5px;color:var(--warn);background:var(--warnbg);border-radius:6px;padding:5px 9px;margin-top:6px}
+.src{border:1px solid var(--line);border-radius:7px;margin-bottom:6px}
+.src summary{cursor:pointer;padding:6px 10px;font-size:13.5px}
+.src summary b{color:#3a4bb5}
+.src div{padding:4px 12px 10px;font-size:13px;color:var(--mute);white-space:pre-wrap;max-height:180px;overflow:auto}
+.kg span{display:inline-block;background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:1px 7px;margin:2px 3px 2px 0;font-size:13px}
+.kg .row{margin:5px 0}
+.kg .row b{display:inline-block;width:72px;color:var(--mute);font-weight:600;font-size:13px}
+.hist{font-size:13px}
+.hist .h{border-left:3px solid var(--line);padding:4px 10px;margin:6px 0}
+.hist .h.bad{border-color:var(--ng)}
+.hist .h.good{border-color:var(--ok)}
+.hist pre{white-space:pre-wrap;font-family:inherit;color:var(--mute);margin-top:3px}
+.flow{display:flex;gap:6px;align-items:stretch;margin:8px 0 4px;flex-wrap:wrap}
+.flow div{flex:1;min-width:120px;border:1.5px solid var(--blue);border-radius:8px;padding:8px;text-align:center;font-size:13px;background:#fff}
+.flow div b{display:block;color:var(--navy);font-size:14px}
+.flow div.k{background:var(--navy);color:#fff;border-color:var(--navy)}
+.flow div.k b{color:#fff}
+.flow div.o{border-color:var(--or);background:#fff6f0}
+.flow div.o b{color:var(--or)}
+.flow span{align-self:center;color:var(--blue);font-weight:800}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px}
+.three div{background:var(--bg);border-radius:8px;padding:10px 12px;font-size:13.5px}
+.three b{color:var(--navy)}
+.tbl-eval td.bad{color:var(--ng);font-weight:700}
+.tbl-eval td.good{color:var(--ok);font-weight:700}
+.tbl-eval tr{cursor:pointer}
+.tbl-eval tr:hover td{background:#f8fafc}
+.small{font-size:13px;color:var(--mute)}
+footer{color:var(--mute);font-size:12.5px;padding:18px 0 40px;text-align:center}
+@media(max-width:860px){.cmp,.grid2,.three{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}.legend{margin-left:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="kick">개인 프로젝트 · DART 공시 기반 리서치 보조 AI Agent</div>
+  <h1>숫자를 틀리지 않는 <em>실적 코멘트 Agent</em></h1>
+  <p>숫자는 코드가 계산하고, AI는 쓰기만 합니다. 출고 전에 규칙 기반 검증기가 본문의 모든 숫자·증감 방향·원인 서술의 근거를 대조하고, 틀리면 다시 쓰게 합니다.</p>
+  <div class="links" id="links"></div>
+</div></header>
+
+<div class="wrap">
+  <div class="kpis" id="kpis"></div>
+
+  <div class="card">
+    <h2>같은 분기, 두 가지 방식 비교 <small>숫자에 마우스를 올리면 검증 근거가 보입니다</small></h2>
+    <div class="controls">
+      <select id="company"></select>
+      <select id="period"></select>
+      <div class="legend">
+        <span><mark class="ok">12.6%</mark> 팩트와 일치</span>
+        <span><mark class="ng">4.9% 감소</mark> 오류</span>
+        <span><mark class="cite">[S1]</mark> 공시 근거 인용</span>
+      </div>
+    </div>
+    <div class="cmp">
+      <div class="pane agent"><div class="ph"><div><b>Agent</b> <span class="sub">팩트 테이블 + 공시 검색 + 검증 루프</span></div><span id="aBadge"></span></div><div class="body" id="aBody"></div><div class="issues" id="aIss"></div></div>
+      <div class="pane base"><div class="ph"><div><b>검증 없는 LLM (베이스라인)</b> <span class="sub">DART 원천 행을 주고 계산까지 맡김</span></div><span id="bBadge"></span></div><div class="body" id="bBody"></div><div class="issues" id="bIss"></div></div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>팩트 테이블 <small id="factSub"></small></h2>
+      <div id="fact"></div>
+      <h3 style="margin-top:14px">근거 문서 <span class="small">(하이브리드 검색: BGE-M3 벡터 + BM25)</span></h3>
+      <div id="srcs"></div>
+    </div>
+    <div class="card">
+      <h2>지식그래프 <small id="kgSub"></small></h2>
+      <div class="kg" id="kg"></div>
+      <h3 style="margin-top:14px">작성·검증 이력</h3>
+      <div class="hist" id="hist"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>평가 결과 <small>11개 기업 × 2개 분기 = 22건, 같은 검증기로 채점 · 행을 누르면 위에서 열립니다</small></h2>
+    <table class="tbl-eval" id="evalTbl"></table>
+    <p class="small" style="margin-top:10px">자동 채점이 '오류'로 표시한 숫자는 모두 DART 원천값과 수기로 다시 대조했습니다. 처음 자동 채점은 베이스라인 오류율을 26.2%로 냈지만, 대조 결과 대부분이 검증기 쪽 오탐(누적값 미보유, 과거 실적 재작성 미반영, 천 단위 쉼표 등)이어서 이를 고친 뒤의 수치만 씁니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>구조</h2>
+    <div class="flow">
+      <div><b>팩트 로드</b>코드가 계산한 당분기·QoQ·YoY</div><span>→</span>
+      <div><b>하이브리드 검색</b>공시 근거 + KG 동종사</div><span>→</span>
+      <div class="k"><b>초안 작성</b>Gemini 2.5 Flash</div><span>→</span>
+      <div class="o"><b>규칙 검증</b>숫자·방향·상태어·인용</div><span>→</span>
+      <div><b>출고</b>실패 시 지적 사항 넣어 재작성(≤2회)</div>
+    </div>
+    <div class="three">
+      <div><b>데이터 처리</b><br>DART OpenAPI로 11개 기업 × 11개 분기. 4분기 = 연간 − 3분기 누적, 전년 비교는 재작성 기준 수치. "분기 합계 = 누적" 정합성 점검 198건으로 과거 실적 재작성 감지 → 전분기 비교 차단.</div>
+      <div><b>RAG · Vector DB</b><br>정기보고서 22건의 '사업의 내용'을 청크 971개로 나눠 BGE-M3(로컬) 벡터를 Chroma에 저장, BM25 키워드 검색과 RRF로 결합하고 같은 문단은 중복 제거.</div>
+      <div><b>온톨로지 · KG</b><br>6개 클래스·8개 관계 스키마로 LLM이 추출하고, 근거 원문에 이름이 있는 개체만 채택(186개 중 180개). <span id="gstat"></span> Neo4j용 Cypher 내보내기 지원.</div>
+    </div>
+  </div>
+</div>
+<footer>공개 데이터(DART 전자공시)만 사용 · 투자의견·목표주가는 생성하지 않습니다 · 이 페이지는 저장된 평가 결과를 보여 주며 API를 호출하지 않습니다</footer>
+
+<script>
+const REPO = "";  // GitHub 저장소 주소
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const LABEL = {revenue:"매출액", op_income:"영업이익", net_income:"순이익"};
+function refText(m){
+  if(!m) return "";
+  let t = m.replace(/\(전환\)/,"").replace(/\(하한 표현\)/," (하한 표현)");
+  if(/^S\d+ 원문$/.test(t)) return "인용한 공시 원문의 숫자와 일치";
+  t = t.replace(/^ytd\./,"누적 ").replace("op_margin_pct","영업이익률").replace("op_margin_prev_q_pct","전분기 영업이익률").replace("op_margin_prev_y_pct","전년동기 영업이익률").replace("op_margin_qoq_pp","영업이익률 QoQ 변화").replace("op_margin_yoy_pp","영업이익률 YoY 변화");
+  for(const k in LABEL) t = t.replace(k, LABEL[k]);
+  return "팩트: " + t.replace(".value_eok"," 당분기").replace(".prev_q_eok"," 전분기").replace(".prev_y_eok"," 전년동기").replace(".qoq_pct"," QoQ").replace(".yoy_pct"," YoY");
+}
+function highlight(text, claims){
+  // 숫자 위치를 찾아 표시 (겹치지 않게 앞에서부터)
+  const spans = [];
+  for(const c of claims){
+    let from = 0, idx;
+    while((idx = text.indexOf(c.text, from)) !== -1){
+      const end = idx + c.text.length;
+      if(!spans.some(s => idx < s.e && end > s.s)){ spans.push({s:idx, e:end, c}); break; }
+      from = idx + 1;
+    }
+  }
+  spans.sort((a,b)=>a.s-b.s);
+  let out = "", pos = 0;
+  for(const sp of spans){
+    out += esc(text.slice(pos, sp.s));
+    const ok = sp.c.status === "ok";
+    const tip = ok ? refText(sp.c.matched) : (sp.c.status === "wrong_sign" ? "방향 오류 — 실제는 반대 (" + refText(sp.c.matched) + ")" : "팩트 테이블에 없는 숫자");
+    out += `<mark class="${ok?"ok":"ng"}" title="${esc(tip)}">${esc(sp.c.text)}</mark>`;
+    pos = sp.e;
+  }
+  out += esc(text.slice(pos));
+  return out.replace(/\[S(\d+)\]/g, '<mark class="cite" title="근거 문서 $1번 인용">[S$1]</mark>');
+}
+function render(body, text, claims){
+  const lines = text.split(/\n+/).map(l=>l.trim()).filter(Boolean);
+  let html = "", items = [];
+  lines.forEach((l,i)=>{
+    const h = highlight(l.replace(/^[-*•]\s*/,""), claims);
+    if(/^[-*•]/.test(l)) items.push(`<li>${h}</li>`);
+    else if(i===0) html += `<div class="ttl">${h.replace(/\*\*/g,"")}</div>`;
+    else items.push(`<li>${h}</li>`);
+  });
+  body.innerHTML = html + "<ul>" + items.join("") + "</ul>";
+}
+function issues(el, r){
+  el.innerHTML = r.issues.length ? "<ul>" + r.issues.map(i=>`<li>${esc(i.replace(/\(실제 ([^)]+)\)/, (_,m)=>"(" + refText(m).replace("팩트: ","실제 방향: 팩트 ") + ")"))}</li>`).join("") + "</ul>" : `<span class="none">검증기 지적 사항 없음</span>`;
+}
+const pct = v => v===null||v===undefined ? "-" : v.toFixed(1);
+let D;
+fetch("data.json").then(r=>r.json()).then(d=>{
+  D = d; const s = d.summary;
+  if(REPO) $("links").innerHTML = `<a href="${REPO}" target="_blank" rel="noopener">GitHub 코드</a><a href="${REPO}/blob/main/data/eval/REVIEW.md" target="_blank" rel="noopener">평가 수기 검토 기록</a>`;
+  $("kpis").innerHTML = `
+    <div class="kpi"><span>베이스라인 숫자 오류율</span><b class="or">${s.baseline_error_rate_pct}%</b><i>${s.totals.base_bad} / ${s.totals.base_numbers}</i></div>
+    <div class="kpi"><span>Agent 숫자 오류율</span><b>${s.agent_final_error_rate_pct.toFixed(1)}%</b><i>${s.totals.agent_bad} / ${s.totals.agent_numbers}</i></div>
+    <div class="kpi"><span>검증 통과</span><b>${Math.round(s.agent_pass_rate_pct*s.cases/100)}/${s.cases}</b><i>평균 ${s.avg_attempts.toFixed(1)}회 작성</i></div>
+    <div class="kpi"><span>지식그래프</span><b>${d.graph.nodes}</b><i>노드 · 관계 ${d.graph.edges}</i></div>`;
+  $("gstat").textContent = `노드 ${d.graph.nodes} · 관계 ${d.graph.edges}.`;
+  const comps = [...new Set(d.cases.map(c=>c.company))];
+  $("company").innerHTML = comps.map(c=>`<option>${c}</option>`).join("");
+  const pers = [...new Set(d.cases.map(c=>c.period))].sort().reverse();
+  $("period").innerHTML = pers.map(p=>`<option>${p}</option>`).join("");
+  $("company").onchange = $("period").onchange = show;
+  // 평가 표
+  $("evalTbl").innerHTML = `<tr><th>기업</th><th>분기</th><th>베이스라인 숫자</th><th>베이스라인 오류</th><th>Agent 숫자</th><th>Agent 오류</th><th>검증</th><th>작성 시도</th></tr>` +
+    d.rows.map(r=>`<tr data-c="${r.company}" data-p="${r.period}"><td>${r.company}</td><td>${r.period}</td><td>${r.base_numbers}</td><td class="${r.base_bad?"bad":""}">${r.base_bad}</td><td>${r.agent_numbers}</td><td class="${r.agent_bad?"bad":"good"}">${r.agent_bad}</td><td class="${r.agent_passed?"good":"bad"}">${r.agent_passed?"통과":"실패"}</td><td>${r.attempts}</td></tr>`).join("");
+  document.querySelectorAll("#evalTbl tr[data-c]").forEach(tr=>tr.onclick=()=>{
+    $("company").value = tr.dataset.c; $("period").value = tr.dataset.p; show(); window.scrollTo({top:$("company").getBoundingClientRect().top+scrollY-80,behavior:"smooth"});
+  });
+  // 처음엔 베이스라인 오류가 있는 사례
+  const first = d.cases.find(c=>c.company==="삼성전자" && c.period==="2026Q3") || d.cases[0];
+  $("company").value = first.company; $("period").value = first.period;
+  show();
+});
+function show(){
+  const c = D.cases.find(x=>x.company===$("company").value && x.period===$("period").value);
+  if(!c) return;
+  const a = c.agent, b = c.baseline;
+  render($("aBody"), a.comment, a.report.claims);
+  render($("bBody"), b.comment, b.report.claims);
+  $("aBadge").innerHTML = `<span class="badge ${a.report.passed?"ok":"ng"}">숫자 ${a.report.n_ok}/${a.report.n_numbers} 일치 · ${a.report.passed?"검증 통과":"검증 실패"}</span>`;
+  $("bBadge").innerHTML = `<span class="badge ${b.report.n_bad?"ng":"ok"}">숫자 ${b.report.n_ok}/${b.report.n_numbers} 일치</span>`;
+  issues($("aIss"), a.report); issues($("bIss"), b.report);
+  const f = c.fact;
+  $("factSub").textContent = `${c.company} ${c.period} · ${f.fs} · 코드가 DART 원천값으로 계산`;
+  let t = `<table><tr><th>항목</th><th>당분기</th><th>전분기</th><th>전년동기</th><th>QoQ(%)</th><th>YoY(%)</th><th>상태</th></tr>`;
+  for(const r of f.rows) t += `<tr><td>${r.label}</td><td>${r.cur}</td><td>${r.prev_q}</td><td>${r.prev_y}</td><td>${pct(r.qoq)}</td><td>${pct(r.yoy)}</td><td>${r.turn}</td></tr>`;
+  const m = f.op_margin;
+  if(m[0]!==null) t += `<tr><td>영업이익률(%)</td><td>${pct(m[0])}</td><td>${pct(m[1])}</td><td>${pct(m[2])}</td><td>${m[3]===null?"-":m[3].toFixed(1)+"%p"}</td><td>${m[4]===null?"-":m[4].toFixed(1)+"%p"}</td><td>-</td></tr>`;
+  t += "</table>";
+  t += f.notes.map(n=>`<div class="note">※ ${esc(n)}</div>`).join("");
+  const ck = D.checks[c.company];
+  t += `<p class="small" style="margin-top:6px">원천 데이터 정합성 점검 ${ck.n}건 · 불일치 ${ck.bad}건 (분기 합계 = 누적)</p>`;
+  $("fact").innerHTML = t;
+  $("srcs").innerHTML = a.sources.map((s,i)=>`<details class="src"><summary><b>[S${i+1}]</b> ${esc(s.report)} · ${esc(s.section)}</summary><div>${esc(s.text)}…</div></details>`).join("");
+  const k = D.kg[c.company] || {};
+  $("kgSub").textContent = `${c.company} · 업종 ${k.industry||"-"}`;
+  const chips = arr => arr && arr.length ? arr.map(x=>`<span>${esc(x)}</span>`).join("") : '<span class="small">-</span>';
+  $("kg").innerHTML = `
+    <div class="row"><b>동종사</b>${chips(k.peers)}</div>
+    <div class="row"><b>사업부문</b>${chips((k.segments||[]).map(s=>s.segment + (s.products&&s.products.length?" · "+s.products.slice(0,4).join(", "):"")))}</div>
+    <div class="row"><b>원재료</b>${chips((k.raw_materials||[]).map(r=>r.material + (r.also_used_by&&r.also_used_by.length?" (공유: "+r.also_used_by.join(", ")+")":"")))}</div>
+    <div class="row"><b>시장</b>${chips(k.markets)}</div>
+    <div class="row"><b>관계 기업</b>${chips((k.relations||[]).slice(0,8).map(r=>typeof r==="string"?r:(r.company||r.name||"")+(r.relation?" · "+({SUPPLIES_TO:"공급 관계",SELLS_TO:"판매처",COMPETES_WITH:"경쟁"}[r.relation]||r.relation):"")))}</div>`;
+  $("hist").innerHTML = a.history.map(h=>`<div class="h ${h.issues.length?"bad":"good"}"><b>시도 ${h.attempt}</b> — ${h.issues.length?"검증 실패":"검증 통과"}${h.issues.length?"<ul>"+h.issues.map(i=>`<li style="margin-left:16px;color:var(--ng)">${esc(i)}</li>`).join("")+"</ul>":""}</div>`).join("") +
+    `<p class="small">실패하면 지적 사항을 프롬프트에 넣어 다시 작성합니다(최대 2회). 금액 표기를 코드가 만들도록 바꾸기 전에는 1차 초안에서 "104조 6,155억"을 "1조 4,615억"으로 쓰는 오류가 나왔고, 검증기가 이를 잡아 재작성했습니다.</p>`;
+}
+</script>
+</body>
+</html>

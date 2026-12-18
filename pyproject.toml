@@ -1,0 +1,31 @@
+[project]
+name = "research-agent"
+version = "0.1.0"
+description = "DART 공시 기반 실적 코멘트 작성·검증 AI Agent (LangGraph·RAG·KG·MCP)"
+authors = [
+    { name = "강지명", email = "rainbow7417@naver.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=1.5.9",
+    "google-genai>=3.11.1",
+    "langgraph>=1.3.4",
+    "mcp>=2.3.0",
+    "networkx>=3.6.1",
+    "pandas>=3.1.2",
+    "pytest>=9.2.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "sentence-transformers>=5.0",
+    "streamlit>=1.68.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "ragent"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

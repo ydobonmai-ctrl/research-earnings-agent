@@ -1,0 +1,1410 @@
+{
+ "삼성전자": [
+  {
+   "period": "2024Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  }
+ ],
+ "SK하이닉스": [
+  {
+   "period": "2024Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  }
+ ],
+ "LG에너지솔루션": [
+  {
+   "period": "2024Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  }
+ ],
+ "삼성SDI": [
+  {
+   "period": "2024Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 6789.05,
+   "ok": false
+  },
+  {
+   "period": "2024Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 575.51,
+   "ok": false
+  },
+  {
+   "period": "2024Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 1881.37,
+   "ok": false
+  },
+  {
+   "period": "2026Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  }
+ ],
+ "에코프로비엠": [
+  {
+   "period": "2024Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  }
+ ],
+ "현대자동차": [
+  {
+   "period": "2024Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  }
+ ],
+ "기아": [
+  {
+   "period": "2024Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  }
+ ],
+ "NAVER": [
+  {
+   "period": "2024Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  }
+ ],
+ "카카오": [
+  {
+   "period": "2024Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  }
+ ],
+ "아모레퍼시픽": [
+  {
+   "period": "2024Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  }
+ ],
+ "LG생활건강": [
+  {
+   "period": "2024Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2024Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2025Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q2",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "revenue",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "op_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  },
+  {
+   "period": "2026Q3",
+   "metric": "net_income",
+   "rule": "분기 합계 = 누적",
+   "diff_eok": 0.0,
+   "ok": true
+  }
+ ]
+}
