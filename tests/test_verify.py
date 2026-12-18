@@ -82,3 +82,12 @@ def test_lower_bound_phrase():
 def test_pct_with_thousands_separator():
     c = extract_claims("영업이익은 1,191.5% 증가")[0]
     assert c.value == 1191.5
+
+
+def test_sign_and_direction_word_duplicated():
+    from ragent.verify import verify
+    fact = {"metrics": {}, "op_margin_pct": None}
+    r = verify("영업이익은 전년동기 대비 -20.8% 감소했다.", fact)
+    assert any("중복" in i for i in r["issues"])
+    r2 = verify("순이익은 -2,969억원을 기록했다.", fact)
+    assert not any("중복" in i for i in r2["issues"])

@@ -9012,7 +9012,7 @@
   "agent": {
    "company": "현대자동차",
    "period": "2026Q2",
-   "comment": "현대자동차 2026년 2분기 연결 기준 매출액 49조 2,153억원 기록\n- 매출액은 전분기 대비 7.1%, 전년동기 대비 1.9% 증가함.\n- 영업이익은 2조 8,509억원으로 전분기 대비 13.4% 증가했으나, 전년동기 대비로는 -20.8% 감소함.\n- 순이익은 2조 8,880억원으로 전분기 대비 11.7% 증가하고, 전년동기 대비 -11.2% 감소함.\n- 영업이익률은 5.8%를 기록하여 전분기 대비 0.3%p 증가, 전년동기 대비 -1.7%p 감소함.",
+   "comment": "현대자동차 2026년 2분기 연결 기준 실적 코멘트\n\n- 매출액은 49조 2,153억원으로 전분기 대비 7.1% 증가, 전년동기 대비 1.9% 증가함.\n- 영업이익은 2조 8,509억원으로 전분기 대비 13.4% 증가했고, 전년동기 대비 20.8% 감소함.\n- 순이익은 2조 8,880억원으로 전분기 대비 11.7% 증가했고, 전년동기 대비 11.2% 감소함.\n- 영업이익률은 5.8%를 기록하여 전분기 대비 0.3%p 증가, 전년동기 대비 1.7%p 감소함.",
    "verification": {
     "passed": true,
     "n_numbers": 12,
@@ -9020,15 +9020,6 @@
     "n_bad": 0,
     "issues": [],
     "claims": [
-     {
-      "text": "49조 2,153억원",
-      "kind": "amount",
-      "value": 492153.0,
-      "tol": 1.5,
-      "status": "ok",
-      "matched": "revenue.value_eok",
-      "after": " 기록"
-     },
      {
       "text": "7.1%",
       "kind": "pct",
@@ -9048,6 +9039,15 @@
       "after": ""
      },
      {
+      "text": "49조 2,153억원",
+      "kind": "amount",
+      "value": 492153.0,
+      "tol": 1.5,
+      "status": "ok",
+      "matched": "revenue.value_eok",
+      "after": "으로 전분기"
+     },
+     {
       "text": "13.4%",
       "kind": "pct",
       "value": 13.4,
@@ -9057,7 +9057,7 @@
       "after": ""
      },
      {
-      "text": "-20.8%",
+      "text": "20.8%",
       "kind": "pct",
       "value": -20.8,
       "tol": 0.11,
@@ -9084,7 +9084,7 @@
       "after": ""
      },
      {
-      "text": "-11.2%",
+      "text": "11.2%",
       "kind": "pct",
       "value": -11.2,
       "tol": 0.11,
@@ -9120,7 +9120,7 @@
       "after": ""
      },
      {
-      "text": "-1.7%p",
+      "text": "1.7%p",
       "kind": "pp",
       "value": -1.7,
       "tol": 0.11,
@@ -9130,17 +9130,21 @@
      }
     ]
    },
-   "attempts": 1,
+   "attempts": 2,
    "history": [
     {
      "attempt": 1,
      "draft": "현대자동차 2026년 2분기 연결 기준 매출액 49조 2,153억원 기록\n- 매출액은 전분기 대비 7.1%, 전년동기 대비 1.9% 증가함.\n- 영업이익은 2조 8,509억원으로 전분기 대비 13.4% 증가했으나, 전년동기 대비로는 -20.8% 감소함.\n- 순이익은 2조 8,880억원으로 전분기 대비 11.7% 증가하고, 전년동기 대비 -11.2% 감소함.\n- 영업이익률은 5.8%를 기록하여 전분기 대비 0.3%p 증가, 전년동기 대비 -1.7%p 감소함.",
      "report": {
-      "passed": true,
+      "passed": false,
       "n_numbers": 12,
       "n_ok": 12,
       "n_bad": 0,
-      "issues": [],
+      "issues": [
+       "부호와 증감 표현 중복: '-20.8% 감소함' → 부호 없이 '20.8% 감소/증가'처럼 쓴다",
+       "부호와 증감 표현 중복: '-11.2% 감소함' → 부호 없이 '11.2% 감소/증가'처럼 쓴다",
+       "부호와 증감 표현 중복: '-1.7%p 감소함' → 부호 없이 '1.7%p 감소/증가'처럼 쓴다"
+      ],
       "claims": [
        {
         "text": "49조 2,153억원",
@@ -9243,6 +9247,127 @@
        },
        {
         "text": "-1.7%p",
+        "kind": "pp",
+        "value": -1.7,
+        "tol": 0.11,
+        "status": "ok",
+        "matched": "op_margin_yoy_pp",
+        "after": ""
+       }
+      ]
+     }
+    },
+    {
+     "attempt": 2,
+     "draft": "현대자동차 2026년 2분기 연결 기준 실적 코멘트\n\n- 매출액은 49조 2,153억원으로 전분기 대비 7.1% 증가, 전년동기 대비 1.9% 증가함.\n- 영업이익은 2조 8,509억원으로 전분기 대비 13.4% 증가했고, 전년동기 대비 20.8% 감소함.\n- 순이익은 2조 8,880억원으로 전분기 대비 11.7% 증가했고, 전년동기 대비 11.2% 감소함.\n- 영업이익률은 5.8%를 기록하여 전분기 대비 0.3%p 증가, 전년동기 대비 1.7%p 감소함.",
+     "report": {
+      "passed": true,
+      "n_numbers": 12,
+      "n_ok": 12,
+      "n_bad": 0,
+      "issues": [],
+      "claims": [
+       {
+        "text": "7.1%",
+        "kind": "pct",
+        "value": 7.1,
+        "tol": 0.11,
+        "status": "ok",
+        "matched": "revenue.qoq_pct",
+        "after": ""
+       },
+       {
+        "text": "1.9%",
+        "kind": "pct",
+        "value": 1.9,
+        "tol": 0.11,
+        "status": "ok",
+        "matched": "revenue.yoy_pct",
+        "after": ""
+       },
+       {
+        "text": "49조 2,153억원",
+        "kind": "amount",
+        "value": 492153.0,
+        "tol": 1.5,
+        "status": "ok",
+        "matched": "revenue.value_eok",
+        "after": "으로 전분기"
+       },
+       {
+        "text": "13.4%",
+        "kind": "pct",
+        "value": 13.4,
+        "tol": 0.11,
+        "status": "ok",
+        "matched": "op_income.qoq_pct",
+        "after": ""
+       },
+       {
+        "text": "20.8%",
+        "kind": "pct",
+        "value": -20.8,
+        "tol": 0.11,
+        "status": "ok",
+        "matched": "op_income.yoy_pct",
+        "after": ""
+       },
+       {
+        "text": "2조 8,509억원",
+        "kind": "amount",
+        "value": 28509.0,
+        "tol": 1.5,
+        "status": "ok",
+        "matched": "op_income.value_eok",
+        "after": "으로 전분기"
+       },
+       {
+        "text": "11.7%",
+        "kind": "pct",
+        "value": 11.7,
+        "tol": 0.11,
+        "status": "ok",
+        "matched": "net_income.qoq_pct",
+        "after": ""
+       },
+       {
+        "text": "11.2%",
+        "kind": "pct",
+        "value": -11.2,
+        "tol": 0.11,
+        "status": "ok",
+        "matched": "net_income.yoy_pct",
+        "after": ""
+       },
+       {
+        "text": "2조 8,880억원",
+        "kind": "amount",
+        "value": 28880.0,
+        "tol": 1.5,
+        "status": "ok",
+        "matched": "net_income.value_eok",
+        "after": "으로 전분기"
+       },
+       {
+        "text": "5.8%",
+        "kind": "pct",
+        "value": 5.8,
+        "tol": 0.11,
+        "status": "ok",
+        "matched": "op_margin_pct",
+        "after": ""
+       },
+       {
+        "text": "0.3%p",
+        "kind": "pp",
+        "value": 0.3,
+        "tol": 0.11,
+        "status": "ok",
+        "matched": "op_margin_qoq_pp",
+        "after": ""
+       },
+       {
+        "text": "1.7%p",
         "kind": "pp",
         "value": -1.7,
         "tol": 0.11,

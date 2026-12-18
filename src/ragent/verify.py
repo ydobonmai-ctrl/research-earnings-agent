@@ -141,6 +141,10 @@ def verify(text: str, fact: dict, peer_facts: list[dict] | None = None, n_source
         elif c.status == "wrong_sign":
             issues.append(f"방향(증가/감소)이 틀린 숫자: '{c.text}' (실제 {c.matched})")
 
+    for m in PCT_RE.finditer(text):
+        if m.group("sign") and _direction(text[m.end():]):
+            issues.append(f"부호와 증감 표현 중복: '{text[m.start():m.end() + 4].strip()}' → 부호 없이 '{m.group('num')}{m.group('unit')} 감소/증가'처럼 쓴다")
+
     turns = {it.get("yoy_turn") for it in fact["metrics"].values()} | {it.get("qoq_turn") for it in fact["metrics"].values()}
     for pf in peer_facts or []:
         turns |= {it.get("yoy_turn") for it in pf["metrics"].values()} | {it.get("qoq_turn") for it in pf["metrics"].values()}

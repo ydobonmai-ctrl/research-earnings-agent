@@ -5,7 +5,7 @@
   "agent_first_draft_error_rate_pct": 0.0,
   "agent_final_error_rate_pct": 0.0,
   "agent_pass_rate_pct": 100.0,
-  "avg_attempts": 1.0,
+  "avg_attempts": 1.05,
   "totals": {
    "base_numbers": 285,
    "base_bad": 11,
@@ -29,7 +29,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 4.6
+   "sec": 2.6
   },
   {
    "company": "SK하이닉스",
@@ -43,7 +43,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 1.2
+   "sec": 0.0
   },
   {
    "company": "LG에너지솔루션",
@@ -57,7 +57,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 1.1
+   "sec": 0.0
   },
   {
    "company": "삼성SDI",
@@ -71,7 +71,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 1.0
+   "sec": 0.0
   },
   {
    "company": "에코프로비엠",
@@ -85,7 +85,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 1.1
+   "sec": 0.0
   },
   {
    "company": "현대자동차",
@@ -99,7 +99,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 0.9
+   "sec": 0.0
   },
   {
    "company": "기아",
@@ -113,7 +113,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 1.1
+   "sec": 0.0
   },
   {
    "company": "NAVER",
@@ -127,7 +127,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 0.8
+   "sec": 0.0
   },
   {
    "company": "카카오",
@@ -141,7 +141,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 1.0
+   "sec": 0.0
   },
   {
    "company": "아모레퍼시픽",
@@ -155,7 +155,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 1.1
+   "sec": 0.0
   },
   {
    "company": "LG생활건강",
@@ -169,7 +169,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 0.9
+   "sec": 0.0
   },
   {
    "company": "삼성전자",
@@ -183,7 +183,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 1.0
+   "sec": 0.0
   },
   {
    "company": "SK하이닉스",
@@ -197,7 +197,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 0.9
+   "sec": 0.0
   },
   {
    "company": "LG에너지솔루션",
@@ -211,7 +211,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 0.9
+   "sec": 0.0
   },
   {
    "company": "삼성SDI",
@@ -225,7 +225,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 0.8
+   "sec": 0.0
   },
   {
    "company": "에코프로비엠",
@@ -239,7 +239,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 0.9
+   "sec": 0.0
   },
   {
    "company": "현대자동차",
@@ -251,9 +251,9 @@
    "agent_numbers": 12,
    "agent_bad": 0,
    "agent_passed": true,
-   "attempts": 1,
+   "attempts": 2,
    "agent_issues": 0,
-   "sec": 1.0
+   "sec": 1.6
   },
   {
    "company": "기아",
@@ -267,7 +267,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 0.9
+   "sec": 0.0
   },
   {
    "company": "NAVER",
@@ -281,7 +281,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 0.9
+   "sec": 0.0
   },
   {
    "company": "카카오",
@@ -295,7 +295,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 0.9
+   "sec": 0.0
   },
   {
    "company": "아모레퍼시픽",
@@ -309,7 +309,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 1.0
+   "sec": 0.0
   },
   {
    "company": "LG생활건강",
@@ -323,7 +323,7 @@
    "agent_passed": true,
    "attempts": 1,
    "agent_issues": 0,
-   "sec": 0.9
+   "sec": 0.0
   }
  ]
 }

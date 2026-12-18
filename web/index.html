@@ -216,7 +216,7 @@ fetch("data.json").then(r=>r.json()).then(d=>{
   $("kpis").innerHTML = `
     <div class="kpi"><span>베이스라인 숫자 오류율</span><b class="or">${s.baseline_error_rate_pct}%</b><i>${s.totals.base_bad} / ${s.totals.base_numbers}</i></div>
     <div class="kpi"><span>Agent 숫자 오류율</span><b>${s.agent_final_error_rate_pct.toFixed(1)}%</b><i>${s.totals.agent_bad} / ${s.totals.agent_numbers}</i></div>
-    <div class="kpi"><span>검증 통과</span><b>${Math.round(s.agent_pass_rate_pct*s.cases/100)}/${s.cases}</b><i>평균 ${s.avg_attempts.toFixed(1)}회 작성</i></div>
+    <div class="kpi"><span>검증 통과</span><b>${Math.round(s.agent_pass_rate_pct*s.cases/100)}/${s.cases}</b><i>평균 ${s.avg_attempts.toFixed(2)}회 작성</i></div>
     <div class="kpi"><span>지식그래프</span><b>${d.graph.nodes}</b><i>노드 · 관계 ${d.graph.edges}</i></div>`;
   $("gstat").textContent = `노드 ${d.graph.nodes} · 관계 ${d.graph.edges}.`;
   const comps = [...new Set(d.cases.map(c=>c.company))];
