@@ -129,7 +129,8 @@ footer{color:var(--mute);font-size:12.5px;padding:18px 0 40px;text-align:center}
       <div id="srcs"></div>
     </div>
     <div class="card">
-      <h2>지식그래프 <small id="kgSub"></small></h2>
+      <h2>Agent에게 준 기업 맥락 <small id="kgSub"></small></h2>
+      <p class="small" style="margin:-4px 0 6px">공시 '사업의 내용'에서 LLM이 추출한 지식그래프의 일부를 초안 작성 시 함께 넣습니다. 거래 관계는 방향(공급사·고객사) 구분 없이 표시합니다.</p>
       <div class="kg" id="kg"></div>
       <h3 style="margin-top:14px">작성·검증 이력</h3>
       <div class="hist" id="hist"></div>
@@ -215,11 +216,12 @@ let D;
 fetch("data.json").then(r=>r.json()).then(d=>{
   D = d; const s = d.summary;
   if(REPO) $("links").innerHTML = `<a href="${REPO}" target="_blank" rel="noopener">GitHub 코드</a><a href="${REPO}/blob/main/data/eval/REVIEW.md" target="_blank" rel="noopener">평가 수기 검토 기록</a>`;
+  const ckN = Object.values(d.checks).reduce((a,c)=>a+c.n,0), ckBad = Object.values(d.checks).reduce((a,c)=>a+c.bad,0);
   $("kpis").innerHTML = `
     <div class="kpi"><span>베이스라인 숫자 오류율</span><b class="or">${s.baseline_error_rate_pct}%</b><i>${s.totals.base_bad} / ${s.totals.base_numbers}</i></div>
     <div class="kpi"><span>Agent 숫자 오류율</span><b>${s.agent_final_error_rate_pct.toFixed(1)}%</b><i>${s.totals.agent_bad} / ${s.totals.agent_numbers}</i></div>
     <div class="kpi"><span>검증 통과</span><b>${Math.round(s.agent_pass_rate_pct*s.cases/100)}/${s.cases}</b><i>평균 ${s.avg_attempts.toFixed(2)}회 작성</i></div>
-    <div class="kpi"><span>지식그래프</span><b>${d.graph.nodes}</b><i>노드 · 관계 ${d.graph.edges}</i></div>`;
+    <div class="kpi"><span>원천 데이터 정합성 점검</span><b>${ckN}건</b><i>재작성 감지 ${ckBad}건</i></div>`;
   $("gstat").textContent = `노드 ${d.graph.nodes} · 관계 ${d.graph.edges}.`;
   const comps = [...new Set(d.cases.map(c=>c.company))];
   $("company").innerHTML = comps.map(c=>`<option>${c}</option>`).join("");
@@ -261,14 +263,17 @@ function show(){
   const k = D.kg[c.company] || {};
   $("kgSub").textContent = `${c.company} · 업종 ${k.industry||"-"}`;
   const chips = arr => arr && arr.length ? arr.map(x=>`<span>${esc(x)}</span>`).join("") : '<span class="small">-</span>';
-  $("kg").innerHTML = `
-    <div class="row"><b>동종사</b>${chips(k.peers)}</div>
-    <div class="row"><b>사업부문</b>${chips((k.segments||[]).map(s=>s.segment + (s.products&&s.products.length?" · "+s.products.slice(0,4).join(", "):"")))}</div>
-    <div class="row"><b>원재료</b>${chips((k.raw_materials||[]).map(r=>r.material + (r.also_used_by&&r.also_used_by.length?" (공유: "+r.also_used_by.join(", ")+")":"")))}</div>
-    <div class="row"><b>시장</b>${chips(k.markets)}</div>
-    <div class="row"><b>관계 기업</b>${chips((k.relations||[]).slice(0,8).map(r=>typeof r==="string"?r:(r.company||r.name||"")+(r.relation?" · "+({SUPPLIES_TO:"공급 관계",SELLS_TO:"판매처",COMPETES_WITH:"경쟁"}[r.relation]||r.relation):"")))}</div>`;
+  const uniq = a => [...new Set(a.filter(Boolean))];
+  const row = (label, arr) => arr && arr.length ? `<div class="row"><b>${label}</b>${chips(arr)}</div>` : "";
+  $("kg").innerHTML =
+    row("동종사", k.peers) +
+    row("사업부문", (k.segments||[]).map(s=>s.segment + (s.products&&s.products.length?" · "+s.products.slice(0,4).join(", "):""))) +
+    row("원재료·부품", (k.raw_materials||[]).map(r=>r.material)) +
+    row("시장", k.markets) +
+    row("거래 기업", uniq((k.relations||[]).filter(r=>r.relation!=="COMPETES_WITH").map(r=>r.company)).slice(0,10)) +
+    row("경쟁사", uniq((k.relations||[]).filter(r=>r.relation==="COMPETES_WITH").map(r=>r.company)));
   $("hist").innerHTML = a.history.map(h=>`<div class="h ${h.issues.length?"bad":"good"}"><b>시도 ${h.attempt}</b> — ${h.issues.length?"검증 실패":"검증 통과"}${h.issues.length?"<ul>"+h.issues.map(i=>`<li style="margin-left:16px;color:var(--ng)">${esc(i)}</li>`).join("")+"</ul>":""}</div>`).join("") +
-    `<p class="small">실패하면 지적 사항을 프롬프트에 넣어 다시 작성합니다(최대 2회). 금액 표기를 코드가 만들도록 바꾸기 전에는 1차 초안에서 "104조 6,155억"을 "1조 4,615억"으로 쓰는 오류가 나왔고, 검증기가 이를 잡아 재작성했습니다.</p>`;
+    `<p class="small">검증에 실패하면 지적 사항을 프롬프트에 넣어 다시 작성합니다(최대 2회).</p>`;
 }
 </script>
 </body>
