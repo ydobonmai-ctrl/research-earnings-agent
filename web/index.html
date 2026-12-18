@@ -32,7 +32,8 @@ h2 small{font-size:13px;color:var(--mute);font-weight:500;margin-left:6px}
 h3{font-size:15px;font-weight:700;margin-bottom:6px}
 .controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
 select{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:7px;background:#fff;min-width:150px}
-.legend{font-size:13px;color:var(--mute);display:flex;gap:12px;flex-wrap:wrap;margin-left:auto}
+.legend .lg-t{font-weight:700;color:var(--ink)}
+.legend{border:1px dashed var(--line);border-radius:7px;padding:4px 10px;font-size:13px;color:var(--mute);display:flex;gap:12px;flex-wrap:wrap;margin-left:auto}
 .cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .pane{border:1px solid var(--line);border-radius:9px;overflow:hidden;display:flex;flex-direction:column}
 .pane .ph{padding:10px 14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:8px}
@@ -108,9 +109,10 @@ footer{color:var(--mute);font-size:12.5px;padding:18px 0 40px;text-align:center}
       <select id="company"></select>
       <select id="period"></select>
       <div class="legend">
-        <span><mark class="ok">12.6%</mark> 팩트와 일치</span>
-        <span><mark class="ng">4.9% 감소</mark> 오류</span>
-        <span><mark class="cite">[S1]</mark> 공시 근거 인용</span>
+        <span class="lg-t">색상 안내</span>
+        <span><mark class="ok">숫자</mark> 팩트와 일치</span>
+        <span><mark class="ng">숫자</mark> 오류(방향·값)</span>
+        <span><mark class="cite">[S번호]</mark> 공시 근거 인용</span>
       </div>
     </div>
     <div class="cmp">
