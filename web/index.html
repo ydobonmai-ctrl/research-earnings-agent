@@ -246,7 +246,7 @@ function highlight(text, claims){
   for(const sp of spans){
     out += esc(text.slice(pos, sp.s));
     const ok = sp.c.status === "ok";
-    const tip = ok ? refText(sp.c.matched) : sp.c.status === "wrong_sign" ? "방향 오류 — 실제는 반대 (" + refText(sp.c.matched) + ")" : sp.c.status === "wrong_period" ? "숫자는 맞지만 문장에 쓴 기간이 숫자표 기간과 다름 (" + refText(sp.c.matched) + ")" : "팩트 테이블에 없는 숫자";
+    const tip = ok ? refText(sp.c.matched) : sp.c.status === "wrong_sign" ? "방향 오류 — 실제는 반대 (" + refText(sp.c.matched) + ")" : sp.c.status === "wrong_period" ? (/^(cur|prev_q|prev_y):/.test(sp.c.matched||"") ? "문장에 쓴 기간의 숫자가 아님 (다른 분기의 값)" : "숫자는 맞지만 문장에 쓴 기간이 숫자표 기간과 다름 (" + refText(sp.c.matched) + ")") : "팩트 테이블에 없는 숫자";
     out += `<mark class="${ok?"ok":"ng"}" title="${esc(tip)}">${esc(sp.c.text)}</mark>`;
     pos = sp.e;
   }
@@ -275,6 +275,7 @@ function issueText(i, fact){
     return `'${m[1]}' 증가·감소 방향을 반대로 씀`;
   }
   if((m = i.match(/^숫자표에 없는 기간: '([^']+)' \(숫자표는 ([^)]+) 기준\)/))) return `'${m[1]}' — 숫자표는 ${m[2]} 기준이라 다른 기간의 숫자로 쓸 수 없음 (숫자가 같아도 기간이 틀린 문장)`;
+  if((m = i.match(/^기간과 맞지 않는 숫자: '([^']+)' \(앞에 쓴 기간은 ([^인]+)인데/))) return `'${m[1]}' — 앞에 ${m[2]}라고 썼지만 이 숫자는 ${m[2]} 값이 아님 (다른 분기의 숫자)`;
   if((m = i.match(/^근거 없는 최상급 표현: '([^']+)'/))) return `'${m[1]}' — 공시 근거 인용 없이 쓴 최상급 표현`;
   if((m = i.match(/^팩트 테이블에 없는 숫자: '([^']+)'/))) return `'${m[1]}' — 숫자표에 없는 숫자 (계산·자릿수 오류 등)`;
   if((m = i.match(/^근거 인용 없는 원인 서술: '([^']+)'/))) return `원인을 설명했지만 공시 근거 인용이 없음: '${m[1]}…'`;

@@ -116,3 +116,11 @@ def test_subject_period_value():
     assert verify("2분기 매출액은 30조원이었다.", FACT)["passed"]
     # '2분기 대비'는 비교 대상이므로 주어 기간이 아님
     assert verify("3분기 매출액은 31조 2,345억원으로 2분기 대비 4.1% 증가했다.", FACT)["passed"]
+
+
+def test_period_nearest_mention():
+    # 한 문장에 당분기와 전분기가 함께 있어도, 숫자는 바로 앞에 쓴 기간의 값이어야 한다
+    r = verify("2026년 3분기 매출액은 31조 2,345억원으로, 2분기 매출액은 31조 2,345억원이었다.", FACT)
+    assert not r["passed"] and r["n_ok"] == 1
+    assert verify("2분기 매출액 30조원에서 3분기 31조 2,345억원으로 4.1% 증가했다.", FACT)["passed"]
+    assert verify("3분기 영업이익률은 6.9%로 전분기 8.3%에서 1.4%p 하락했다.", FACT)["passed"]

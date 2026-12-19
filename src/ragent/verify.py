@@ -7,7 +7,7 @@
 4) 근거: 원인을 말하는 문장(…영향, …때문)은 검색 근거 [S#] 인용 필수, 인용 번호는 실제 검색 결과여야 함
 5) 최상급: '사상 최대'·'역대'처럼 팩트 테이블 기간으로 확인할 수 없는 표현은 [S#] 인용이 있어야 함
 6) 기간: 숫자가 있는 문장에 'YYYY년 N분기'·'N분기'가 적혀 있으면 팩트 테이블의 당분기·전분기·전년동기 중 하나여야 하고,
-   문장의 주어 기간('대비' 앞이 아닌 기간)이 전분기·전년동기 하나뿐이면 숫자도 그 기간의 값이어야 함
+   전분기·전년동기 표현('대비' 앞이 아닌 것) 바로 뒤의 첫 숫자는 그 기간의 값이어야 함
    (예: '2분기 영업이익은 4,078억원'인데 4,078억원이 3분기 값이면 실패)
    (숫자는 팩트 테이블 기간과 대조하므로, 다른 분기라고 쓰면 숫자가 맞아도 틀린 문장)
 """
@@ -33,7 +33,7 @@ PERIOD_RE = re.compile(r"(?:(?P<y>\d{4}|\d{2})\s*년\s*(?:도\s*)?)?(?P<q>[1-4])
 
 
 PERIOD_NAME = {"cur": "당분기", "prev_q": "전분기", "prev_y": "전년동기"}
-COMPARE_RE = re.compile(r"\s*(?:의|과|와|에)?\s*(?:대비|보다|比|비교|에\s*비해)")
+COMPARE_RE = re.compile(r"대비|보다|比|비교|에\s*비해")
 
 
 def _labels(period: str) -> tuple[dict[tuple[int, int], str], dict[int, str]]:
@@ -49,10 +49,11 @@ def ref_period(ref: str) -> str:
     return "prev_q" if "prev_q" in r else "prev_y" if "prev_y" in r else "cur"
 
 
-def period_issues(text: str, period: str | None) -> tuple[list[str], set[int], dict[int, str]]:
+def period_issues(text: str, period: str | None) -> tuple[list[str], set[int], dict[int, list[tuple[int, str]]]]:
     """숫자가 있는 문장의 기간 점검.
     - 팩트 테이블에 없는 기간을 쓴 문장 → (이슈, 문장 번호)
-    - 문장의 주어 기간(‘대비’ 앞이 아닌 기간)이 하나면 → {문장 번호: cur|prev_q|prev_y}"""
+    - 문장 안에서 ‘대비’ 앞이 아닌 기간 표현의 위치 → {문장 번호: [(끝 위치, cur|prev_q|prev_y)]}
+      숫자는 바로 앞에 쓴 기간의 값이어야 한다"""
     if not period or not re.fullmatch(r"\d{4}Q[1-4]", period):
         return [], set(), {}
     full, qonly = _labels(period)
@@ -60,7 +61,7 @@ def period_issues(text: str, period: str | None) -> tuple[list[str], set[int], d
     for i, sent in enumerate(SENT_RE.split(text)):
         if not extract_claims(sent):
             continue
-        subj = set()
+        subj: list[tuple[int, str]] = []
         for m in PERIOD_RE.finditer(sent):
             q = int(m.group("q"))
             if m.group("y"):
@@ -73,10 +74,10 @@ def period_issues(text: str, period: str | None) -> tuple[list[str], set[int], d
                 out.append(f"숫자표에 없는 기간: '{m.group(0).strip()}' (숫자표는 {period[:4]}년 {period[-1]}분기 기준)")
                 bad.add(i)
                 break
-            if not COMPARE_RE.match(sent[m.end():]):
-                subj.add(label)
-        if i not in bad and len(subj) == 1:
-            subject[i] = subj.pop()
+            if not COMPARE_RE.search(re.split(r"[,，]\s|(?:은|는)\s", sent[m.end():m.end() + 25])[0]):  # '2분기 (영업이익 X) 대비'는 비교 대상
+                subj.append((m.end(), label))
+        if i not in bad and subj:
+            subject[i] = subj
     return out, bad, subject
 
 
@@ -174,7 +175,22 @@ def verify(text: str, fact: dict, peer_facts: list[dict] | None = None, n_source
         cs = extract_claims(sent)
         modes = [c.matched for c in cs]  # signed | abs (방향 표현 유무)
         cited = [int(n) for n in CITE_RE.findall(sent) if 1 <= int(n) <= len(src_claims)]
-        for c, mode0 in zip(cs, modes):
+        pos, used = [], []
+        for c in cs:  # 문장 안 숫자 위치 (비율을 먼저 뽑으므로 순서와 무관하게, 겹치지 않는 첫 위치)
+            k = sent.find(c.text)
+            while k >= 0 and any(a0 <= k < b0 for a0, b0 in used):
+                k = sent.find(c.text, k + 1)
+            pos.append(max(k, 0))
+            if k >= 0:
+                used.append((k, k + len(c.text)))
+        # 기간 표현은 바로 뒤에 나오는 첫 숫자에만 붙인다 ('2분기 2,038억원에서 4,078억원으로'의 4,078억원은 당분기)
+        bind: dict[int, str] = {}
+        for end, lab in subject.get(si, []):
+            after = sorted((cp, j) for j, cp in enumerate(pos) if cp >= end)
+            if after:
+                bind[after[0][1]] = lab
+        for j, (c, mode0) in enumerate(zip(cs, modes)):
+            want = bind.get(j, "cur")
             _match(c, allowed)
             if c.status == "unsupported" and c.kind == "amount" and LOWER_BOUND_RE.match(c.after):
                 # 'N조 원 돌파/상회/이상' 은 실제 값이 N 이상(10% 이내)이면 맞는 표현
@@ -189,9 +205,8 @@ def verify(text: str, fact: dict, peer_facts: list[dict] | None = None, n_source
                         break
             if si in bad_sents and c.status == "ok":
                 c.status = "wrong_period"  # 숫자는 맞지만 다른 기간이라고 씀
-            elif subject.get(si, "cur") != "cur" and c.status == "ok" and c.matched and not c.matched.startswith("S"):
-                # 주어가 전분기·전년동기인 문장만 본다. 당분기 문장에는 비교용 전기 숫자가 함께 나오는 게 정상
-                want = subject[si]
+            elif want != "cur" and c.status == "ok" and c.matched and not c.matched.startswith("S"):
+                # 바로 앞 기간이 전분기·전년동기인 숫자만 본다. 당분기 뒤에 비교용 전기 숫자가 나오는 건 정상
                 if ref_period(c.matched) != want:
                     # 예: '2분기 영업이익은 4,078억원' 인데 4,078억원은 3분기 값 → 같은 기간 값으로 다시 대조
                     same = [a for a in allowed if ref_period(a["ref"]) == want]
@@ -206,7 +221,7 @@ def verify(text: str, fact: dict, peer_facts: list[dict] | None = None, n_source
         if c.status == "unsupported":
             issues.append(f"팩트 테이블에 없는 숫자: '{c.text}'")
         elif c.status == "wrong_period" and c.matched and c.matched.split(":")[0] in PERIOD_NAME:
-            issues.append(f"기간과 맞지 않는 숫자: '{c.text}' (문장은 {PERIOD_NAME[c.matched.split(':')[0]]} 기준인데 숫자표의 같은 기간 값과 다름)")
+            issues.append(f"기간과 맞지 않는 숫자: '{c.text}' (앞에 쓴 기간은 {PERIOD_NAME[c.matched.split(':')[0]]}인데 숫자표의 {PERIOD_NAME[c.matched.split(':')[0]]} 값과 다름)")
         elif c.status == "wrong_sign":
             issues.append(f"방향(증가/감소)이 틀린 숫자: '{c.text}' (실제 {c.matched})")
 
