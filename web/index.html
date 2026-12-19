@@ -207,7 +207,7 @@ footer{color:var(--mute);font-size:12.5px;padding:18px 0 40px;text-align:center}
     </div>
     <div class="three">
       <div><b>데이터 처리</b><br>DART OpenAPI로 11개 기업 × 11개 분기. 4분기 = 연간 − 3분기 누적, 전년 비교는 수정 후(재작성) 수치. "분기 합계 = 누적" 정합성 점검 198건으로 과거 실적 재작성 감지 → 전분기 비교 차단.</div>
-      <div><b>RAG · Vector DB</b><br>정기보고서 22건의 '사업의 내용'을 청크 971개로 나눠 BGE-M3(로컬) 벡터를 Chroma에 저장, BM25 키워드 검색과 RRF로 결합하고 같은 문단은 중복 제거.</div>
+      <div><b>RAG · Vector DB</b><br>정기보고서 22건의 '사업의 내용'을 청크 971개로 나눠 BGE-M3(로컬) 벡터를 Chroma에 저장, BM25 키워드 검색과 RRF로 결합하고 같은 문단은 중복 제거. 정답이 정해진 질의 215개로 평가한 상위 3개 적중률: 하이브리드 90.0%·69.5%, 벡터 단독 83.6%·64.8%, 키워드 단독 86.4%·51.4% (원문 단어 질의·바꿔 쓴 질의, <a href="https://github.com/ydobonmai-ctrl/research-earnings-agent/blob/main/data/eval/RETRIEVAL.md" target="_blank" rel="noopener">평가 기록</a>).</div>
       <div><b>온톨로지 · KG</b><br>공시에서 사업부문·제품·원재료·공급사→고객사를 LLM이 추출하고 근거 원문에 이름이 있는 개체만 채택, 경영진 발언·분기 실적과 함께 Neo4j에 적재. <span id="gstat"></span></div>
     </div>
   </div>

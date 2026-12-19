@@ -19,6 +19,7 @@ DART 공시 데이터로 **실적 코멘트를 작성하고, 모든 숫자와 �
 - 자동 채점이 '오류'로 표시한 숫자는 모두 원천 데이터와 수기 대조했고, 그 과정에서 찾은 검증기 오탐 6종을 고친 뒤의 수치입니다 → [평가 수기 검토 기록](data/eval/REVIEW.md)
 - 코멘트 단위로는 베이스라인 22건 중 6건(27%)에 틀린 숫자가 1개 이상, Agent는 0건
 - 금액 표기(예: 104조 6,155억원)까지 코드가 만들도록 바꾸자 Agent 1차 초안 오류가 0.8% → 0%로 감소
+- 검색: 정답이 정해진 질의 215개에서 상위 3개 적중률 하이브리드 90.0%·69.5%, 벡터 단독 83.6%·64.8%, BM25 단독 86.4%·51.4% (원문 단어 질의·바꿔 쓴 질의) → [검색 평가 기록](data/eval/RETRIEVAL.md)
 
 ## 구조
 
@@ -57,6 +58,7 @@ python scripts/eval.py --period 2026Q3 --period 2026Q2
 python scripts/export_web.py                  # 정적 데모 데이터
 python scripts/fetch_guidance.py              # 보도자료·속기록 원문 수집 (data/raw, git 제외)
 python scripts/build_guidance.py              # 경영진 발언 추출·판정 → data/guidance.json
+python scripts/eval_retrieval.py              # 검색 품질: 벡터·BM25·하이브리드 비교 → data/eval/RETRIEVAL.md
 python scripts/load_neo4j.py                  # KG + 실적 + 발언 → Neo4j (.env: NEO4J_URI/USERNAME/PASSWORD)
 streamlit run app.py
 python -m ragent.mcp_server                   # MCP (stdio)
