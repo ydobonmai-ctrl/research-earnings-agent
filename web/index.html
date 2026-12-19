@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>실적 코멘트 Agent · 숫자 검증 데모</title>
 <meta name="description" content="DART 공시 기반 실적 코멘트 생성·검증 AI Agent 데모. 숫자는 코드가 계산하고, AI는 쓰기만 하며, 모든 숫자와 근거를 검증한 뒤 출력합니다.">
+<meta property="og:title" content="숫자를 틀리지 않는 실적 코멘트 Agent">
+<meta property="og:description" content="DART 공시 기반 실적 코멘트 생성·검증 데모 — 검증 없는 LLM은 22건 중 6건에 숫자 오류, Agent는 0건">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://research-earnings-agent.vercel.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2312305a'/%3E%3Cpath d='M9 17l5 5 9-11' stroke='%23ffb48a' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
 :root{--navy:#12305a;--blue:#1f4e79;--or:#e8692c;--ink:#1a1d23;--mute:#5d6472;--line:#e2e6ed;--bg:#f5f7fa;--sky:#eaf1f8;--ok:#1d7a46;--okbg:#e6f4ec;--ng:#b3261e;--ngbg:#fdecea;--warn:#8a5a00;--warnbg:#fff4dc}
@@ -95,7 +100,7 @@ th{background:var(--bg);color:var(--mute);font-weight:600}
 .tbl-eval tr:hover td{background:#f8fafc}
 .small{font-size:13px;color:var(--mute)}
 footer{color:var(--mute);font-size:12.5px;padding:18px 0 40px;text-align:center}
-@media(max-width:860px){.cmp,.grid2,.three{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}.legend{margin-left:0}}
+@media(max-width:860px){.cmp,.grid2,.three{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,1fr)}.legend{margin-left:0}}
 </style>
 </head>
 <body>
@@ -122,14 +127,14 @@ footer{color:var(--mute);font-size:12.5px;padding:18px 0 40px;text-align:center}
       </div>
     </div>
     <div class="cmp">
-      <div class="pane agent"><div class="ph"><div><b>Agent</b> <span class="sub">팩트 테이블 + 공시 검색 + 검증 루프</span></div><span id="aBadge"></span></div><div class="body" id="aBody"></div><div class="issues" id="aIss"></div></div>
-      <div class="pane base"><div class="ph"><div><b>검증 없는 LLM (베이스라인)</b> <span class="sub">DART 원천 행을 주고 계산까지 맡김</span></div><span id="bBadge"></span></div><div class="body" id="bBody"></div><div class="issues" id="bIss"></div></div>
+      <div class="pane agent"><div class="ph"><div><b>Agent</b> <span class="sub">코드가 계산한 숫자표 + 공시 근거 + 검증 후 다시 쓰기</span></div><span id="aBadge"></span></div><div class="body" id="aBody"></div><div class="issues" id="aIss"></div></div>
+      <div class="pane base"><div class="ph"><div><b>검증 없는 LLM (비교 기준)</b> <span class="sub">같은 DART 원본 숫자를 주고 증감률 계산까지 맡김</span></div><span id="bBadge"></span></div><div class="body" id="bBody"></div><div class="issues" id="bIss"></div></div>
     </div>
   </div>
 
   <div class="grid2">
     <div class="card">
-      <h2>팩트 테이블 <small id="factSub"></small></h2>
+      <h2>숫자표 (팩트 테이블) <small id="factSub"></small></h2>
       <div id="fact"></div>
       <h3 style="margin-top:14px">근거 문서 <span class="small">(공시 원문 971개 문단 중 이번 코멘트와 관련된 문단을 뜻과 핵심 단어로 찾아 6개 선택)</span></h3>
       <div id="srcs"></div>
@@ -145,8 +150,8 @@ footer{color:var(--mute);font-size:12.5px;padding:18px 0 40px;text-align:center}
 
   <div class="card">
     <h2>평가 결과 <small>11개 기업 × 2개 분기 = 22건, 같은 검증기로 채점 · 행을 누르면 위에서 열립니다</small></h2>
-    <table class="tbl-eval" id="evalTbl"></table>
-    <p class="small" style="margin-top:10px">자동 채점이 '오류'로 표시한 숫자는 모두 DART 원천값과 수기로 다시 대조했습니다. 처음 자동 채점은 베이스라인 오류율을 26.2%로 냈지만, 대조 결과 대부분이 검증기 쪽 오탐(누적값 미보유, 과거 실적 재작성 미반영, 천 단위 쉼표 등)이어서 이를 고친 뒤의 수치만 씁니다.</p>
+    <div style="overflow-x:auto"><table class="tbl-eval" id="evalTbl"></table></div>
+    <p class="small" style="margin-top:10px">자동 채점이 '오류'로 표시한 숫자는 모두 DART 원본과 수기로 다시 대조했습니다. 처음 자동 채점은 검증 없는 LLM의 오류율을 26.2%로 냈지만, 대조 결과 대부분이 검증기 쪽 오탐(누적값 미보유, 과거 실적 재작성 미반영, 천 단위 쉼표 등)이어서 이를 고친 뒤의 수치만 씁니다.</p>
   </div>
 
   <div class="card">
@@ -156,10 +161,10 @@ footer{color:var(--mute);font-size:12.5px;padding:18px 0 40px;text-align:center}
       <div><b>하이브리드 검색</b>공시 근거 + KG 동종사</div><span>→</span>
       <div class="k"><b>초안 작성</b>Gemini 2.5 Flash</div><span>→</span>
       <div class="o"><b>규칙 검증</b>숫자·방향·상태어·인용</div><span>→</span>
-      <div><b>출고</b>실패 시 지적 사항 넣어 재작성(≤2회)</div>
+      <div><b>출고</b>실패 시 지적 사항을 넣어 다시 쓰기(최대 2회)</div>
     </div>
     <div class="three">
-      <div><b>데이터 처리</b><br>DART OpenAPI로 11개 기업 × 11개 분기. 4분기 = 연간 − 3분기 누적, 전년 비교는 재작성 기준 수치. "분기 합계 = 누적" 정합성 점검 198건으로 과거 실적 재작성 감지 → 전분기 비교 차단.</div>
+      <div><b>데이터 처리</b><br>DART OpenAPI로 11개 기업 × 11개 분기. 4분기 = 연간 − 3분기 누적, 전년 비교는 수정 후(재작성) 수치. "분기 합계 = 누적" 정합성 점검 198건으로 과거 실적 재작성 감지 → 전분기 비교 차단.</div>
       <div><b>RAG · Vector DB</b><br>정기보고서 22건의 '사업의 내용'을 청크 971개로 나눠 BGE-M3(로컬) 벡터를 Chroma에 저장, BM25 키워드 검색과 RRF로 결합하고 같은 문단은 중복 제거.</div>
       <div><b>온톨로지 · KG</b><br>6개 클래스·8개 관계 스키마로 LLM이 추출하고, 근거 원문에 이름이 있는 개체만 채택(186개 중 180개). <span id="gstat"></span> Neo4j용 Cypher 내보내기 지원.</div>
     </div>
@@ -214,8 +219,24 @@ function render(body, text, claims){
   });
   body.innerHTML = html + "<ul>" + items.join("") + "</ul>";
 }
-function issues(el, r){
-  el.innerHTML = r.issues.length ? "<ul>" + r.issues.map(i=>`<li>${esc(i.replace(/\(실제 ([^)]+)\)/, (_,m)=>"(" + refText(m).replace("팩트: ","실제 방향: 팩트 ") + ")"))}</li>`).join("") + "</ul>" : `<span class="none">검증기 지적 사항 없음</span>`;
+function issueText(i, fact){
+  let m = i.match(/^방향\(증가\/감소\)이 틀린 숫자: '([^']+)' \(실제 ([^)]+)\)/);
+  if(m){
+    const [metric, field] = m[2].split(".");
+    const row = fact.rows.find(r=>r.label===LABEL[metric]);
+    const v = row ? (field.startsWith("qoq") ? row.qoq : row.yoy) : null;
+    const span = field.startsWith("qoq") ? "전분기 대비" : "전년동기 대비";
+    if(v!==null && v!==undefined) return `'${m[1]}' 방향 오류 — 실제는 ${v>0?"증가":"감소"} (${LABEL[metric]} ${span} ${v>0?"+":""}${v.toFixed(1)}%)인데 ${v>0?"감소":"증가"}로 씀`;
+    return `'${m[1]}' 증가·감소 방향을 반대로 씀`;
+  }
+  if((m = i.match(/^근거 없는 최상급 표현: '([^']+)'/))) return `'${m[1]}' — 공시 근거 인용 없이 쓴 최상급 표현`;
+  if((m = i.match(/^팩트 테이블에 없는 숫자: '([^']+)'/))) return `'${m[1]}' — 숫자표에 없는 숫자 (계산·자릿수 오류 등)`;
+  if((m = i.match(/^근거 인용 없는 원인 서술: '([^']+)'/))) return `원인을 설명했지만 공시 근거 인용이 없음: '${m[1]}…'`;
+  if((m = i.match(/^부호와 증감 표현 중복: '([^']+)'/))) return `'${m[1]}' — 부호(-)와 '감소'를 겹쳐 씀`;
+  return i;
+}
+function issues(el, r, fact){
+  el.innerHTML = r.issues.length ? "<ul>" + r.issues.map(i=>`<li>${esc(issueText(i, fact))}</li>`).join("") + "</ul>" : `<span class="none">검증기 지적 사항 없음</span>`;
 }
 const pct = v => v===null||v===undefined ? "-" : v.toFixed(1);
 let D;
@@ -224,10 +245,10 @@ fetch("data.json").then(r=>r.json()).then(d=>{
   if(REPO) $("links").innerHTML = `<a href="${REPO}" target="_blank" rel="noopener">GitHub 코드</a><a href="${REPO}/blob/main/data/eval/REVIEW.md" target="_blank" rel="noopener">평가 수기 검토 기록</a>`;
   const ckN = Object.values(d.checks).reduce((a,c)=>a+c.n,0), ckBad = Object.values(d.checks).reduce((a,c)=>a+c.bad,0);
   $("kpis").innerHTML = `
-    <div class="kpi"><span>베이스라인 숫자 오류율</span><b class="or">${s.baseline_error_rate_pct}%</b><i>${s.totals.base_bad} / ${s.totals.base_numbers} · 코멘트 기준 ${d.rows.filter(r=>r.base_bad>0).length}/${d.rows.length}건에 오류</i></div>
+    <div class="kpi"><span>검증 없는 LLM 숫자 오류율</span><b class="or">${s.baseline_error_rate_pct}%</b><i>${s.totals.base_bad} / ${s.totals.base_numbers} · ${d.rows.filter(r=>r.base_bad>0).length}/${d.rows.length}건에 오류</i></div>
     <div class="kpi"><span>Agent 숫자 오류율</span><b>${s.agent_final_error_rate_pct.toFixed(1)}%</b><i>${s.totals.agent_bad} / ${s.totals.agent_numbers}</i></div>
-    <div class="kpi"><span>검증 통과</span><b>${Math.round(s.agent_pass_rate_pct*s.cases/100)}/${s.cases}</b><i>평균 ${s.avg_attempts.toFixed(2)}회 작성</i></div>
-    <div class="kpi"><span>원천 데이터 정합성 점검</span><b>${ckN}건</b><i>재작성 감지 ${ckBad}건</i></div>`;
+    <div class="kpi"><span>검증 통과</span><b>${Math.round(s.agent_pass_rate_pct*s.cases/100)}/${s.cases}</b><i>다시 쓰기 ${d.rows.filter(r=>r.attempts>1).length}건</i></div>
+    <div class="kpi"><span>공시 숫자 정합성 점검</span><b>${ckN}건</b><i>과거 실적 수정 감지 ${ckBad}건</i></div>`;
   $("gstat").textContent = `노드 ${d.graph.nodes} · 관계 ${d.graph.edges}.`;
   const comps = [...new Set(d.cases.map(c=>c.company))];
   $("company").innerHTML = comps.map(c=>`<option>${c}</option>`).join("");
@@ -235,7 +256,7 @@ fetch("data.json").then(r=>r.json()).then(d=>{
   $("period").innerHTML = pers.map(p=>`<option>${p}</option>`).join("");
   $("company").onchange = $("period").onchange = show;
   // 평가 표
-  $("evalTbl").innerHTML = `<tr><th>기업</th><th>분기</th><th>베이스라인 숫자</th><th>베이스라인 오류</th><th>Agent 숫자</th><th>Agent 오류</th><th>검증</th><th>작성 시도</th></tr>` +
+  $("evalTbl").innerHTML = `<tr><th>기업</th><th>분기</th><th>검증 없는 LLM 숫자</th><th>검증 없는 LLM 오류</th><th>Agent 숫자</th><th>Agent 오류</th><th>검증</th><th>작성 횟수</th></tr>` +
     d.rows.map(r=>`<tr data-c="${r.company}" data-p="${r.period}"><td>${r.company}</td><td>${r.period}</td><td>${r.base_numbers}</td><td class="${r.base_bad?"bad":""}">${r.base_bad}</td><td>${r.agent_numbers}</td><td class="${r.agent_bad?"bad":"good"}">${r.agent_bad}</td><td class="${r.agent_passed?"good":"bad"}">${r.agent_passed?"통과":"실패"}</td><td>${r.attempts}</td></tr>`).join("");
   document.querySelectorAll("#evalTbl tr[data-c]").forEach(tr=>tr.onclick=()=>{
     $("company").value = tr.dataset.c; $("period").value = tr.dataset.p; show(); window.scrollTo({top:$("company").getBoundingClientRect().top+scrollY-80,behavior:"smooth"});
@@ -253,9 +274,9 @@ function show(){
   render($("bBody"), b.comment, b.report.claims);
   $("aBadge").innerHTML = `<span class="badge ${a.report.passed?"ok":"ng"}">숫자 ${a.report.n_ok}/${a.report.n_numbers} 일치 · ${a.report.passed?"검증 통과":"검증 실패"}</span>`;
   $("bBadge").innerHTML = `<span class="badge ${b.report.n_bad?"ng":"ok"}">숫자 ${b.report.n_ok}/${b.report.n_numbers} 일치</span>`;
-  issues($("aIss"), a.report); issues($("bIss"), b.report);
+  issues($("aIss"), a.report, c.fact); issues($("bIss"), b.report, c.fact);
   const f = c.fact;
-  $("factSub").textContent = `${c.company} ${c.period} · ${f.fs} · 코드가 DART 원천값으로 계산`;
+  $("factSub").textContent = `${c.company} ${c.period} · ${f.fs} · DART 공시 원본으로 코드가 계산`;
   const hasTurn = f.rows.some(r=>r.turn!=="-/-");
   let t = `<table><tr><th>항목</th><th>당분기</th><th>전분기</th><th>전년동기</th><th>QoQ(%)</th><th>YoY(%)</th>${hasTurn?"<th>전환</th>":""}</tr>`;
   for(const r of f.rows) t += `<tr><td>${r.label}</td><td>${r.cur}</td><td>${r.prev_q}</td><td>${r.prev_y}</td><td>${pct(r.qoq)}</td><td>${pct(r.yoy)}</td>${hasTurn?`<td class="turn">${r.turn.replace("-/-","-").replace("/","/<br>")}</td>`:""}</tr>`;
@@ -264,7 +285,7 @@ function show(){
   t += "</table>";
   t += f.notes.map(n=>`<div class="note">※ ${esc(n)}</div>`).join("");
   const ck = D.checks[c.company];
-  t += `<p class="small" style="margin-top:6px">원천 데이터 정합성 점검 ${ck.n}건 · 불일치 ${ck.bad}건 (분기 합계 = 누적)</p>`;
+  t += `<p class="small" style="margin-top:6px">공시 숫자 점검: 분기별 값의 합이 누적 실적과 맞는지 ${ck.n}건 확인 · 불일치 ${ck.bad}건</p>`;
   $("fact").innerHTML = t;
   $("srcs").innerHTML = "<ul class=\"srcl\">" + a.sources.map((s,i)=>`<li><b>[S${i+1}]</b> ${esc(s.report)} · ${esc(s.section)}</li>`).join("") + "</ul>";
   const k = D.kg[c.company] || {};
@@ -279,7 +300,7 @@ function show(){
     row("시장", k.markets) +
     row("거래 기업", uniq((k.relations||[]).filter(r=>r.relation!=="COMPETES_WITH").map(r=>r.company)).slice(0,10)) +
     row("경쟁사", uniq((k.relations||[]).filter(r=>r.relation==="COMPETES_WITH").map(r=>r.company)));
-  $("hist").innerHTML = a.history.map(h=>`<div class="h ${h.issues.length?"bad":"good"}"><b>시도 ${h.attempt}</b> — ${h.issues.length?"검증 실패":"검증 통과"}${h.issues.length?"<ul>"+h.issues.map(i=>`<li style="margin-left:16px;color:var(--ng)">${esc(i)}</li>`).join("")+"</ul>":""}</div>`).join("") +
+  $("hist").innerHTML = a.history.map(h=>`<div class="h ${h.issues.length?"bad":"good"}"><b>${h.attempt}차 작성</b> — ${h.issues.length?"검증 실패 → 지적 사항을 넣어 다시 쓰기":"검증 통과"}${h.issues.length?"<ul>"+h.issues.map(i=>`<li style="margin-left:16px;color:var(--ng)">${esc(issueText(i, c.fact))}</li>`).join("")+"</ul>":""}</div>`).join("") +
     `<p class="small">검증에 실패하면 지적 사항을 프롬프트에 넣어 다시 작성합니다(최대 2회).</p>`;
 }
 </script>

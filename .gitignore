@@ -9,6 +9,7 @@ data/query_embeddings*.json
 data/eval/gemini_embed_partial/
 data/eval/*_v1.json
 # 개인 연락처가 들어간 지원 서류
-docs/portfolio.*
+docs/portfolio*
+docs/web_full.png
 docs/demo_full.png
 .vercel/
