@@ -91,3 +91,19 @@ def test_sign_and_direction_word_duplicated():
     assert any("중복" in i for i in r["issues"])
     r2 = verify("순이익은 -2,969억원을 기록했다.", fact)
     assert not any("중복" in i for i in r2["issues"])
+
+
+def test_period_mismatch():
+    # 숫자는 2026년 3분기 값과 같지만 다른 분기라고 쓰면 실패
+    r = verify("2026년 4분기 매출액은 31조 2,345억원이다.", FACT)
+    assert not r["passed"] and r["n_ok"] == 0
+    assert any("숫자표에 없는 기간" in i for i in r["issues"])
+    assert not verify("2025년 4분기 매출액은 31조 2,345억원이다.", FACT)["passed"]
+    assert not verify("1분기 매출액은 31조 2,345억원이다.", FACT)["passed"]
+
+
+def test_period_allowed():
+    # 당분기·전분기·전년동기, 연도 생략, 숫자 없는 전망 문장은 통과
+    assert verify("2026년 3분기 매출액은 31조 2,345억원으로 2분기 대비 4.1% 증가했다.", FACT)["passed"]
+    assert verify("26년 3분기 매출액은 31조 2,345억원으로 2025년 3분기 대비 11.6% 증가했다.", FACT)["passed"]
+    assert verify("4분기에는 수요 회복이 기대된다. 분기보고서 기준 매출액은 31조 2,345억원이다.", FACT)["passed"]

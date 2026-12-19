@@ -123,7 +123,7 @@ footer{color:var(--mute);font-size:12.5px;padding:18px 0 40px;text-align:center}
 <header><div class="wrap">
   <div class="kick">개인 프로젝트 · DART 공시 기반 리서치 보조 AI Agent</div>
   <h1>숫자를 틀리지 않는 <em>실적 코멘트 Agent</em></h1>
-  <p>숫자는 코드가 계산하고, AI는 쓰기만 합니다. 출고 전에 규칙 기반 검증기가 본문의 모든 숫자·증감 방향·원인 서술의 근거를 대조하고, 틀리면 다시 쓰게 합니다.</p>
+  <p>숫자는 코드가 계산하고, AI는 쓰기만 합니다. 출고 전에 규칙 기반 검증기가 본문의 모든 숫자·증감 방향·기간·원인 서술의 근거를 대조하고, 틀리면 다시 쓰게 합니다.</p>
   <div class="links" id="links"></div>
 </div></header>
 
@@ -243,7 +243,7 @@ function highlight(text, claims){
   for(const sp of spans){
     out += esc(text.slice(pos, sp.s));
     const ok = sp.c.status === "ok";
-    const tip = ok ? refText(sp.c.matched) : (sp.c.status === "wrong_sign" ? "방향 오류 — 실제는 반대 (" + refText(sp.c.matched) + ")" : "팩트 테이블에 없는 숫자");
+    const tip = ok ? refText(sp.c.matched) : sp.c.status === "wrong_sign" ? "방향 오류 — 실제는 반대 (" + refText(sp.c.matched) + ")" : sp.c.status === "wrong_period" ? "숫자는 맞지만 문장에 쓴 기간이 숫자표 기간과 다름 (" + refText(sp.c.matched) + ")" : "팩트 테이블에 없는 숫자";
     out += `<mark class="${ok?"ok":"ng"}" title="${esc(tip)}">${esc(sp.c.text)}</mark>`;
     pos = sp.e;
   }
@@ -271,6 +271,7 @@ function issueText(i, fact){
     if(v!==null && v!==undefined) return `'${m[1]}' 방향 오류 — 실제는 ${v>0?"증가":"감소"} (${LABEL[metric]} ${span} ${v>0?"+":""}${v.toFixed(1)}%)인데 ${v>0?"감소":"증가"}로 씀`;
     return `'${m[1]}' 증가·감소 방향을 반대로 씀`;
   }
+  if((m = i.match(/^숫자표에 없는 기간: '([^']+)' \(숫자표는 ([^)]+) 기준\)/))) return `'${m[1]}' — 숫자표는 ${m[2]} 기준이라 다른 기간의 숫자로 쓸 수 없음 (숫자가 같아도 기간이 틀린 문장)`;
   if((m = i.match(/^근거 없는 최상급 표현: '([^']+)'/))) return `'${m[1]}' — 공시 근거 인용 없이 쓴 최상급 표현`;
   if((m = i.match(/^팩트 테이블에 없는 숫자: '([^']+)'/))) return `'${m[1]}' — 숫자표에 없는 숫자 (계산·자릿수 오류 등)`;
   if((m = i.match(/^근거 인용 없는 원인 서술: '([^']+)'/))) return `원인을 설명했지만 공시 근거 인용이 없음: '${m[1]}…'`;

@@ -6,6 +6,8 @@
    단, [S#]를 인용한 문장의 숫자는 인용한 근거 원문에 같은 숫자가 있으면 허용(예: 공시에 적힌 투자 금액)
 4) 근거: 원인을 말하는 문장(…영향, …때문)은 검색 근거 [S#] 인용 필수, 인용 번호는 실제 검색 결과여야 함
 5) 최상급: '사상 최대'·'역대'처럼 팩트 테이블 기간으로 확인할 수 없는 표현은 [S#] 인용이 있어야 함
+6) 기간: 숫자가 있는 문장에 'YYYY년 N분기'·'N분기'가 적혀 있으면 팩트 테이블의 당분기·전분기·전년동기 중 하나여야 함
+   (숫자는 팩트 테이블 기간과 대조하므로, 다른 분기라고 쓰면 숫자가 맞아도 틀린 문장)
 """
 from __future__ import annotations
 
@@ -25,6 +27,38 @@ AMOUNT_RE = re.compile(
 PCT_RE = re.compile(r"(?P<sign>[-+−△▲▽])?\s*(?P<num>\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)\s*(?P<unit>%\s*p|%p|%포인트|%P|퍼센트포인트|%)")
 SUPERLATIVE_RE = re.compile(r"사상\s*(?:최대|최고|최저|첫)|역대|신기록|최대\s*실적|최고\s*실적|분기\s*최대|창사\s*이래")
 CITE_RE = re.compile(r"\[S(\d+)\]")
+PERIOD_RE = re.compile(r"(?:(?P<y>\d{4}|\d{2})\s*년\s*(?:도\s*)?)?(?P<q>[1-4])\s*분기(?!\s*보고서)")
+
+
+def _periods(period: str) -> tuple[set[tuple[int, int]], set[int]]:
+    """팩트 테이블 기간에서 허용되는 (연, 분기)와, 연도 없이 쓴 'N분기'에 허용되는 분기."""
+    y, q = int(period[:4]), int(period[-1])
+    py, pq = (y, q - 1) if q > 1 else (y - 1, 4)
+    return {(y, q), (py, pq), (y - 1, q)}, {q, pq}
+
+
+def period_issues(text: str, period: str | None) -> tuple[list[str], set[int]]:
+    """숫자가 있는 문장 중 팩트 테이블에 없는 기간을 쓴 문장. (이슈, 문장 번호)"""
+    if not period or not re.fullmatch(r"\d{4}Q[1-4]", period):
+        return [], set()
+    full, qonly = _periods(period)
+    out, bad = [], set()
+    for i, sent in enumerate(SENT_RE.split(text)):
+        if not extract_claims(sent):
+            continue
+        for m in PERIOD_RE.finditer(sent):
+            q = int(m.group("q"))
+            if m.group("y"):
+                y = int(m.group("y"))
+                y = y + 2000 if y < 100 else y
+                ok = (y, q) in full
+            else:
+                ok = q in qonly
+            if not ok:
+                out.append(f"숫자표에 없는 기간: '{m.group(0).strip()}' (숫자표는 {period[:4]}년 {period[-1]}분기 기준)")
+                bad.add(i)
+                break
+    return out, bad
 
 
 @dataclass
@@ -115,8 +149,9 @@ def verify(text: str, fact: dict, peer_facts: list[dict] | None = None, n_source
         n_sources = len(sources)
     src_claims = [extract_claims(t) for t in (sources or [])]
 
+    p_issues, bad_sents = period_issues(text, fact.get("period"))
     claims: list[Claim] = []
-    for sent in SENT_RE.split(text):
+    for si, sent in enumerate(SENT_RE.split(text)):
         cs = extract_claims(sent)
         cited = [int(n) for n in CITE_RE.findall(sent) if 1 <= int(n) <= len(src_claims)]
         for c in cs:
@@ -132,9 +167,11 @@ def verify(text: str, fact: dict, peer_facts: list[dict] | None = None, n_source
                     if any(sc.kind == c.kind and abs(abs(sc.value) - abs(c.value)) <= c.tol for sc in src_claims[n - 1]):
                         c.status, c.matched = "ok", f"S{n} 원문"
                         break
+            if si in bad_sents and c.status == "ok":
+                c.status = "wrong_period"  # 숫자는 맞지만 다른 기간이라고 씀
         claims += cs
 
-    issues: list[str] = []
+    issues: list[str] = list(p_issues)
     for c in claims:
         if c.status == "unsupported":
             issues.append(f"팩트 테이블에 없는 숫자: '{c.text}'")
