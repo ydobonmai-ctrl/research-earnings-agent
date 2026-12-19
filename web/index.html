@@ -376,7 +376,7 @@ function neo(G){
     const body = q.rows.map(r=>"<tr>"+cols.map(c=>`<td style="text-align:left;white-space:normal">${esc(Array.isArray(r[c])?r[c].join(" → "):(r[c]??"-"))}</td>`).join("")+"</tr>").join("");
     const desc = /공급망 \(/.test(q.title) ? "공시에서 뽑은 '공급사 → 고객사' 관계를 두 단계 따라가, 삼성SDI의 공급사에 원료를 대는 회사까지 찾습니다."
       : /고객사가/.test(q.title) ? "삼성SDI가 납품하는 고객사를 찾고, 그 고객사 경영진이 한 발언과 판정까지 한 번에 가져옵니다. 공급망과 발언이 같은 그래프에 있어 가능한 질의입니다." : "";
-    return `<div class="nq"><b>${esc(q.title)}</b>${desc?`<div class="small" style="margin:2px 0 4px">${desc}</div>`:""}<code>${esc(q.cypher)}</code><div style="overflow-x:auto"><table><tr>${cols.map(c=>`<th style="text-align:left">${esc(c)}</th>`).join("")}</tr>${body}</table></div></div>`;
+    return `<div class="nq"><b>${esc(q.title)}</b>${desc?`<div class="small" style="margin:2px 0 4px">${desc}</div>`:""}<div style="overflow-x:auto"><table><tr>${cols.map(c=>`<th style="text-align:left">${esc(c)}</th>`).join("")}</tr>${body}</table></div></div>`;
   }).join("");
 }
 function show(){
