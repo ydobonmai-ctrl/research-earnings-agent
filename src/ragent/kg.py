@@ -169,10 +169,11 @@ def save(g: nx.MultiDiGraph) -> None:
     KG_PATH.write_text(json.dumps(nx.node_link_data(g, edges="edges"), ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def load() -> nx.MultiDiGraph:
-    if not KG_PATH.exists():
+def load(path=None) -> nx.MultiDiGraph:
+    path = path or KG_PATH
+    if not path.exists():
         return nx.MultiDiGraph()
-    return nx.node_link_graph(json.loads(KG_PATH.read_text(encoding="utf-8")), edges="edges", multigraph=True, directed=True)
+    return nx.node_link_graph(json.loads(path.read_text(encoding="utf-8")), edges="edges", multigraph=True, directed=True)
 
 
 def peers(g: nx.MultiDiGraph, company: str) -> list[str]:

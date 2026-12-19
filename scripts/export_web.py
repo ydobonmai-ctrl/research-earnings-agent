@@ -35,13 +35,35 @@ def fact_rows(f: dict) -> dict:
             "notes": f.get("notes", []), "fs": "연결" if f.get("fs_div") == "CFS" else "별도", "rcept_no": f.get("rcept_no")}
 
 
+def guidance_export() -> dict:
+    """경영진 발언 KG: 기업별 발언·판정, Neo4j 질의 결과."""
+    src = DATA / "guidance.json"
+    if not src.exists():
+        return {}
+    st = json.loads(src.read_text(encoding="utf-8"))["statements"]
+    keep = ("id", "said_period", "target_period", "subject", "metric", "direction", "magnitude", "quote", "speaker",
+            "source_type", "url", "final")
+    by = {}
+    for s in st:
+        c = s["check"]
+        row = {k: s.get(k) for k in keep}
+        row.update(llm_verdict=c["verdict"], by=c.get("by"), evidence=c.get("evidence", ""), reason=c.get("reason", ""),
+                   check_period=c.get("check_period"), partial=c.get("partial"),
+                   review=(s.get("review") or {}).get("reason"))
+        by.setdefault(s["company"], []).append(row)
+    nq = DATA / "neo4j_queries.json"
+    return {"by_company": by, "neo4j": json.loads(nq.read_text(encoding="utf-8")) if nq.exists() else None,
+            "n_sources": len(json.loads((DATA / "guidance_sources.json").read_text(encoding="utf-8")))}
+
+
 def main():
     cases = json.loads((DATA / "eval" / "cases.json").read_text(encoding="utf-8"))
     summary = json.loads((DATA / "eval" / "summary.json").read_text(encoding="utf-8"))
     checks = json.loads((DATA / "checks.json").read_text(encoding="utf-8"))
-    g = kg.load()
+    g = kg.load(DATA / "kg_v1" / "kg.json")  # Agent 평가 때 실제로 준 그래프(v1)
+    g2 = kg.load()  # 재추출한 현재 그래프(v2)
     out = {"summary": summary["summary"], "rows": summary["rows"], "cases": [], "kg": {}, "checks": {},
-           "graph": {"nodes": g.number_of_nodes(), "edges": g.number_of_edges()}}
+           "graph": {"nodes": g2.number_of_nodes(), "edges": g2.number_of_edges()}}
     for c in cases:
         a = c["agent"]
         out["cases"].append({
@@ -56,6 +78,7 @@ def main():
         out["kg"][comp] = kg.context(g, comp)
         cs = checks.get(comp, [])
         out["checks"][comp] = {"n": len(cs), "bad": sum(not x["ok"] for x in cs)}
+    out["guidance"] = guidance_export()
     web = ROOT / "web"
     web.mkdir(exist_ok=True)
     (web / "data.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")

@@ -145,10 +145,14 @@ def main():
             counts = ses.run("MATCH (n) RETURN labels(n)[0] AS l, count(*) AS c ORDER BY c DESC").data()
             rels = ses.run("MATCH ()-[r]->() RETURN count(r) AS c").single()["c"]
             print("노드", sum(x["c"] for x in counts), {x["l"]: x["c"] for x in counts}, "| 관계", rels)
+            saved = {"counts": {x["l"]: x["c"] for x in counts}, "relationships": rels, "queries": []}
             for title, q in QUERIES.items():
+                rows = ses.run(q).data()
+                saved["queries"].append({"title": title, "cypher": " ".join(q.split()), "rows": rows})
                 print(f"\n[{title}]")
-                for row in ses.run(q).data():
+                for row in rows:
                     print("  ", row)
+            Path("data/neo4j_queries.json").write_text(json.dumps(saved, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":
