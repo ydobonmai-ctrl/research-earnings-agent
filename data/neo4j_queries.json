@@ -15,7 +15,7 @@
  "queries": [
   {
    "title": "HBM 관련 발언과 판정",
-   "cypher": "MATCH (c:Company)-[:SAID]->(s:Statement) WHERE s.quote CONTAINS 'HBM' RETURN c.name AS 기업, s.said_period AS 발언분기, s.target_period AS 목표시점, s.verdict AS 판정, left(s.quote, 60) AS 발언",
+   "cypher": "MATCH (c:Company)-[:SAID]->(s:Statement)\nWHERE s.quote CONTAINS 'HBM'\nRETURN c.name AS 기업, s.said_period AS 발언분기, s.target_period AS 목표시점, s.verdict AS 판정, left(s.quote, 60) AS 발언",
    "rows": [
     {
      "기업": "SK하이닉스",
@@ -63,7 +63,7 @@
   },
   {
    "title": "목표 시점이 지났는데 틀린 발언 (숫자로 확인)",
-   "cypher": "MATCH (c:Company)-[:SAID]->(s:Statement {verdict:'틀림'})-[:VERIFIED_BY]->(q:Quarter) RETURN c.name AS 기업, left(s.quote, 50) AS 발언, q.period AS 확인분기, q.op_margin_pct AS 영업이익률, coalesce(s.review_reason, left(s.evidence, 70)) AS 근거",
+   "cypher": "MATCH (c:Company)-[:SAID]->(s:Statement {verdict:'틀림'})-[:VERIFIED_BY]->(q:Quarter)\nRETURN c.name AS 기업, left(s.quote, 50) AS 발언, q.period AS 확인분기, q.op_margin_pct AS 영업이익률, coalesce(s.review_reason, left(s.evidence, 70)) AS 근거",
    "rows": [
     {
      "기업": "현대자동차",
@@ -83,7 +83,7 @@
   },
   {
    "title": "4분기에 확인할 발언 수 (검증 대기)",
-   "cypher": "MATCH (c:Company)-[:SAID]->(s:Statement {verdict:'검증 대기'}) RETURN c.name AS 기업, count(s) AS 대기 ORDER BY 대기 DESC",
+   "cypher": "MATCH (c:Company)-[:SAID]->(s:Statement {verdict:'검증 대기'})\nRETURN c.name AS 기업, count(s) AS 대기 ORDER BY 대기 DESC",
    "rows": [
     {
      "기업": "삼성전자",
@@ -117,11 +117,11 @@
   },
   {
    "title": "삼성SDI로 이어지는 2단계 공급망 (공급사의 공급사)",
-   "cypher": "MATCH p=(:Company)-[:SUPPLIES_TO]->(:Company)-[:SUPPLIES_TO]->(:Company {name:'삼성SDI'}) RETURN [n IN nodes(p) | n.name] AS 경로",
+   "cypher": "MATCH p=(:Company)-[:SUPPLIES_TO]->(:Company)-[:SUPPLIES_TO]->(:Company {name:'삼성SDI'})\nRETURN [n IN nodes(p) | n.name] AS 경로\nORDER BY 경로",
    "rows": [
     {
      "경로": [
-      "주식회사 에코프로머티리얼즈",
+      "Albemarle",
       "에코프로비엠",
       "삼성SDI"
      ]
@@ -135,7 +135,7 @@
     },
     {
      "경로": [
-      "Albemarle",
+      "주식회사 에코프로머티리얼즈",
       "에코프로비엠",
       "삼성SDI"
      ]
@@ -144,37 +144,42 @@
   },
   {
    "title": "삼성SDI의 고객사가 한 발언 (공급망 + 발언 연결)",
-   "cypher": "MATCH (:Company {name:'삼성SDI'})-[:SUPPLIES_TO]->(c:Company)-[:SAID]->(s:Statement) RETURN c.name AS 고객사, s.target_period AS 목표시점, s.verdict AS 판정, left(s.quote, 50) AS 발언 LIMIT 5",
+   "cypher": "MATCH (:Company {name:'삼성SDI'})-[:SUPPLIES_TO]->(c:Company)-[:SAID]->(s:Statement)\nWHERE s.verdict <> '중복'\nRETURN c.name AS 고객사, s.said_period AS 발언분기, s.target_period AS 목표시점,\n  s.verdict AS 판정, left(s.quote, 50) AS 발언\nORDER BY s.said_period, s.target_period LIMIT 5",
    "rows": [
     {
      "고객사": "삼성전자",
+     "발언분기": "2026Q2",
      "목표시점": "2026H2",
      "판정": "맞음",
      "발언": "하반기에도 반도체 수요 강세가 이어지며, 전사 실적은 성장할 것으로 전망된다."
     },
     {
      "고객사": "삼성전자",
+     "발언분기": "2026Q2",
      "목표시점": "2026H2",
      "판정": "맞음",
      "발언": "DS부문은 에이전틱 AI(Agentic AI) 확산에 따른 수요 강세로 실적 상승세가 지속"
     },
     {
      "고객사": "삼성전자",
+     "발언분기": "2026Q3",
      "목표시점": "2026Q4",
      "판정": "검증 대기",
      "발언": "4분기에도 반도체의 호실적이 이어지며, 전사 실적은 성장할 것으로 전망된다."
     },
     {
      "고객사": "삼성전자",
-     "목표시점": "2026Q4",
-     "판정": "검증 대기",
-     "발언": "DS부문은 에이전틱 AI(Agentic AI) 도입 가속화에 따른 반도체 전반의 수요 강세"
-    },
-    {
-     "고객사": "삼성전자",
+     "발언분기": "2026Q3",
      "목표시점": "2026Q4",
      "판정": "검증 대상 아님",
      "발언": "DX부문은 연말 성수기를 맞아 프리미엄 제품 판매를 확대해 수익성 확보에 주력할 방침이다."
+    },
+    {
+     "고객사": "삼성전자",
+     "발언분기": "2026Q3",
+     "목표시점": "2026Q4",
+     "판정": "검증 대기",
+     "발언": "DS부문은 에이전틱 AI(Agentic AI) 도입 가속화에 따른 반도체 전반의 수요 강세"
     }
    ]
   }

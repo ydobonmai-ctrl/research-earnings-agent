@@ -38,10 +38,14 @@ QUERIES = {
         RETURN c.name AS 기업, count(s) AS 대기 ORDER BY 대기 DESC""",
     "삼성SDI로 이어지는 2단계 공급망 (공급사의 공급사)": """
         MATCH p=(:Company)-[:SUPPLIES_TO]->(:Company)-[:SUPPLIES_TO]->(:Company {name:'삼성SDI'})
-        RETURN [n IN nodes(p) | n.name] AS 경로""",
+        RETURN [n IN nodes(p) | n.name] AS 경로
+        ORDER BY 경로""",
     "삼성SDI의 고객사가 한 발언 (공급망 + 발언 연결)": """
         MATCH (:Company {name:'삼성SDI'})-[:SUPPLIES_TO]->(c:Company)-[:SAID]->(s:Statement)
-        RETURN c.name AS 고객사, s.target_period AS 목표시점, s.verdict AS 판정, left(s.quote, 50) AS 발언 LIMIT 5""",
+        WHERE s.verdict <> '중복'
+        RETURN c.name AS 고객사, s.said_period AS 발언분기, s.target_period AS 목표시점,
+               s.verdict AS 판정, left(s.quote, 50) AS 발언
+        ORDER BY s.said_period, s.target_period LIMIT 5""",
 }
 
 
@@ -148,7 +152,7 @@ def main():
             saved = {"counts": {x["l"]: x["c"] for x in counts}, "relationships": rels, "queries": []}
             for title, q in QUERIES.items():
                 rows = ses.run(q).data()
-                saved["queries"].append({"title": title, "cypher": " ".join(q.split()), "rows": rows})
+                saved["queries"].append({"title": title, "cypher": "\n".join(("  " if l.startswith(" " * 15) else "") + l.strip() for l in q.strip("\n").splitlines()), "rows": rows})
                 print(f"\n[{title}]")
                 for row in rows:
                     print("  ", row)
