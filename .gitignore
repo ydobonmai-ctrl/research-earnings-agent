@@ -13,3 +13,5 @@ docs/portfolio*
 docs/web_full.png
 docs/demo_full.png
 .vercel/
+lambda/build/
+lambda/dist.zip

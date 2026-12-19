@@ -4,7 +4,7 @@ DART 공시 데이터로 **실적 코멘트를 작성하고, 모든 숫자와 �
 
 > 원칙: **숫자는 코드가 계산하고, AI는 쓰기만 한다. 그리고 쓴 것은 다시 검증한다.**
 
-**데모**: https://research-earnings-agent.vercel.app — 저장된 평가 결과로 만든 정적 페이지, API 호출 없음
+**데모**: https://research-earnings-agent.vercel.app — 저장된 평가 결과 비교 + **직접 검증해 보기**(문장을 써 넣으면 AWS Lambda의 검증 API가 숫자표·공시 근거와 대조, LLM 호출 없음)
 
 ![같은 분기, 검증 없는 LLM과 Agent 비교](docs/web_cmp.png)
 
@@ -44,6 +44,7 @@ LangGraph:  load_facts → retrieve → draft → verify ─┬─ 통과 → �
 | `mcp_server.py` | 도구 6개를 MCP로 공개 (기업 목록·팩트·공시 검색·KG·검증·작성) |
 | `app.py` | Streamlit 데모 |
 | `web/` | 정적 데모 (`scripts/export_web.py`로 생성) |
+| `lambda/` | 검증 API(AWS Lambda 함수 URL): `build.py`로 검증기 코드와 22건 팩트·근거를 묶어 배포, `deploy.sh`는 CLI 배포용 |
 
 ## 실행
 

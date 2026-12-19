@@ -132,6 +132,17 @@ footer{color:var(--mute);font-size:12.5px;padding:18px 0 40px;text-align:center}
     </div>
   </div>
 
+  <div class="card" id="tryCard" style="display:none">
+    <h2>직접 검증해 보기 <small>위에서 고른 기업·분기의 숫자표와 대조 · AWS Lambda에서 실행되는 검증 API 호출 (LLM 호출 없음)</small></h2>
+    <p class="small" style="margin-bottom:6px">아무 문장이나 써 보세요. 숫자를 바꾸거나 '증가'를 '감소'로 바꾸면 검증기가 잡아냅니다.</p>
+    <textarea id="tryText" rows="3" style="width:100%;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:7px"></textarea>
+    <div style="display:flex;gap:8px;align-items:center;margin:8px 0">
+      <button id="tryBtn" style="font:inherit;font-weight:700;padding:6px 16px;border:0;border-radius:7px;background:var(--navy);color:#fff;cursor:pointer">검증하기</button>
+      <span class="small" id="tryMeta"></span>
+    </div>
+    <div class="pane" id="tryOut" style="display:none"><div class="body" id="tryBody"></div><div class="issues" id="tryIss"></div></div>
+  </div>
+
   <div class="grid2">
     <div class="card">
       <h2>숫자표 (팩트 테이블) <small id="factSub"></small></h2>
@@ -255,6 +266,7 @@ fetch("data.json").then(r=>r.json()).then(d=>{
   const pers = [...new Set(d.cases.map(c=>c.period))].sort().reverse();
   $("period").innerHTML = pers.map(p=>`<option>${p}</option>`).join("");
   $("company").onchange = $("period").onchange = show;
+  $("tryBtn").onclick = runTry;
   // 평가 표
   $("evalTbl").innerHTML = `<tr><th>기업</th><th>분기</th><th>검증 없는 LLM 숫자</th><th>검증 없는 LLM 오류</th><th>Agent 숫자</th><th>Agent 오류</th><th>검증</th><th>작성 횟수</th></tr>` +
     d.rows.map(r=>`<tr data-c="${r.company}" data-p="${r.period}"><td>${r.company}</td><td>${r.period}</td><td>${r.base_numbers}</td><td class="${r.base_bad?"bad":""}">${r.base_bad}</td><td>${r.agent_numbers}</td><td class="${r.agent_bad?"bad":"good"}">${r.agent_bad}</td><td class="${r.agent_passed?"good":"bad"}">${r.agent_passed?"통과":"실패"}</td><td>${r.attempts}</td></tr>`).join("");
@@ -266,10 +278,31 @@ fetch("data.json").then(r=>r.json()).then(d=>{
   $("company").value = first.company; $("period").value = first.period;
   show();
 });
+const API = "https://42eaylvuf2gpmcv6xpqpdcrb2a0zravw.lambda-url.ap-southeast-2.on.aws/";  // AWS Lambda 함수 URL
+function trySample(c){
+  const r = c.fact.rows.find(x=>x.label==="영업이익") || c.fact.rows[0];
+  const dir = (r.qoq||0) >= 0 ? "감소" : "증가";
+  return `${c.company}의 ${c.period.slice(0,4)}년 ${c.period.slice(5)}분기 ${r.label}은 ${r.cur}으로 전분기 대비 ${Math.abs(r.qoq||0).toFixed(1)}% ${dir}했다.`;
+}
+async function runTry(){
+  const c = D.cases.find(x=>x.company===$("company").value && x.period===$("period").value);
+  const text = $("tryText").value.trim(); if(!text) return;
+  $("tryBtn").disabled = true; $("tryMeta").textContent = "검증 중…"; const t0 = performance.now();
+  try{
+    const res = await fetch(API, {method:"POST", headers:{"content-type":"application/json"}, body: JSON.stringify({company:c.company, period:c.period, text})});
+    const rep = await res.json();
+    if(!res.ok) throw new Error(rep.error || res.status);
+    $("tryOut").style.display = "";
+    render($("tryBody"), text, rep.claims); issues($("tryIss"), rep, c.fact);
+    $("tryMeta").textContent = `숫자 ${rep.n_ok}/${rep.n_numbers} 일치 · ${rep.passed?"검증 통과":"검증 실패"} · ${Math.round(performance.now()-t0)}ms`;
+  }catch(e){ $("tryMeta").textContent = "검증 API 호출 실패: " + e.message; }
+  $("tryBtn").disabled = false;
+}
 function show(){
   const c = D.cases.find(x=>x.company===$("company").value && x.period===$("period").value);
   if(!c) return;
   const a = c.agent, b = c.baseline;
+  if(API){ $("tryCard").style.display = ""; $("tryText").value = trySample(c); $("tryOut").style.display = "none"; $("tryMeta").textContent = ""; }
   render($("aBody"), a.comment, a.report.claims);
   render($("bBody"), b.comment, b.report.claims);
   $("aBadge").innerHTML = `<span class="badge ${a.report.passed?"ok":"ng"}">숫자 ${a.report.n_ok}/${a.report.n_numbers} 일치 · ${a.report.passed?"검증 통과":"검증 실패"}</span>`;
