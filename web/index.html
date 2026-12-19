@@ -150,8 +150,11 @@ footer{color:var(--mute);font-size:12.5px;padding:18px 0 40px;text-align:center}
 
   <div class="card" id="tryCard" style="display:none">
     <h2>직접 검증해 보기 <small>위에서 고른 기업·분기의 숫자표와 대조 · AWS Lambda에서 실행되는 검증 API 호출 (LLM 호출 없음)</small></h2>
-    <p class="small" style="margin-bottom:6px">아무 문장이나 써 보세요. 숫자를 바꾸거나 '증가'를 '감소'로 바꾸면 검증기가 잡아냅니다.</p>
-    <textarea id="tryText" rows="3" style="width:100%;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:7px"></textarea>
+    <p class="small" style="margin-bottom:6px">기업·분기는 위에서 고른 값으로 고정되고, 뒤 문장만 고칠 수 있습니다. 숫자를 바꾸거나 '증가'를 '감소'로 바꾸면 검증기가 잡아냅니다.</p>
+    <div style="display:flex;align-items:flex-start;border:1px solid var(--line);border-radius:7px;overflow:hidden">
+      <span id="tryPrefix" title="위에서 고른 기업·분기로 고정됩니다" style="padding:8px 6px 8px 10px;background:var(--sky);color:var(--navy);font-weight:700;white-space:nowrap;align-self:stretch"></span>
+      <textarea id="tryText" rows="3" style="flex:1;font:inherit;padding:8px 10px;border:0;outline:none;resize:vertical"></textarea>
+    </div>
     <div style="display:flex;gap:8px;align-items:center;margin:8px 0">
       <button id="tryBtn" style="font:inherit;font-weight:700;padding:6px 16px;border:0;border-radius:7px;background:var(--navy);color:#fff;cursor:pointer">검증하기</button>
       <span class="small" id="tryMeta"></span>
@@ -316,11 +319,13 @@ const API = "https://42eaylvuf2gpmcv6xpqpdcrb2a0zravw.lambda-url.ap-southeast-2.
 function trySample(c){
   const r = c.fact.rows.find(x=>x.label==="영업이익") || c.fact.rows[0];
   const dir = (r.qoq||0) >= 0 ? "감소" : "증가";
-  return `${c.company}의 ${c.period.slice(0,4)}년 ${c.period.slice(5)}분기 ${r.label}은 ${r.cur}으로 전분기 대비 ${Math.abs(r.qoq||0).toFixed(1)}% ${dir}했다.`;
+  return `${r.label}은 ${r.cur}으로 전분기 대비 ${Math.abs(r.qoq||0).toFixed(1)}% ${dir}했다.`;
 }
+function tryPrefix(c){ return `${c.company}의 ${c.period.slice(0,4)}년 ${c.period.slice(5)}분기`; }
 async function runTry(){
   const c = D.cases.find(x=>x.company===$("company").value && x.period===$("period").value);
-  const text = $("tryText").value.trim(); if(!text) return;
+  const body = $("tryText").value.trim(); if(!body) return;
+  const text = tryPrefix(c) + " " + body;  // 기업·분기는 위 선택으로 고정
   $("tryBtn").disabled = true; $("tryMeta").textContent = "검증 중…"; const t0 = performance.now();
   try{
     const res = await fetch(API, {method:"POST", headers:{"content-type":"application/json"}, body: JSON.stringify({company:c.company, period:c.period, text})});
@@ -384,7 +389,7 @@ function show(){
   if(!c) return;
   const a = c.agent, b = c.baseline;
   showGuidance(c.company);
-  if(API){ $("tryCard").style.display = ""; $("tryText").value = trySample(c); $("tryOut").style.display = "none"; $("tryMeta").textContent = ""; }
+  if(API){ $("tryCard").style.display = ""; $("tryText").value = trySample(c); $("tryPrefix").textContent = tryPrefix(c); $("tryOut").style.display = "none"; $("tryMeta").textContent = ""; }
   render($("aBody"), a.comment, a.report.claims);
   render($("bBody"), b.comment, b.report.claims);
   $("aBadge").innerHTML = `<span class="badge ${a.report.passed?"ok":"ng"}">숫자 ${a.report.n_ok}/${a.report.n_numbers} 일치 · ${a.report.passed?"검증 통과":"검증 실패"}</span>`;

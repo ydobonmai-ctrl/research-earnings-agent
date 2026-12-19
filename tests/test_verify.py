@@ -107,3 +107,12 @@ def test_period_allowed():
     assert verify("2026년 3분기 매출액은 31조 2,345억원으로 2분기 대비 4.1% 증가했다.", FACT)["passed"]
     assert verify("26년 3분기 매출액은 31조 2,345억원으로 2025년 3분기 대비 11.6% 증가했다.", FACT)["passed"]
     assert verify("4분기에는 수요 회복이 기대된다. 분기보고서 기준 매출액은 31조 2,345억원이다.", FACT)["passed"]
+
+
+def test_subject_period_value():
+    # 전분기를 주어로 쓰면 숫자도 전분기 값이어야 한다 (31조 2,345억원은 당분기 값)
+    r = verify("2026년 2분기 매출액은 31조 2,345억원이다.", FACT)
+    assert not r["passed"] and any("기간과 맞지 않는 숫자" in i for i in r["issues"])
+    assert verify("2분기 매출액은 30조원이었다.", FACT)["passed"]
+    # '2분기 대비'는 비교 대상이므로 주어 기간이 아님
+    assert verify("3분기 매출액은 31조 2,345억원으로 2분기 대비 4.1% 증가했다.", FACT)["passed"]
