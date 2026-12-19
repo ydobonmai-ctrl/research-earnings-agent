@@ -333,7 +333,7 @@ async function runTry(){
     if(!res.ok) throw new Error(rep.error || res.status);
     $("tryOut").style.display = "";
     render($("tryBody"), text, rep.claims); issues($("tryIss"), rep, c.fact);
-    $("tryMeta").textContent = `숫자 ${rep.n_ok}/${rep.n_numbers} 일치 · ${rep.passed?"검증 통과":"검증 실패"} · ${Math.round(performance.now()-t0)}ms`;
+    $("tryMeta").textContent = `숫자 ${rep.n_ok}/${rep.n_numbers} 일치 · ${rep.passed?"틀린 곳 없음":`틀린 곳 ${rep.issues.length}건 발견`} · ${Math.round(performance.now()-t0)}ms`;
   }catch(e){ $("tryMeta").textContent = "검증 API 호출 실패: " + e.message; }
   $("tryBtn").disabled = false;
 }
@@ -392,7 +392,7 @@ function show(){
   if(API){ $("tryCard").style.display = ""; $("tryText").value = trySample(c); $("tryPrefix").textContent = tryPrefix(c); $("tryOut").style.display = "none"; $("tryMeta").textContent = ""; }
   render($("aBody"), a.comment, a.report.claims);
   render($("bBody"), b.comment, b.report.claims);
-  $("aBadge").innerHTML = `<span class="badge ${a.report.passed?"ok":"ng"}">숫자 ${a.report.n_ok}/${a.report.n_numbers} 일치 · ${a.report.passed?"검증 통과":"검증 실패"}</span>`;
+  $("aBadge").innerHTML = `<span class="badge ${a.report.passed?"ok":"ng"}">숫자 ${a.report.n_ok}/${a.report.n_numbers} 일치 · ${a.report.passed?"검증 통과":`틀린 곳 ${a.report.issues.length}건`}</span>`;
   $("bBadge").innerHTML = `<span class="badge ${b.report.n_bad?"ng":"ok"}">숫자 ${b.report.n_ok}/${b.report.n_numbers} 일치</span>`;
   issues($("aIss"), a.report, c.fact); issues($("bIss"), b.report, c.fact);
   const f = c.fact;
@@ -420,8 +420,8 @@ function show(){
     row("시장", k.markets) +
     row("거래 기업", uniq((k.relations||[]).filter(r=>r.relation!=="COMPETES_WITH").map(r=>r.company)).slice(0,10)) +
     row("경쟁사", uniq((k.relations||[]).filter(r=>r.relation==="COMPETES_WITH").map(r=>r.company)));
-  $("hist").innerHTML = a.history.map(h=>`<div class="h ${h.issues.length?"bad":"good"}"><b>${h.attempt}차 작성</b> — ${h.issues.length?"검증 실패 → 지적 사항을 넣어 다시 쓰기":"검증 통과"}${h.issues.length?"<ul>"+h.issues.map(i=>`<li style="margin-left:16px;color:var(--ng)">${esc(issueText(i, c.fact))}</li>`).join("")+"</ul>":""}</div>`).join("") +
-    `<p class="small">검증에 실패하면 지적 사항을 프롬프트에 넣어 다시 작성합니다(최대 2회).</p>`;
+  $("hist").innerHTML = a.history.map(h=>`<div class="h ${h.issues.length?"bad":"good"}"><b>${h.attempt}차 작성</b> — ${h.issues.length?"검증기가 틀린 곳 발견 → 지적 사항을 넣어 다시 쓰기":"검증 통과"}${h.issues.length?"<ul>"+h.issues.map(i=>`<li style="margin-left:16px;color:var(--ng)">${esc(issueText(i, c.fact))}</li>`).join("")+"</ul>":""}</div>`).join("") +
+    `<p class="small">검증기가 틀린 곳을 찾으면 지적 사항을 프롬프트에 넣어 다시 작성합니다(최대 2회).</p>`;
 }
 </script>
 </body>
