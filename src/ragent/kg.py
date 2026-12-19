@@ -29,7 +29,8 @@ ONTOLOGY = {
         "USES": ("Company", "RawMaterial"),
         "SELLS_TO": ("Company", "Market"),
         "COMPETES_WITH": ("Company", "Company"),
-        "SUPPLIES_TO": ("Company", "Company"),
+        "SUPPLIES_TO": ("Company", "Company"),  # 공급사 → 고객사 방향
+        "PARTNERS_WITH": ("Company", "Company"),
         "PEER_OF": ("Company", "Company"),
     },
 }
@@ -53,7 +54,7 @@ SCHEMA = {
         "markets": {"type": "array", "items": {"type": "object", "properties": {
             "name": {"type": "string"}, "evidence": {"type": "string"}}, "required": ["name", "evidence"]}},
         "related_companies": {"type": "array", "items": {"type": "object", "properties": {
-            "name": {"type": "string"}, "relation": {"type": "string", "enum": ["COMPETES_WITH", "SUPPLIES_TO", "CUSTOMER"]},
+            "name": {"type": "string"}, "relation": {"type": "string", "enum": ["COMPETITOR", "SUPPLIER", "CUSTOMER", "PARTNER"]},
             "evidence": {"type": "string"}}, "required": ["name", "relation", "evidence"]}},
     },
     "required": ["segments", "raw_materials", "markets", "related_companies"],
@@ -63,7 +64,12 @@ PROMPT = """너는 증권사 리서치센터의 데이터 엔지니어다. 아�
 - 원문에 명시된 것만. 추측 금지. 이름은 원문 표기 그대로.
 - evidence 에는 근거가 된 조각의 id (예: C3) 하나만 적는다.
 - 제품·원재료는 회사당 각각 최대 8개, 대표적인 것만.
-- related_companies: 원문에 경쟁사/공급사/고객사로 명시된 회사만.
+- related_companies: 원문에 경쟁사/공급사/고객사로 명시된 회사만. relation 은 대상 기업 입장에서 정한다.
+  SUPPLIER = 대상 기업에 원재료·부품·서비스를 '파는' 회사 (매입처). 예: 원재료 매입처 표에 나온 회사
+  CUSTOMER = 대상 기업의 제품을 '사는' 회사 (매출처). 예: 주요 매출처·고객 표에 나온 회사
+  COMPETITOR = 경쟁사
+  PARTNER = 제휴·협업 상대 (사고파는 관계가 원문에 없으면 공급사·고객사가 아니라 PARTNER)
+  회계법인·법무법인, 대상 기업 자신은 넣지 않는다.
 
 [대상 기업] {company}
 [원문 조각]
@@ -141,10 +147,16 @@ def build(extractions: dict[str, dict]) -> nx.MultiDiGraph:
             g.add_edge(c, node("Market", r["name"]), rel="SELLS_TO", chunk=r["chunk"])
         for r in ex["related_companies"]:
             other = next((n for n in names if _norm(n) == _norm(r["name"])), r["name"])
-            if r["relation"] == "CUSTOMER":
+            if _norm(other) == _norm(comp) or _norm(comp) in _norm(other) or re.search(r"(회계법인|법무법인)", other):
+                continue  # 자기 자신·감사인 제외
+            if r["relation"] == "SUPPLIER":  # 상대가 대상 기업에 공급
                 g.add_edge(node("Company", other), c, rel="SUPPLIES_TO", chunk=r["chunk"])
+            elif r["relation"] == "CUSTOMER":  # 대상 기업이 상대에 공급
+                g.add_edge(c, node("Company", other), rel="SUPPLIES_TO", chunk=r["chunk"])
+            elif r["relation"] == "PARTNER":
+                g.add_edge(c, node("Company", other), rel="PARTNERS_WITH", chunk=r["chunk"])
             else:
-                g.add_edge(c, node("Company", other), rel=r["relation"], chunk=r["chunk"])
+                g.add_edge(c, node("Company", other), rel="COMPETES_WITH", chunk=r["chunk"])
     comps = list(INDUSTRY)
     for a in comps:
         for b in comps:

@@ -37,7 +37,8 @@ LangGraph:  load_facts → retrieve → draft → verify ─┬─ 통과 → �
 | `financials.py` | 분기 단독 실적, 4분기 = 연간 − 3분기 누적, 재작성 기준 전년 비교, 증감률·이익률, 흑자/적자 전환, "분기 합계 = 누적" 점검 → 재작성 감지 시 전분기 비교 차단 |
 | `corpus.py` | 공시 원문 XML → '사업의 내용' 섹션 → 청크 |
 | `rag.py` | 로컬 임베딩(BGE-M3) 또는 Gemini 임베딩 + Chroma, 문자 바이그램 BM25, RRF 결합, 중복 문단 제거, 질의 임베딩 캐시 |
-| `kg.py` | 온톨로지(6개 클래스·8개 관계), LLM 추출, **근거 원문에 이름이 있는 것만 채택**, NetworkX 그래프, Neo4j Cypher 내보내기 |
+| `kg.py` | 온톨로지(6개 클래스·9개 관계), LLM 추출, **근거 원문에 이름이 있는 것만 채택**, 공급사 → 고객사 방향 고정, NetworkX 그래프, Neo4j Cypher 내보내기 |
+| `guidance.py` | **경영진 발언 KG**: 실적 보도자료·컨퍼런스콜 속기록에서 앞으로에 대한 발언 추출(원문 인용 대조) → 다음 분기 실적과 판정(숫자는 코드, 나머지는 LLM 후보 + 사람 검토) |
 | `verify.py` | LLM 없이 규칙으로 검증: 팩트에 없는 숫자, 증감 방향 오류, 없는 흑자전환, 근거 없는 원인 서술·최상급 표현, 없는 인용 번호 |
 | `agent.py` | LangGraph 에이전트, 비교용 베이스라인 |
 | `llm.py` | Gemini 호출, 재시도, 입력 해시 기반 응답 캐시 |
@@ -54,6 +55,9 @@ uv sync
 python scripts/build.py                       # 수집·팩트·색인·지식그래프
 python scripts/eval.py --period 2026Q3 --period 2026Q2
 python scripts/export_web.py                  # 정적 데모 데이터
+python scripts/fetch_guidance.py              # 보도자료·속기록 원문 수집 (data/raw, git 제외)
+python scripts/build_guidance.py              # 경영진 발언 추출·판정 → data/guidance.json
+python scripts/load_neo4j.py                  # KG + 실적 + 발언 → Neo4j (.env: NEO4J_URI/USERNAME/PASSWORD)
 streamlit run app.py
 python -m ragent.mcp_server                   # MCP (stdio)
 pytest
@@ -66,7 +70,8 @@ pytest
 - **작성 시점**: 분기보고서(분기 말 약 45일 후) 기준이라 실적 발표 당일 코멘트에는 늦음 → DART 잠정실적 공시로 당일 초안, 분기보고서 공시 후 부문·원인 보강
 - **비교 기준**: 컨센서스(유료 데이터)·하우스 추정치가 없어 "예상 대비 상회/하회" 판단 불가 → 추정치 입력 칸을 두고 같은 검증기로 대조
 - **분석 깊이**: 전사 합계 위주이고 원인 서술은 22건 중 4건(근거 없는 원인은 막도록 설계한 결과) → 부문별 실적·IR 자료로 근거 확장
-- **지식그래프**: 거래 관계에 공급사·고객사 방향이 섞인 것을 데모 점검 중 발견 → 관계 스키마를 나눠 재추출 예정(현재 데모엔 방향 없이 표시)
+- **지식그래프**: 거래 관계 방향이 섞인 v1을 공급사/고객사/제휴로 나눠 v2로 재추출하고 Neo4j에 적재 (데모 화면은 Agent 평가에 쓴 v1 맥락을 그대로 표시)
+- **경영진 발언**: 탐방·NDR 메모 대신 공개 보도자료·속기록으로 발언 116개를 구조화, 2분기 발언은 3분기 결과로 판정(맞음 8·틀림 2·판단불가 8). LLM 판정 8건 중 3건을 사람 검토로 바로잡음 → [GUIDANCE_REVIEW.md](data/eval/GUIDANCE_REVIEW.md). 4분기 목표 발언 88개는 4분기 실적 후 판정
 - **검증 범위**: 인용 문장이 원문 의미와 맞는지는 규칙으로 판정하지 못함 → 사람 검토 단계 유지 · 평가 22건을 분기·모델별로 확대
 
 ## 데이터

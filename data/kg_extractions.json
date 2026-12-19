@@ -14,7 +14,7 @@
       "네트워크시스템",
       "PC"
      ],
-     "chunk": "20260310002820-43"
+     "chunk": "20260310002820-45"
     },
     {
      "name": "DS 부문",
@@ -23,7 +23,7 @@
       "NAND Flash",
       "모바일AP"
      ],
-     "chunk": "20260310002820-43"
+     "chunk": "20260310002820-45"
     },
     {
      "name": "SDC",
@@ -72,7 +72,11 @@
      "chunk": "20260310002820-46"
     },
     {
-     "name": "MCU(Micro Controller Unit)를 포함한 SOC(System-On-Chip)",
+     "name": "MCU(Micro Controller Unit)",
+     "chunk": "20260310002820-46"
+    },
+    {
+     "name": "SOC(System-On-Chip)",
      "chunk": "20260310002820-46"
     },
     {
@@ -109,77 +113,87 @@
     },
     {
      "name": "Qualcomm",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002820-46"
     },
     {
      "name": "삼성전기㈜",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002820-46"
     },
     {
      "name": "CSOT",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002820-46"
     },
     {
      "name": "솔브레인㈜",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002820-46"
     },
     {
      "name": "SILTRONIC",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002820-46"
     },
     {
      "name": "㈜비에이치",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002820-46"
     },
     {
      "name": "Apple",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002820-46"
     },
     {
      "name": "NVIDIA",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002820-46"
     },
     {
      "name": "WNC",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002820-46"
     },
     {
      "name": "MediaTek",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
+     "chunk": "20260310002820-46"
+    },
+    {
+     "name": "SDP",
+     "relation": "SUPPLIER",
+     "chunk": "20260310002820-46"
+    },
+    {
+     "name": "엠씨넥스",
+     "relation": "SUPPLIER",
      "chunk": "20260310002820-46"
     },
     {
      "name": "동우화인켐㈜",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002820-46"
     },
     {
      "name": "SK실트론㈜",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002820-46"
     },
     {
      "name": "SI FLEX",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002820-46"
     },
     {
      "name": "LENS",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002820-46"
     },
     {
      "name": "Intel",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002820-46"
     }
    ]
@@ -187,12 +201,18 @@
   "SK하이닉스": {
    "segments": [
     {
-     "name": "반도체 부문",
+     "name": "메모리 반도체",
      "products": [
       "DRAM",
+      "NAND",
       "NAND Flash"
      ],
-     "chunk": "20260317000635-130"
+     "chunk": "20260317000635-129"
+    },
+    {
+     "name": "Foundry",
+     "products": [],
+     "chunk": "20260317000635-129"
     }
    ],
    "raw_materials": [
@@ -209,7 +229,12 @@
      "chunk": "20260317000635-131"
     }
    ],
-   "markets": [],
+   "markets": [
+    {
+     "name": "메모리 시장",
+     "chunk": "20260317000635-130"
+    }
+   ],
    "related_companies": []
   },
   "LG에너지솔루션": {
@@ -267,22 +292,22 @@
    "related_companies": [
     {
      "name": "㈜LG화학",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260312000217-212"
     },
     {
      "name": "포스코퓨처엠",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260312000217-212"
     },
     {
      "name": "Nichia",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260312000217-212"
     },
     {
      "name": "L&F",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260312000217-212"
     }
    ]
@@ -290,20 +315,21 @@
   "삼성SDI": {
    "segments": [
     {
-     "name": "에너지솔루션 사업부문",
+     "name": "에너지솔루션",
      "products": [
       "중ㆍ대형전지",
       "소형전지",
       "자동차용 중형전지",
-      "ESS용 대형전지"
+      "ESS용 대형전지",
+      "2차전지"
      ],
      "chunk": "20260310002954-268"
     },
     {
-     "name": "전자재료 사업부문",
+     "name": "전자재료",
      "products": [
+      "반도체 및 디스플레이 소재",
       "반도체 소재",
-      "디스플레이 소재",
       "OLED 소재"
      ],
      "chunk": "20260310002954-268"
@@ -333,44 +359,56 @@
    ],
    "markets": [
     {
-     "name": "AI 산업",
+     "name": "스마트폰",
+     "chunk": "20260310002954-268"
+    },
+    {
+     "name": "Note PC",
+     "chunk": "20260310002954-268"
+    },
+    {
+     "name": "전동공구",
+     "chunk": "20260310002954-268"
+    },
+    {
+     "name": "데이터센터",
      "chunk": "20260310002954-268"
     }
    ],
    "related_companies": [
     {
      "name": "유미코아",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002954-270"
     },
     {
      "name": "에코프로이엠",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002954-270"
     },
     {
      "name": "WCP",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002954-270"
     },
     {
      "name": "상신EDP",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002954-270"
     },
     {
      "name": "솔브레인",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002954-270"
     },
     {
      "name": "파워로직스",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002954-270"
     },
     {
      "name": "넥스콘",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260310002954-270"
     },
     {
@@ -405,7 +443,6 @@
     {
      "name": "전지재료 사업",
      "products": [
-      "NCM811",
       "CSG",
       "CDS"
      ],
@@ -420,6 +457,14 @@
     {
      "name": "리튬",
      "chunk": "20260318001622-348"
+    },
+    {
+     "name": "니켈",
+     "chunk": "20260318001622-348"
+    },
+    {
+     "name": "코발트",
+     "chunk": "20260318001622-349"
     }
    ],
    "markets": [
@@ -439,22 +484,22 @@
    "related_companies": [
     {
      "name": "주식회사 에코프로머티리얼즈",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318001622-348"
     },
     {
      "name": "에코프로이노베이션",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318001622-348"
     },
     {
      "name": "BYD",
-     "relation": "COMPETES_WITH",
+     "relation": "COMPETITOR",
      "chunk": "20260318001622-348"
     },
     {
      "name": "Albemarle",
-     "relation": "COMPETES_WITH",
+     "relation": "SUPPLIER",
      "chunk": "20260318001622-350"
     },
     {
@@ -489,33 +534,21 @@
       "종합무기체계",
       "우주발사체",
       "미래무인체계",
-      "고속철",
       "철도시스템 솔루션",
       "수소인프라솔루션",
-      "산업용 로보틱스"
+      "산업용 로보틱스 및 프레스",
+      "에코 제철설비"
      ],
      "chunk": "20260318001394-435"
     }
    ],
    "raw_materials": [
     {
-     "name": "모듈/시트",
-     "chunk": "20260318001394-438"
-    },
-    {
      "name": "강판",
      "chunk": "20260318001394-438"
     },
     {
      "name": "페인트",
-     "chunk": "20260318001394-438"
-    },
-    {
-     "name": "에어컨",
-     "chunk": "20260318001394-438"
-    },
-    {
-     "name": "범퍼",
      "chunk": "20260318001394-438"
     },
     {
@@ -529,72 +562,56 @@
     {
      "name": "알루미늄",
      "chunk": "20260318001394-438"
+    },
+    {
+     "name": "구리",
+     "chunk": "20260318001394-438"
     }
    ],
    "markets": [
     {
-     "name": "북미",
-     "chunk": "20260318001394-444"
+     "name": "국내",
+     "chunk": "20260318001394-436"
     },
     {
-     "name": "미국",
-     "chunk": "20260318001394-444"
-    },
-    {
-     "name": "중남미",
-     "chunk": "20260318001394-444"
-    },
-    {
-     "name": "유럽",
-     "chunk": "20260318001394-444"
-    },
-    {
-     "name": "터키",
-     "chunk": "20260318001394-444"
-    },
-    {
-     "name": "스페인",
-     "chunk": "20260318001394-444"
-    },
-    {
-     "name": "아중동",
-     "chunk": "20260318001394-444"
+     "name": "해외",
+     "chunk": "20260318001394-436"
     }
    ],
    "related_companies": [
     {
      "name": "현대모비스",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318001394-438"
     },
     {
      "name": "현대제철",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318001394-438"
     },
     {
      "name": "KCC",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318001394-438"
     },
     {
      "name": "대원산업",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318001394-438"
     },
     {
      "name": "현대트랜시스",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318001394-438"
     },
     {
      "name": "포스코",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318001394-438"
     },
     {
      "name": "현대비앤지스틸",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318001394-438"
     }
    ]
@@ -602,16 +619,40 @@
   "기아": {
    "segments": [
     {
-     "name": "완성차",
+     "name": "승용",
      "products": [
       "모닝",
       "레이",
       "K5",
       "K8",
       "K9",
-      "EV4",
+      "EV4"
+     ],
+     "chunk": "20260312001224-536"
+    },
+    {
+     "name": "RV",
+     "products": [
       "니로",
-      "셀토스"
+      "셀토스",
+      "스포티지",
+      "쏘렌토",
+      "카니발",
+      "타스만",
+      "EV3",
+      "EV5",
+      "EV6",
+      "EV9",
+      "PV5 패신저"
+     ],
+     "chunk": "20260312001224-536"
+    },
+    {
+     "name": "상용",
+     "products": [
+      "봉고 트럭",
+      "대형 버스",
+      "PV5 카고"
      ],
      "chunk": "20260312001224-536"
     }
@@ -636,33 +677,55 @@
     {
      "name": "페인트",
      "chunk": "20260312001224-538"
+    },
+    {
+     "name": "설비",
+     "chunk": "20260312001224-538"
+    },
+    {
+     "name": "특수부품",
+     "chunk": "20260312001224-538"
+    },
+    {
+     "name": "엔진, 미션 ASSY",
+     "chunk": "20260312001224-538"
     }
    ],
    "markets": [],
    "related_companies": [
     {
      "name": "현대모비스",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260312001224-538"
     },
     {
      "name": "현대위아",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260312001224-538"
     },
     {
      "name": "현대제철",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260312001224-538"
     },
     {
      "name": "포스코",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260312001224-538"
     },
     {
      "name": "현대자동차",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
+     "chunk": "20260312001224-538"
+    },
+    {
+     "name": "HMMA",
+     "relation": "SUPPLIER",
+     "chunk": "20260312001224-538"
+    },
+    {
+     "name": "현대글로비스",
+     "relation": "SUPPLIER",
      "chunk": "20260312001224-538"
     }
    ]
@@ -713,35 +776,26 @@
     }
    ],
    "raw_materials": [],
-   "markets": [
-    {
-     "name": "글로벌 시장",
-     "chunk": "20260313001021-639"
-    },
-    {
-     "name": "일본 시장",
-     "chunk": "20260313001021-643"
-    }
-   ],
+   "markets": [],
    "related_companies": [
     {
      "name": "CJ대한통운",
-     "relation": "SUPPLIES_TO",
+     "relation": "PARTNER",
      "chunk": "20260313001021-641"
     },
     {
      "name": "넷플릭스",
-     "relation": "SUPPLIES_TO",
+     "relation": "PARTNER",
      "chunk": "20260313001021-641"
     },
     {
      "name": "마이크로소프트(MS)",
-     "relation": "SUPPLIES_TO",
+     "relation": "PARTNER",
      "chunk": "20260313001021-641"
     },
     {
      "name": "컬리",
-     "relation": "SUPPLIES_TO",
+     "relation": "PARTNER",
      "chunk": "20260313001021-641"
     }
    ]
@@ -754,7 +808,8 @@
       "카카오톡",
       "선물하기",
       "다음(Daum)",
-      "카카오T"
+      "카카오T",
+      "카카오페이"
      ],
      "chunk": "20260318001423-767"
     },
@@ -778,7 +833,7 @@
    "related_companies": [
     {
      "name": "SM엔터테인먼트",
-     "relation": "SUPPLIES_TO",
+     "relation": "PARTNER",
      "chunk": "20260318001423-764"
     }
    ]
@@ -790,7 +845,7 @@
      "products": [
       "기초",
       "메이크업",
-      "기타",
+      "향수",
       "설화수 자음2종",
       "라네즈 립슬리핑마스크",
       "헤라 블랙쿠션"
@@ -801,6 +856,7 @@
      "name": "헤어 앤 뷰티(Hair & Beauty)사업부문",
      "products": [
       "개인용생활용품",
+      "모발, 구강,바디 케어 제품",
       "미쟝센 퍼펙트세럼",
       "려 자양윤모샴푸"
      ],
@@ -841,153 +897,136 @@
      "chunk": "20260318000785-873"
     }
    ],
-   "markets": [
-    {
-     "name": "국내",
-     "chunk": "20260318000785-871"
-    },
-    {
-     "name": "해외",
-     "chunk": "20260318000785-871"
-    }
-   ],
+   "markets": [],
    "related_companies": [
     {
      "name": "(주)욱성물산",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318000785-873"
     },
     {
      "name": "한국알콜산업(주)",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318000785-873"
     },
     {
      "name": "(주)현대바이오랜드",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318000785-873"
     },
     {
      "name": "(주)오타종패키징퍼시픽",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318000785-873"
     },
     {
      "name": "(주)장업시스템",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318000785-873"
     },
     {
      "name": "(주)코스비전",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318000785-873"
     },
     {
      "name": "PALM-OLEO SDN.BHD",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318000785-873"
     },
     {
      "name": "Ecogreen(indonesia)",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318000785-873"
     },
     {
      "name": "(주)태진화학",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318000785-873"
     },
     {
      "name": "(주)케이피티",
-     "relation": "SUPPLIES_TO",
-     "chunk": "20260318000785-873"
-    },
-    {
-     "name": "(주)아모레퍼시픽",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318000785-873"
     },
     {
      "name": "(주)모아캠",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318000785-873"
     },
     {
      "name": "(주)마크로케어",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318000785-873"
     },
     {
      "name": "(주)펌텍코리아",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318000785-873"
     },
     {
      "name": "(주)제이유코스앤팩코리아",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318000785-873"
     },
     {
      "name": "(주)코디",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318000785-873"
     },
     {
      "name": "(주)씨앤씨인터내셔널",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318000785-873"
     },
     {
      "name": "(주)코스메카코리아",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318000785-873"
     },
     {
      "name": "(주)한국기능성화장품연구센터",
-     "relation": "SUPPLIES_TO",
+     "relation": "SUPPLIER",
      "chunk": "20260318000785-874"
-    },
-    {
-     "name": "삼일회계법인",
-     "relation": "SUPPLIES_TO",
-     "chunk": "20260318000785-879"
     }
    ]
   },
   "LG생활건강": {
    "segments": [
     {
-     "name": "Beauty",
+     "name": "Beauty(화장품)",
      "products": [
+      "기초 화장품",
+      "색조 화장품",
       "더후",
       "숨37˚",
       "오휘",
-      "빌리프",
       "CNP",
       "더페이스샵",
-      "글린트",
-      "프레시안"
+      "빌리프"
      ],
-     "chunk": "20260316000985-933"
+     "chunk": "20260316000985-934"
     },
     {
-     "name": "HDB",
+     "name": "HDB(생활용품)",
      "products": [
-      "샴푸",
-      "바디워시",
-      "치약"
+      "샴푸 등",
+      "치약 등",
+      "바디로션 등",
+      "세탁세제 등",
+      "주방세제 등",
+      "생산원료 등"
      ],
-     "chunk": "20260316000985-933"
+     "chunk": "20260316000985-934"
     },
     {
-     "name": "Refreshment",
+     "name": "Refreshment(음료)",
      "products": [
-      "코카콜라",
-      "주스",
-      "커피",
+      "탄산음료",
+      "비탄산음료",
       "생수"
      ],
-     "chunk": "20260316000985-933"
+     "chunk": "20260316000985-934"
     }
    ],
    "raw_materials": [
@@ -1004,23 +1043,19 @@
      "chunk": "20260316000985-935"
     },
     {
-     "name": "소다회",
+     "name": "용기",
      "chunk": "20260316000985-935"
     },
     {
-     "name": "AOS",
+     "name": "단상자",
      "chunk": "20260316000985-935"
     },
     {
-     "name": "우지",
+     "name": "스킨",
      "chunk": "20260316000985-935"
     },
     {
-     "name": "Palm Stearin Oil",
-     "chunk": "20260316000985-935"
-    },
-    {
-     "name": "원액",
+     "name": "로션",
      "chunk": "20260316000985-935"
     }
    ],
@@ -1044,22 +1079,57 @@
    ],
    "related_companies": [
     {
-     "name": "The Coca-Cola Company",
-     "relation": "SUPPLIES_TO",
+     "name": "코카콜라음료(주)",
+     "relation": "CUSTOMER",
      "chunk": "20260316000985-933"
+    },
+    {
+     "name": "The Coca-Cola Company",
+     "relation": "PARTNER",
+     "chunk": "20260316000985-933"
+    },
+    {
+     "name": "(주)엔에프씨",
+     "relation": "SUPPLIER",
+     "chunk": "20260316000985-935"
+    },
+    {
+     "name": "(주)고원화성",
+     "relation": "SUPPLIER",
+     "chunk": "20260316000985-935"
+    },
+    {
+     "name": "(주)진한",
+     "relation": "SUPPLIER",
+     "chunk": "20260316000985-935"
+    },
+    {
+     "name": "(주)연우",
+     "relation": "SUPPLIER",
+     "chunk": "20260316000985-935"
+    },
+    {
+     "name": "(주)나우코스",
+     "relation": "SUPPLIER",
+     "chunk": "20260316000985-935"
+    },
+    {
+     "name": "코스맥스(주)",
+     "relation": "SUPPLIER",
+     "chunk": "20260316000985-935"
     }
    ]
   }
  },
  "stats": {
   "삼성전자": {
-   "proposed": 33,
-   "accepted": 33,
+   "proposed": 36,
+   "accepted": 36,
    "rejected": []
   },
   "SK하이닉스": {
-   "proposed": 4,
-   "accepted": 4,
+   "proposed": 6,
+   "accepted": 6,
    "rejected": []
   },
   "LG에너지솔루션": {
@@ -1068,36 +1138,31 @@
    "rejected": []
   },
   "삼성SDI": {
-   "proposed": 25,
-   "accepted": 20,
-   "rejected": [
-    "전기차 시장",
-    "스마트폰 시장",
-    "Note PC 시장",
-    "반도체 시장",
-    "디스플레이 시장"
-   ]
-  },
-  "에코프로비엠": {
-   "proposed": 13,
-   "accepted": 12,
-   "rejected": [
-    "ESS(Energy Strorage System) 등 중대형전지 시장"
-   ]
-  },
-  "현대자동차": {
-   "proposed": 24,
-   "accepted": 24,
+   "proposed": 23,
+   "accepted": 23,
    "rejected": []
   },
+  "에코프로비엠": {
+   "proposed": 14,
+   "accepted": 14,
+   "rejected": []
+  },
+  "현대자동차": {
+   "proposed": 19,
+   "accepted": 17,
+   "rejected": [
+    "모듈/시트외",
+    "에어컨/범퍼외"
+   ]
+  },
   "기아": {
-   "proposed": 11,
-   "accepted": 11,
+   "proposed": 18,
+   "accepted": 18,
    "rejected": []
   },
   "NAVER": {
-   "proposed": 11,
-   "accepted": 11,
+   "proposed": 9,
+   "accepted": 9,
    "rejected": []
   },
   "카카오": {
@@ -1106,14 +1171,16 @@
    "rejected": []
   },
   "아모레퍼시픽": {
-   "proposed": 32,
-   "accepted": 32,
+   "proposed": 28,
+   "accepted": 28,
    "rejected": []
   },
   "LG생활건강": {
-   "proposed": 16,
-   "accepted": 16,
-   "rejected": []
+   "proposed": 23,
+   "accepted": 22,
+   "rejected": [
+    "캡"
+   ]
   }
  }
 }
